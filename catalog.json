@@ -67,5 +67,18 @@
   "google/elephant-goldfish-model": "AI 编程与工程 Skill",
   "donchitos/claude-code-game-studios": "Agent 协作与编排",
   "wangzan101/mika": "Agent 基础能力",
-  "chutingyean/agent-cockpit": "科研与数据分析"
+  "chutingyean/agent-cockpit": "科研与数据分析",
+  "mvanhorn/last30days-skill": "Agent 基础能力",
+  "kkkkhazix/agent-autoloop": "Agent 协作与编排",
+  "zhouxiaoka/autoclip": "音视频创作",
+  "google-gemini/demolab": "设计与可视化",
+  "yetone/magpie": "Agent 基础能力",
+  "n8n-io/nod": "Agent 基础能力",
+  "googlechrome/modern-web-guidance": "AI 编程与工程 Skill",
+  "tracer-cloud/opensre": "自动化测试",
+  "obsidianmd/obsidian-skills": "Agent 基础能力",
+  "ccch1mneyyy/dsh-go": "Agent 基础能力",
+  "nexu-io/openmotion": "音视频创作",
+  "lemomo-ai/lemo-opuscar": "音视频创作",
+  "mudler/localai": "Agent 基础能力"
 }
