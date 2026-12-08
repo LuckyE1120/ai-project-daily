@@ -80,5 +80,9 @@
   "ccch1mneyyy/dsh-go": "Agent 基础能力",
   "nexu-io/openmotion": "音视频创作",
   "lemomo-ai/lemo-opuscar": "音视频创作",
-  "mudler/localai": "Agent 基础能力"
+  "mudler/localai": "Agent 基础能力",
+  "tt-a1i/archify": "设计与可视化",
+  "wrong-nebula/sculta": "设计与可视化",
+  "erkamyaman/rust-anything": "AI 编程与工程 Skill",
+  "ersinkoc/phonebox": "Agent 基础能力"
 }
