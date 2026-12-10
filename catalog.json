@@ -88,5 +88,9 @@
   "alibaba/open-code-review": "自动化测试",
   "microsoft/freehand": "AI 编程与工程 Skill",
   "hindsightai/hindsight": "Agent 基础能力",
-  "vincentwei1021/video-shotcraft": "音视频创作"
+  "vincentwei1021/video-shotcraft": "音视频创作",
+  "openai/mcpfs": "Agent 基础能力",
+  "hkuds/game-anything": "AI 编程与工程 Skill",
+  "baidu/unlimited-svg": "设计与可视化",
+  "google-labs-code/stitch-skills": "设计与可视化"
 }
