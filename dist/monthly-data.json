@@ -1,8 +1,413 @@
 [
   {
-    "month": "2026-11",
+    "month": "2026-12",
     "status": "preview",
-    "title": "2026-11 · 月度采样预览",
+    "title": "2026-12 · 月度采样预览",
+    "report_count": 8,
+    "project_count": 31,
+    "calendar_days": 31,
+    "coverage": 25.8,
+    "start": "2026-12-01",
+    "end": "2026-12-11",
+    "report_dates": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+    ],
+    "source_fingerprint": "06c21e932b4b8e759a1c2a41af3f7d999a36e55093ee57fc9dba9f31aee850fd",
+    "projects": [
+      {
+        "name": "Open Code Review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "description": "代码审查 CLI：确定文件范围、分组与规则，再由 Agent 读取上下文并输出行级意见；支持 diff 审查、全文件扫描，以及交给当前编码 Agent 的委派模式。",
+        "signal": "Zhuikan 12-09 七天榜约 +1.1k Star。",
+        "key": "alibaba/open-code-review",
+        "category": "自动化测试",
+        "dates": [
+          "2026-12-09"
+        ]
+      },
+      {
+        "name": "Unlimited-SVG",
+        "url": "https://github.com/baidu/Unlimited-SVG",
+        "description": "百度的图像转 SVG 多模态模型，输出可继续编辑的 SVG；提供 Transformers/vLLM 推理代码和模型权重。",
+        "signal": "MostStarred 第 42，近七天净增 +2,608。",
+        "key": "baidu/unlimited-svg",
+        "category": "设计与可视化",
+        "dates": [
+          "2026-12-10"
+        ]
+      },
+      {
+        "name": "DSH Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "社区开发的 DeepSeek Harness 手机客户端：在 App 内安装 Linux、Node.js 和 DSH 引擎，也可经 SSH 连接电脑或服务器上的 DSH；支持聊天、工具审批和可选手机操控。",
+        "signal": "Zhuikan 12-04 周增长榜第 12，+4,466；该站 Star 快照为 37,488。",
+        "key": "ccch1mneyyy/dsh-go",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-04"
+        ]
+      },
+      {
+        "name": "Chrome DevTools MCP",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "description": "v1.16.0 加入元素范围无障碍快照、默认启用 DevTools comments 工具、CLI --rpc-timeout；另修复导航/取消调用和超时报告。",
+        "signal": "UTC 12-09 14:53 发版（北京时间 12-09 22:53）；MostStarred 七天净增 +2,363。",
+        "key": "chromedevtools/chrome-devtools-mcp",
+        "category": "自动化测试",
+        "dates": [
+          "2026-12-10"
+        ]
+      },
+      {
+        "name": "Rust Anything",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "description": "本机 Rust 迁移工具与 Skill/MCP：录制原实现的返回、异常和输出，回放比对新实现，结合编译检查形成 gate；Rust 代码由编码 Agent 编写，支持按单元迁移和回退。",
+        "signal": "Zhuikan 12-07 七天榜约 +3.0k。",
+        "key": "erkamyaman/rust-anything",
+        "category": "AI 编程与工程 Skill",
+        "dates": [
+          "2026-12-08"
+        ]
+      },
+      {
+        "name": "PhoneBox",
+        "url": "https://github.com/ersinkoc/phonebox",
+        "description": "Android App 与电脑 Agent 经 USB 或配对 Wi-Fi 连接，显示电脑指标、Codex 等编码会话、额度和 CI 状态；手机工具审批与触控操作可选开启。",
+        "signal": "Zhuikan 12-07 七天榜约 +4.2k。",
+        "key": "ersinkoc/phonebox",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-08"
+        ]
+      },
+      {
+        "name": "Gemini DemoLab",
+        "url": "https://github.com/google-gemini/demolab",
+        "description": "Gemini 团队提供的编码 Agent Skill 仓库，目前 README 列出 `gemini-frontend-design`，用于按设计需求生成和改造网站、Web 应用及交互 Demo。",
+        "signal": "MostStarred 周榜截至 12 月 1 日列第 25，近 7 日 +3,740 Star。",
+        "key": "google-gemini/demolab",
+        "category": "设计与可视化",
+        "dates": [
+          "2026-12-02"
+        ]
+      },
+      {
+        "name": "Stitch Skills",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "description": "面向 Google Stitch 的 16 项 Agent Skills、3 个插件包，覆盖设计生成、设计系统提取、界面转换及 React/React Native 等构建流程。",
+        "signal": "MostStarred 第 60，近七天净增 +2,101。",
+        "key": "google-labs-code/stitch-skills",
+        "category": "设计与可视化",
+        "dates": [
+          "2026-12-10"
+        ]
+      },
+      {
+        "name": "Anneal",
+        "url": "https://github.com/google/anneal",
+        "description": "基于 Lean 4 的 Rust 形式验证工具，检查程序、形式规格和证明，输出已验证范围、编译配置及假设；附 Agent Skills。",
+        "signal": "MostStarred 第 37，近七天净增 +3,002。",
+        "key": "google/anneal",
+        "category": "自动化测试",
+        "dates": [
+          "2026-12-11"
+        ]
+      },
+      {
+        "name": "Modern Web Guidance",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance",
+        "description": "Chrome、Edge、Firefox 与 MDN 团队联合维护的编码 Agent Skill 与离线 CLI（Apache-2.0）。内置 277 项现代 Web 特性与 209 个真实开发场景指南（CSS 布局、View Transitions、Popover/Dialog、无障碍、性能优化、浏览器内置 AI、WebMCP 等），以本地零依赖嵌入模型与 BM25 离线检索返回精简模式与渐进增强降级方案，并对 Origin Trial 和易变特性加门控。",
+        "signal": "MeetNewAI（11-26—12-03）第 40 位 `+2,263/7 日`（总计 28,720）；MostStarred（截至 12-02）第 52 位 `+2,555/7 日`",
+        "key": "googlechrome/modern-web-guidance",
+        "category": "AI 编程与工程 Skill",
+        "dates": [
+          "2026-12-03"
+        ]
+      },
+      {
+        "name": "HyperFrames",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "用 HTML/CSS 和时间轴生成确定性视频，可渲染 MP4、WebM、MOV、GIF、HLS 等",
+        "signal": "MeetNewAI 周榜：+4,454/7 日；第三方快照",
+        "key": "heygen-com/hyperframes",
+        "category": "音视频创作",
+        "dates": [
+          "2026-12-01",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-11"
+        ]
+      },
+      {
+        "name": "Hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "description": "Agent 长期记忆系统：retain 提取事实，recall 结合语义、关键词、图与时间检索，reflect 分析已有记忆；提供按 bank 分隔的 MCP、SDK 与编码 Agent 集成。",
+        "signal": "Zhuikan 12-09 仍列 vectorize-io/hindsight，约 +2.3k；GitHub 已确认现名 hindsightai/hindsight。",
+        "key": "hindsightai/hindsight",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-09"
+        ]
+      },
+      {
+        "name": "Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "学习型游戏创作框架：让编码 Agent 把知识规则做进浏览器游戏；提供模板、ga CLI、检查流程与 Agent 训练 API。人和训练策略可使用同一规则/种子。",
+        "signal": "MostStarred 第 26，近七天净增 +3,770。",
+        "key": "hkuds/game-anything",
+        "category": "AI 编程与工程 Skill",
+        "dates": [
+          "2026-12-10"
+        ]
+      },
+      {
+        "name": "Lemo-Opuscar",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar",
+        "description": "99 种代码影片风格与示范项目，结合 Canvas/WebGL/Three.js、逐帧浏览器渲染及 FFmpeg 输出视频，附配乐、语音与字幕工具。主要为 Claude 设计；其他 Agent 可读取 Skill，效果需要自行验证。",
+        "signal": "Zhuikan 12-04 周增长榜第 34，+2,946；该站 Star 快照为 24,731。",
+        "key": "lemomo-ai/lemo-opuscar",
+        "category": "音视频创作",
+        "dates": [
+          "2026-12-04"
+        ]
+      },
+      {
+        "name": "Magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "description": "本地模型推理引擎，把受支持模型的权重分层放在 GPU、RAM 与 SSD；提供桌面/CLI、兼容 API 和 Codex 等 Agent 接入。",
+        "signal": "MostStarred 第 9，近七天净增 +5,929。",
+        "key": "magnitudedev/magnitude",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-11"
+        ]
+      },
+      {
+        "name": "FreeHand",
+        "url": "https://github.com/microsoft/FreeHand",
+        "description": "Microsoft 的实验编码 Agent 运行框架：短运行说明、一个 bash 工具，由模型管理上下文和执行策略；提供终端、Web、桌面 beta 与 ACP 接口。",
+        "signal": "Zhuikan 12-09 七天榜约 +3.9k。",
+        "key": "microsoft/freehand",
+        "category": "AI 编程与工程 Skill",
+        "dates": [
+          "2026-12-09",
+          "2026-12-11"
+        ]
+      },
+      {
+        "name": "LocalAI",
+        "url": "https://github.com/mudler/LocalAI",
+        "description": "11-29 的 v5.1.0 新增实验 Android 客户端、逐设备 P2P 邀请，以及 llama.cpp 并发缓存与长提示处理改进；11-30 的 v5.1.1 修复发布 APK 流程并加入默认 UI 语言设置等。",
+        "signal": "官方 Releases 近一周发布记录；本条不声称有经核实的周 Star 增量。",
+        "key": "mudler/localai",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-04"
+        ]
+      },
+      {
+        "name": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "Agent Skill，跨 Reddit、X、YouTube、Hacker News、Polymarket 和网页搜索近期讨论并生成带引用摘要",
+        "signal": "MeetNewAI 周榜：+4,810/7 日；第三方快照",
+        "key": "mvanhorn/last30days-skill",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-01"
+        ]
+      },
+      {
+        "name": "Nod",
+        "url": "https://github.com/n8n-io/nod",
+        "description": "n8n 团队开源的本机个人 Agent（TypeScript / Apache-2.0，research preview）。自带隔离的 Linux 工作区容器、Chromium 浏览器容器与 PostgreSQL，可跨 Gmail、Calendar、Slack、Notion、MCP 与真实网站处理多步事务；安全校验、Vault 凭据填充和花费上限位于服务端而非提示词层，外部页面默认标记为不可信数据，越出规则的操作先请求人工批准。",
+        "signal": "MostStarred（截至 12-02）第 47 位 `+2,677/7 日`；官方仓库当前 6,290 Star（12-03 核对）",
+        "key": "n8n-io/nod",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-03"
+        ]
+      },
+      {
+        "name": "OpenMotion",
+        "url": "https://github.com/nexu-io/openmotion",
+        "description": "支持 Codex 的 Agent 视频工作台：用 HTML 重建参考视频的镜头、时间轴与转场，在 Studio 编辑并导出 MP4；可从模板开始，也可导入 HyperFrames 项目副本。",
+        "signal": "Zhuikan 12-04 第 75，+1,823，榜单仍显示旧名 nexu-io/html-anything；GitHub API 已确认旧名与现名指向同一仓库。",
+        "key": "nexu-io/openmotion",
+        "category": "音视频创作",
+        "dates": [
+          "2026-12-04"
+        ]
+      },
+      {
+        "name": "Obsidian Skills",
+        "url": "https://github.com/obsidianmd/obsidian-skills",
+        "description": "Obsidian 官方按 Agent Skills 开放标准维护的技能包（MIT）。包含 `obsidian-markdown`、`obsidian-bases`、`json-canvas`、`obsidian-cli`、`obsidian-headless`、`defuddle`（提取干净网页 Markdown 省 token）和 `knap`（用 JSON/CSV 批量渲染 Markdown 模板）共 7 项 Skill；11 月 25–26 日提交新增 Antigravity、Kiro、Muse、Hermes 等多客户端支持。",
+        "signal": "MeetNewAI（11-26—12-03）第 47 位 `+2,008/7 日`（总计 55,863），列该榜本周排名上升最快（`▲101`）",
+        "key": "obsidianmd/obsidian-skills",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-03"
+        ]
+      },
+      {
+        "name": "mcpfs",
+        "url": "https://github.com/openai/mcpfs",
+        "description": "OpenAI 的开发演示：把 MCP 资源和 Skill 映射成可读取文件，把工具映射成可执行 Shell 命令；支持 Linux FUSE 或 Linux 虚拟机 virtio-fs。",
+        "signal": "MostStarred 截至 12-09 周榜第 32，净增 +3,386 Star。",
+        "key": "openai/mcpfs",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-10"
+        ]
+      },
+      {
+        "name": "Orca",
+        "url": "https://github.com/stablyai/orca",
+        "description": "开源工作台，编排多个本地或远程编码 Agent；支持 Git worktree、桌面/手机和 Slack、Linear、GitHub 任务入口",
+        "signal": "MeetNewAI 周榜：2026-11-23—30 增长 +12,764，排名第 1；第三方按 GH Archive 与 GitHub API 更新",
+        "key": "stablyai/orca",
+        "category": "Agent 协作与编排",
+        "dates": [
+          "2026-12-01"
+        ]
+      },
+      {
+        "name": "OpenSRE",
+        "url": "https://github.com/Tracer-Cloud/opensre",
+        "description": "面向 CI/CD 可靠性与线上故障调查的开源 CLI Agent（Python / Apache-2.0，public alpha）。在构建/测试失败或告警到达时自动拉取 CI 日志、近期提交、监控指标与链路数据，区分 CI 环境故障与业务代码故障，输出带证据链的分析并可向 PR 分支推送修复供人工审查；支持自托管模型与 60+ 项集成（GitHub/GitLab/Jenkins/Kubernetes/Grafana/Datadog/MCP 等）。",
+        "signal": "MeetNewAI（11-26—12-03）第 48 位 `+1,951/7 日`（总计 17,614）；MostStarred（截至 12-02）第 64 位 `+2,138/7 日`",
+        "key": "tracer-cloud/opensre",
+        "category": "自动化测试",
+        "dates": [
+          "2026-12-03"
+        ]
+      },
+      {
+        "name": "Archify",
+        "url": "https://github.com/tt-a1i/archify",
+        "description": "编码 Agent 的交互图与单页说明 Skill：从描述或仓库生成可编辑 JSON，验证后交付独立 HTML；支持十类图、源码证据、静态架构诊断及 Story 视频。",
+        "signal": "Zhuikan 12-07 七天榜约 +3.4k Star，保持页面显示精度。",
+        "key": "tt-a1i/archify",
+        "category": "设计与可视化",
+        "dates": [
+          "2026-12-08"
+        ]
+      },
+      {
+        "name": "Video Shotcraft",
+        "url": "https://github.com/Vincentwei1021/video-shotcraft",
+        "description": "面向 Claude Code/Codex 的产品视频 Skill：抓取真实页面，选镜头、编排 Remotion 动画和音轨，交付 MP4、源码及 Motion Workbench；可选剪映草稿导出。",
+        "signal": "Zhuikan 12-09 七天榜约 +1.7k。",
+        "key": "vincentwei1021/video-shotcraft",
+        "category": "音视频创作",
+        "dates": [
+          "2026-12-09"
+        ]
+      },
+      {
+        "name": "Awesome DESIGN.md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "description": "VoltAgent 整理的设计规范集合，把公开网站的颜色、排版、组件、布局和响应式规则写成编码 Agent 可读取的 DESIGN.md。属于第三方设计分析资料。",
+        "signal": "MostStarred 截至 12-10 周榜第 7，净增 +6,832 Star。",
+        "key": "voltagent/awesome-design-md",
+        "category": "设计与可视化",
+        "dates": [
+          "2026-12-11"
+        ]
+      },
+      {
+        "name": "Luna Translator",
+        "url": "https://github.com/VUILabsAI/Luna-Translator",
+        "description": "VUI Labs 的实时语音翻译应用，提供双语字幕、译音、历史回放，以及 Web/iOS/macOS/Android 社区客户端；v0.3.2 加入 OBS 字幕叠加。",
+        "signal": "MostStarred 第 22，近七天净增 +3,845。",
+        "key": "vuilabsai/luna-translator",
+        "category": "音视频创作",
+        "dates": [
+          "2026-12-11"
+        ]
+      },
+      {
+        "name": "Sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "原 Forma：纯 Rust 无界面 3D 多面体建模引擎，用声明式管道做布尔、倒角、壳体等；提供几何检查、事务回滚、CLI/WASM/MCP、零 GPU 预览与多格式导出。",
+        "signal": "Zhuikan 12-07 仍列 wrong-nebula/forma，约 +6.6k；GitHub API 确认旧名与现名为同一仓库 ID 1481116531。",
+        "key": "wrong-nebula/sculta",
+        "category": "设计与可视化",
+        "dates": [
+          "2026-12-08"
+        ]
+      },
+      {
+        "name": "Magpie",
+        "url": "https://github.com/yetone/magpie",
+        "description": "开源本地多模型网关与 Agent 配置工具（Go / MIT）。在 `127.0.0.1:3425` 统一汇聚 Claude、ChatGPT、Copilot、GLM、Kimi 等订阅计划、API Key 与本地模型，自动写入 Codex、Claude Code 等近百个 Agent 配置，支持额度耗尽故障转移、插件中间件、内置搜索/生图 MCP 工具，以及默认关闭的本机隐私脱敏（发出前替换为占位符、返回时还原）。",
+        "signal": "MeetNewAI（11-26—12-03）第 27 位 `+3,048/7 日`（总计 44,898）；MostStarred（截至 12-02）第 29 位 `+3,499/7 日`",
+        "key": "yetone/magpie",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-03"
+        ]
+      },
+      {
+        "name": "AutoClip",
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "description": "本机完成长视频剪辑和渲染，可从链接或视频制作适合抖音、小红书、TikTok、Reels、YouTube Shorts 等平台的短片，并生成字幕、封面与发布文案；提供桌面版、CLI 和 MCP。",
+        "signal": "MostStarred 周榜截至 12 月 1 日列第 10，近 7 日 +4,977 Star。榜单快照是热度线索，不是质量或使用量指标。",
+        "key": "zhouxiaoka/autoclip",
+        "category": "音视频创作",
+        "dates": [
+          "2026-12-02"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "name": "Agent 基础能力",
+        "count": 10,
+        "percent": 32.3
+      },
+      {
+        "name": "设计与可视化",
+        "count": 6,
+        "percent": 19.4
+      },
+      {
+        "name": "音视频创作",
+        "count": 6,
+        "percent": 19.4
+      },
+      {
+        "name": "AI 编程与工程 Skill",
+        "count": 4,
+        "percent": 12.9
+      },
+      {
+        "name": "自动化测试",
+        "count": 4,
+        "percent": 12.9
+      },
+      {
+        "name": "Agent 协作与编排",
+        "count": 1,
+        "percent": 3.2
+      }
+    ],
+    "idea_top": [],
+    "value_top": [],
+    "summary": "基于已归档日报的采样预览，尚未完成月度评选。",
+    "insights": []
+  },
+  {
+    "month": "2026-11",
+    "status": "published",
+    "title": "2026-11 · AI 项目月报",
     "report_count": 9,
     "project_count": 19,
     "calendar_days": 30,
@@ -31,7 +436,9 @@
         "category": "AI 编程与工程 Skill",
         "dates": [
           "2026-11-03"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 AI 编程与工程 Skill 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：整合规划、测试、审查、记忆、Skill、规则与 hooks 的工程工具集"
       },
       {
         "name": "Agent Cockpit",
@@ -42,7 +449,32 @@
         "category": "科研与数据分析",
         "dates": [
           "2026-11-06"
-        ]
+        ],
+        "eligible": true,
+        "idea_reason": "Agent 结论绑定到运行记录和代码，依赖变化时标记证据过期并支持回放；把“结论何时失效”作为核心，是清楚的研究与审计思路。",
+        "value_reason": "用于研究、评测和数据分析，可检查证据关联并复现；团队采用需接入工作流，当前演示规模有限。",
+        "trial": "启动官方 demo，修改被引用的评分逻辑，检查结论是否失效；恢复后重放并核对证据。",
+        "caveat": "依赖 Node.js 22.13+ 与 Git；演示还需 Python。MCP 客户端需自行配置；本次未安装运行。",
+        "evidence_level": "2026-12-01 官方仓库核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/chutingyean/Agent-Cockpit",
+            "note": "官方 README：研究白板、证据/运行/代码关联、过期提示与演示要求。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          5,
+          5,
+          4
+        ],
+        "idea_score": 95.0,
+        "value_scores": [
+          4,
+          3,
+          5
+        ],
+        "value_score": 80.0
       },
       {
         "name": "dsh-superagent",
@@ -50,10 +482,45 @@
         "description": "面向单个 GitHub 仓库的主动式编码 Agent；监听 GitHub（可选飞书），为每项工作创建独立会话/目录，并在原对话交付结果或 PR",
         "signal": "RepoAlerts 周榜（11 月 2—8 日）记录 +11,098 Star；第三方 GitHub 快照",
         "key": "deepseek-ai/dsh-superagent-prototype",
-        "category": "待分类",
+        "category": "Agent 协作与编排",
         "dates": [
           "2026-11-11"
-        ]
+        ],
+        "eligible": true,
+        "idea_reason": "将 GitHub/飞书请求转为独立 Agent 会话和工作目录，再回原讨论交付；Observe 模式提供准入观察阶段，尝试把编码 Agent 改为主动接单成员。",
+        "value_reason": "异步处理 Issue 时独立工作区和允许名单有价值；环境、专用账号和权限配置要求高，且项目定位为研究原型。",
+        "trial": "只按 SETUP.md 为测试仓库和专用账号配置，保持 observe；检查准入判断、允许名单、独立 worktree，再决定是否执行低风险 Issue。",
+        "caveat": "官方定位为参考用研究原型，不保证达到设计文章所有能力。需 DSH、Node 22.19+、pnpm、tmux、Python、gh 与模型；worker 可能读取当前系统账号可访问文件。未实测。",
+        "evidence_level": "2026-12-01 官方 README、SETUP 与部署说明核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+            "note": "官方仓库：原型定位与总体设计。",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/SETUP.md",
+            "note": "SETUP：前置条件、observe 模式和试用流程。",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/docs/006-deployment.md",
+            "note": "部署与权限边界。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          5,
+          4,
+          4
+        ],
+        "idea_score": 88.0,
+        "value_scores": [
+          4,
+          2,
+          4
+        ],
+        "value_score": 68.0
       },
       {
         "name": "Claude Code Game Studios",
@@ -64,7 +531,9 @@
         "category": "Agent 协作与编排",
         "dates": [
           "2026-11-05"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 Agent 协作与编排 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：用游戏工作室角色、Skill、规则和 hooks 组织设计、开发、QA 与交付"
       },
       {
         "name": "Elephant Goldfish Model",
@@ -75,7 +544,9 @@
         "category": "AI 编程与工程 Skill",
         "dates": [
           "2026-11-05"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 AI 编程与工程 Skill 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：由掌握项目上下文的 Agent 起草方案，再以全新上下文的子 Agent 审查假设、需求与实现风险"
       },
       {
         "name": "HA-MCP",
@@ -83,10 +554,35 @@
         "description": "通过 MCP 查询和管理 Home Assistant，可控制设备、创建自动化/脚本/仪表盘、查看自动化运行记录；可用工具搜索减少大工具目录占用的上下文",
         "signal": "appsgit（11 月 9—16 日快照）记录 +2,378 Star",
         "key": "homeassistant-ai/ha-mcp",
-        "category": "待分类",
+        "category": "Agent 基础能力",
         "dates": [
           "2026-11-17"
-        ]
+        ],
+        "eligible": true,
+        "idea_reason": "把智能家居设备控制扩展到自动化、仪表盘和运行记录维护；工具搜索帮助控制大型工具集的上下文负担。是系统管理能力整合，不是新的 MCP 协议。",
+        "value_reason": "把家庭自动化的查询、搭建和故障定位接入 Home Assistant，场景明确且结果可在 HA 中检查；管理员令牌和实体写权限意味着操作风险较高。",
+        "trial": "在测试 Home Assistant 实例里先只读查询实体和自动化；再新建不会触发实体的测试自动化，核对配置与 trace。",
+        "caveat": "官方当前文档要求 Home Assistant 2026.11.0+；服务使用管理员身份，需保管令牌。网络连接默认关闭；本次未安装或实测。",
+        "evidence_level": "2026-12-01 官方文档核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/homeassistant-ai/ha-mcp",
+            "note": "官方 README：管理能力、Marketplace 安装、版本要求与默认关闭网络访问。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          3,
+          4,
+          4
+        ],
+        "idea_score": 72.0,
+        "value_scores": [
+          5,
+          4,
+          5
+        ],
+        "value_score": 94.0
       },
       {
         "name": "Jane Street Agent Skills",
@@ -94,10 +590,35 @@
         "description": "目前仓库提供一个 Socratic Tutor Skill：先诊断知识水平，再分级、一次一问、间隔复习并做总结评估",
         "signal": "GitTrend W46（11 月 9—15 日）记录 +8,685 Star",
         "key": "janestreet/agent_skills",
-        "category": "待分类",
+        "category": "AI 编程与工程 Skill",
         "dates": [
           "2026-11-17"
-        ]
+        ],
+        "eligible": true,
+        "idea_reason": "把苏格拉底式教学组织为诊断、分级地图、一次一问、间隔复习和总结评估；流程细致，但底层是 Skill 指令而非新模型。",
+        "value_reason": "复制 SKILL.md 即可给支持 Agent Skills 的编码 Agent 使用，门槛低；教学效果仍依赖模型，缺少客观评估。",
+        "trial": "复制 socratic-tutor 到用户级 ~/.agents/skills/，新开 Codex 会话后让它教一个已熟悉主题，检查诊断、单次提问与复习。",
+        "caveat": "公开仓库主要提供一个 Socratic Tutor Skill，不含课程或模型；本次未安装或实测。",
+        "evidence_level": "2026-12-01 官方仓库核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/janestreet/agent_skills",
+            "note": "官方 README：Skill 清单、安装方式及使用说明。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          3,
+          4,
+          3
+        ],
+        "idea_score": 67.0,
+        "value_scores": [
+          4,
+          5,
+          4
+        ],
+        "value_score": 86.0
       },
       {
         "name": "ThinkRail",
@@ -108,7 +629,9 @@
         "category": "AI 编程与工程 Skill",
         "dates": [
           "2026-11-02"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 AI 编程与工程 Skill 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：围绕 Pi 的开发工作区，结合 Git worktree、SPEC.md、Skill、编辑与差异查看"
       },
       {
         "name": "ffmpeg-skill",
@@ -119,7 +642,37 @@
         "category": "音视频创作",
         "dates": [
           "2026-11-04"
-        ]
+        ],
+        "eligible": true,
+        "idea_reason": "将 Agent 视频编辑编成有类型约束的 CLI/MCP 工具，以探测、编辑、检查、验证形成闭环；Schema 从同一契约生成，工程设计完整。",
+        "value_reason": "覆盖裁切、字幕、画幅、响度及交付检查，可在本机处理素材并核对真实输出；FFmpeg 依赖增加配置成本。",
+        "trial": "在自有视频副本上做 15 秒竖屏裁切与字幕导出，运行 doctor/check，再播放核对画幅、时长、字幕与音画同步。",
+        "caveat": "需要 Python 3.10+、FFmpeg/ffprobe 6.1+及所需滤镜；npx 安装另需 Node 16+。本次未处理素材。",
+        "evidence_level": "2026-12-01 官方 README 与契约文档核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/kajisho5/ffmpeg-skill",
+            "note": "官方 README：工具范围、Codex/Skill/MCP 安装及依赖。",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://github.com/kajisho5/ffmpeg-skill/blob/main/docs/contract.md",
+            "note": "机器可读契约：工具输入与运行模式。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          4,
+          5,
+          4
+        ],
+        "idea_score": 87.0,
+        "value_scores": [
+          5,
+          4,
+          5
+        ],
+        "value_score": 94.0
       },
       {
         "name": "OpenMausBot",
@@ -127,10 +680,12 @@
         "description": "本地优先的聊天式多 Agent 桌面工作区；不同 Bot 可调用本机 Agent CLI、选择模型和独立工作空间，并通过权限卡确认 Shell、文件等操作",
         "signal": "whatstrending.ai 快照：11 月 2 日—9 日约 +7,718 Star；第三方统计，不是 GitHub 官方趋势榜",
         "key": "milind-soni/openmausbot",
-        "category": "待分类",
+        "category": "Agent 协作与编排",
         "dates": [
           "2026-11-09"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 Agent 协作与编排 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：本地优先的聊天式多 Agent 桌面工作区；不同 Bot 可调用本机 Agent CLI、选择模型和独立工作空间，并通过权限卡确认 Shell、文件等操作"
       },
       {
         "name": "Hallmark",
@@ -141,7 +696,9 @@
         "category": "设计与可视化",
         "dates": [
           "2026-11-03"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 设计与可视化 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：为编程助手提供页面主题、设计约束、重设计与审查流程，含静态及浏览器检查"
       },
       {
         "name": "Auto Ontology",
@@ -152,7 +709,9 @@
         "category": "Agent 基础能力",
         "dates": [
           "2026-11-04"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 Agent 基础能力 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：从元数据构建语义目录，为自然语言查库及 Agent 提供指标、实体和关系上下文，含 MCP/API 接口"
       },
       {
         "name": "SkillSpector",
@@ -160,10 +719,12 @@
         "description": "扫描 Agent Skills、MCP 服务与相关仓库中的提示注入、数据外传、危险代码和供应链风险；输出风险分、建议及 JSON/Markdown/SARIF 报告",
         "signal": "MCP Trends 周榜截至 11 月 9 日记录 +1,074 Star；第三方项目索引快照",
         "key": "nvidia/skillspector",
-        "category": "待分类",
+        "category": "自动化测试",
         "dates": [
           "2026-11-10"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 自动化测试 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：扫描 Agent Skills、MCP 服务与相关仓库中的提示注入、数据外传、危险代码和供应链风险；输出风险分、建议及 JSON/Markdown/SARIF 报告"
       },
       {
         "name": "Impeccable",
@@ -174,7 +735,9 @@
         "category": "设计与可视化",
         "dates": [
           "2026-11-02"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 设计与可视化 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：用设计词汇、审查指令与规则检测帮助编程助手改进界面"
       },
       {
         "name": "T3 Code",
@@ -182,10 +745,12 @@
         "description": "开源 Agent 控制台，管理本机 Codex、Claude Code、Cursor、OpenCode 等 Agent，可从桌面、Web 与手机接入",
         "signal": "SIGNAL 周报（11 月 2—8 日，11 月 9 日快照）记录 +8,407 Star；第三方追踪数据",
         "key": "pingdotgg/t3code",
-        "category": "待分类",
+        "category": "Agent 协作与编排",
         "dates": [
           "2026-11-10"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 Agent 协作与编排 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：开源 Agent 控制台，管理本机 Codex、Claude Code、Cursor、OpenCode 等 Agent，可从桌面、Web 与手机接入"
       },
       {
         "name": "gputaskman",
@@ -193,10 +758,12 @@
         "description": "终端 GPU 任务监视器，关联进程显存/引擎活动、运行时和本地 LLM 的模型文件与显存估算",
         "signal": "Upstar CLI 工具榜（11 月 4—10 日）约 +1,470 Star，榜单第 1；第三方按每日 Star 增量统计",
         "key": "shanselman/gputaskman",
-        "category": "待分类",
+        "category": "Agent 基础能力",
         "dates": [
           "2026-11-11"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 Agent 基础能力 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：终端 GPU 任务监视器，关联进程显存/引擎活动、运行时和本地 LLM 的模型文件与显存估算"
       },
       {
         "name": "Craft Anything",
@@ -204,10 +771,40 @@
         "description": "观察网站、桌面/手机应用、游戏或文件；可用编码 Agent 重建项目，再通过多视口或自测对照原目标并迭代；引擎工具也可走 CLI/MCP",
         "signal": "GitTrend W46（11 月 9—15 日）记录 +11,053 Star",
         "key": "storytold/craft-anything",
-        "category": "待分类",
+        "category": "软件分析与研究",
         "dates": [
           "2026-11-17"
-        ]
+        ],
+        "eligible": true,
+        "idea_reason": "将软件外部观察、代理构建和多视口/自测比较合入可审阅流程，强调证据和 Clean-room 边界，超越单纯提示生成代码。",
+        "value_reason": "适用于重建获准观察的界面或理解已交付软件，结果能通过截图与构建检查对照；桌面安装、Agent 和授权目标限制覆盖面。",
+        "trial": "在自有或获准检查的网站上用 Clean-room 观察，让 Agent 重建首屏，再核对桌面和手机视口。",
+        "caveat": "官方称 early alpha；Codex 适配器尚未真实安装核验，构建 Agent 仍以本机权限运行，Clean-room 不是操作系统沙箱。本次未实测。",
+        "evidence_level": "2026-12-01 官方仓库与集成说明核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/storytold/craft-anything",
+            "note": "官方 README：观察—构建—检查流程、支持状态和下载。",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://github.com/storytold/craft-anything/blob/main/docs/claude-code.md",
+            "note": "官方集成说明：构建器调用和仍待真实客户端核验部分。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          5,
+          5,
+          4
+        ],
+        "idea_score": 95.0,
+        "value_scores": [
+          4,
+          3,
+          4
+        ],
+        "value_score": 74.0
       },
       {
         "name": "agent-desktop",
@@ -215,10 +812,12 @@
         "description": "通过 macOS AX、Windows UI Automation、Linux AT-SPI 无障碍树让 Agent 读取桌面界面、按元素引用执行操作；CLI、C 库及 MCP stdio 接口",
         "signal": "第三方 Git of Anton 约 +12k Star/周；该站按自己的 GitHub Star 快照统计",
         "key": "vercel-labs/agent-desktop",
-        "category": "待分类",
+        "category": "自动化测试",
         "dates": [
           "2026-11-09"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 自动化测试 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：通过 macOS AX、Windows UI Automation、Linux AT-SPI 无障碍树让 Agent 读取桌面界面、按元素引用执行操作；CLI、C 库及 MCP stdio 接口"
       },
       {
         "name": "Mika",
@@ -229,22 +828,29 @@
         "category": "Agent 基础能力",
         "dates": [
           "2026-11-06"
-        ]
+        ],
+        "eligible": false,
+        "exclusion_reason": "已保留为本月 Agent 基础能力 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：安卓 Agent，通过后台屏幕操作应用和网页，并提供电脑端 CLI/Skill/MCP 入口"
       }
     ],
     "categories": [
       {
-        "name": "待分类",
-        "count": 9,
-        "percent": 47.4
+        "name": "AI 编程与工程 Skill",
+        "count": 4,
+        "percent": 21.1
       },
       {
-        "name": "AI 编程与工程 Skill",
-        "count": 3,
-        "percent": 15.8
+        "name": "Agent 协作与编排",
+        "count": 4,
+        "percent": 21.1
       },
       {
         "name": "Agent 基础能力",
+        "count": 4,
+        "percent": 21.1
+      },
+      {
+        "name": "自动化测试",
         "count": 2,
         "percent": 10.5
       },
@@ -254,12 +860,12 @@
         "percent": 10.5
       },
       {
-        "name": "Agent 协作与编排",
+        "name": "科研与数据分析",
         "count": 1,
         "percent": 5.3
       },
       {
-        "name": "科研与数据分析",
+        "name": "软件分析与研究",
         "count": 1,
         "percent": 5.3
       },
@@ -269,10 +875,259 @@
         "percent": 5.3
       }
     ],
-    "idea_top": [],
-    "value_top": [],
-    "summary": "基于已归档日报的采样预览，尚未完成月度评选。",
-    "insights": []
+    "idea_top": [
+      {
+        "name": "Agent Cockpit",
+        "url": "https://github.com/chutingyean/Agent-Cockpit",
+        "description": "本地研究白板与 MCP 服务，将结论关联运行记录和依赖代码，标记过期证据并支持回放",
+        "signal": "+320 Star",
+        "key": "chutingyean/agent-cockpit",
+        "category": "科研与数据分析",
+        "dates": [
+          "2026-11-06"
+        ],
+        "eligible": true,
+        "idea_reason": "Agent 结论绑定到运行记录和代码，依赖变化时标记证据过期并支持回放；把“结论何时失效”作为核心，是清楚的研究与审计思路。",
+        "value_reason": "用于研究、评测和数据分析，可检查证据关联并复现；团队采用需接入工作流，当前演示规模有限。",
+        "trial": "启动官方 demo，修改被引用的评分逻辑，检查结论是否失效；恢复后重放并核对证据。",
+        "caveat": "依赖 Node.js 22.13+ 与 Git；演示还需 Python。MCP 客户端需自行配置；本次未安装运行。",
+        "evidence_level": "2026-12-01 官方仓库核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/chutingyean/Agent-Cockpit",
+            "note": "官方 README：研究白板、证据/运行/代码关联、过期提示与演示要求。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          5,
+          5,
+          4
+        ],
+        "idea_score": 95.0,
+        "value_scores": [
+          4,
+          3,
+          5
+        ],
+        "value_score": 80.0
+      },
+      {
+        "name": "Craft Anything",
+        "url": "https://github.com/storytold/craft-anything",
+        "description": "观察网站、桌面/手机应用、游戏或文件；可用编码 Agent 重建项目，再通过多视口或自测对照原目标并迭代；引擎工具也可走 CLI/MCP",
+        "signal": "GitTrend W46（11 月 9—15 日）记录 +11,053 Star",
+        "key": "storytold/craft-anything",
+        "category": "软件分析与研究",
+        "dates": [
+          "2026-11-17"
+        ],
+        "eligible": true,
+        "idea_reason": "将软件外部观察、代理构建和多视口/自测比较合入可审阅流程，强调证据和 Clean-room 边界，超越单纯提示生成代码。",
+        "value_reason": "适用于重建获准观察的界面或理解已交付软件，结果能通过截图与构建检查对照；桌面安装、Agent 和授权目标限制覆盖面。",
+        "trial": "在自有或获准检查的网站上用 Clean-room 观察，让 Agent 重建首屏，再核对桌面和手机视口。",
+        "caveat": "官方称 early alpha；Codex 适配器尚未真实安装核验，构建 Agent 仍以本机权限运行，Clean-room 不是操作系统沙箱。本次未实测。",
+        "evidence_level": "2026-12-01 官方仓库与集成说明核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/storytold/craft-anything",
+            "note": "官方 README：观察—构建—检查流程、支持状态和下载。",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://github.com/storytold/craft-anything/blob/main/docs/claude-code.md",
+            "note": "官方集成说明：构建器调用和仍待真实客户端核验部分。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          5,
+          5,
+          4
+        ],
+        "idea_score": 95.0,
+        "value_scores": [
+          4,
+          3,
+          4
+        ],
+        "value_score": 74.0
+      },
+      {
+        "name": "dsh-superagent",
+        "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+        "description": "面向单个 GitHub 仓库的主动式编码 Agent；监听 GitHub（可选飞书），为每项工作创建独立会话/目录，并在原对话交付结果或 PR",
+        "signal": "RepoAlerts 周榜（11 月 2—8 日）记录 +11,098 Star；第三方 GitHub 快照",
+        "key": "deepseek-ai/dsh-superagent-prototype",
+        "category": "Agent 协作与编排",
+        "dates": [
+          "2026-11-11"
+        ],
+        "eligible": true,
+        "idea_reason": "将 GitHub/飞书请求转为独立 Agent 会话和工作目录，再回原讨论交付；Observe 模式提供准入观察阶段，尝试把编码 Agent 改为主动接单成员。",
+        "value_reason": "异步处理 Issue 时独立工作区和允许名单有价值；环境、专用账号和权限配置要求高，且项目定位为研究原型。",
+        "trial": "只按 SETUP.md 为测试仓库和专用账号配置，保持 observe；检查准入判断、允许名单、独立 worktree，再决定是否执行低风险 Issue。",
+        "caveat": "官方定位为参考用研究原型，不保证达到设计文章所有能力。需 DSH、Node 22.19+、pnpm、tmux、Python、gh 与模型；worker 可能读取当前系统账号可访问文件。未实测。",
+        "evidence_level": "2026-12-01 官方 README、SETUP 与部署说明核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+            "note": "官方仓库：原型定位与总体设计。",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/SETUP.md",
+            "note": "SETUP：前置条件、observe 模式和试用流程。",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/docs/006-deployment.md",
+            "note": "部署与权限边界。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          5,
+          4,
+          4
+        ],
+        "idea_score": 88.0,
+        "value_scores": [
+          4,
+          2,
+          4
+        ],
+        "value_score": 68.0
+      }
+    ],
+    "value_top": [
+      {
+        "name": "HA-MCP",
+        "url": "https://github.com/homeassistant-ai/ha-mcp",
+        "description": "通过 MCP 查询和管理 Home Assistant，可控制设备、创建自动化/脚本/仪表盘、查看自动化运行记录；可用工具搜索减少大工具目录占用的上下文",
+        "signal": "appsgit（11 月 9—16 日快照）记录 +2,378 Star",
+        "key": "homeassistant-ai/ha-mcp",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-11-17"
+        ],
+        "eligible": true,
+        "idea_reason": "把智能家居设备控制扩展到自动化、仪表盘和运行记录维护；工具搜索帮助控制大型工具集的上下文负担。是系统管理能力整合，不是新的 MCP 协议。",
+        "value_reason": "把家庭自动化的查询、搭建和故障定位接入 Home Assistant，场景明确且结果可在 HA 中检查；管理员令牌和实体写权限意味着操作风险较高。",
+        "trial": "在测试 Home Assistant 实例里先只读查询实体和自动化；再新建不会触发实体的测试自动化，核对配置与 trace。",
+        "caveat": "官方当前文档要求 Home Assistant 2026.11.0+；服务使用管理员身份，需保管令牌。网络连接默认关闭；本次未安装或实测。",
+        "evidence_level": "2026-12-01 官方文档核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/homeassistant-ai/ha-mcp",
+            "note": "官方 README：管理能力、Marketplace 安装、版本要求与默认关闭网络访问。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          3,
+          4,
+          4
+        ],
+        "idea_score": 72.0,
+        "value_scores": [
+          5,
+          4,
+          5
+        ],
+        "value_score": 94.0
+      },
+      {
+        "name": "ffmpeg-skill",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "description": "为编程 Agent 提供本地剪辑、字幕、画幅、响度及导出工具，支持 Skill 和 MCP",
+        "signal": "+1,136 Star",
+        "key": "kajisho5/ffmpeg-skill",
+        "category": "音视频创作",
+        "dates": [
+          "2026-11-04"
+        ],
+        "eligible": true,
+        "idea_reason": "将 Agent 视频编辑编成有类型约束的 CLI/MCP 工具，以探测、编辑、检查、验证形成闭环；Schema 从同一契约生成，工程设计完整。",
+        "value_reason": "覆盖裁切、字幕、画幅、响度及交付检查，可在本机处理素材并核对真实输出；FFmpeg 依赖增加配置成本。",
+        "trial": "在自有视频副本上做 15 秒竖屏裁切与字幕导出，运行 doctor/check，再播放核对画幅、时长、字幕与音画同步。",
+        "caveat": "需要 Python 3.10+、FFmpeg/ffprobe 6.1+及所需滤镜；npx 安装另需 Node 16+。本次未处理素材。",
+        "evidence_level": "2026-12-01 官方 README 与契约文档核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/kajisho5/ffmpeg-skill",
+            "note": "官方 README：工具范围、Codex/Skill/MCP 安装及依赖。",
+            "checked_at": "2026-12-01"
+          },
+          {
+            "url": "https://github.com/kajisho5/ffmpeg-skill/blob/main/docs/contract.md",
+            "note": "机器可读契约：工具输入与运行模式。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          4,
+          5,
+          4
+        ],
+        "idea_score": 87.0,
+        "value_scores": [
+          5,
+          4,
+          5
+        ],
+        "value_score": 94.0
+      },
+      {
+        "name": "Jane Street Agent Skills",
+        "url": "https://github.com/janestreet/agent_skills",
+        "description": "目前仓库提供一个 Socratic Tutor Skill：先诊断知识水平，再分级、一次一问、间隔复习并做总结评估",
+        "signal": "GitTrend W46（11 月 9—15 日）记录 +8,685 Star",
+        "key": "janestreet/agent_skills",
+        "category": "AI 编程与工程 Skill",
+        "dates": [
+          "2026-11-17"
+        ],
+        "eligible": true,
+        "idea_reason": "把苏格拉底式教学组织为诊断、分级地图、一次一问、间隔复习和总结评估；流程细致，但底层是 Skill 指令而非新模型。",
+        "value_reason": "复制 SKILL.md 即可给支持 Agent Skills 的编码 Agent 使用，门槛低；教学效果仍依赖模型，缺少客观评估。",
+        "trial": "复制 socratic-tutor 到用户级 ~/.agents/skills/，新开 Codex 会话后让它教一个已熟悉主题，检查诊断、单次提问与复习。",
+        "caveat": "公开仓库主要提供一个 Socratic Tutor Skill，不含课程或模型；本次未安装或实测。",
+        "evidence_level": "2026-12-01 官方仓库核验；本次未实测。",
+        "evidence": [
+          {
+            "url": "https://github.com/janestreet/agent_skills",
+            "note": "官方 README：Skill 清单、安装方式及使用说明。",
+            "checked_at": "2026-12-01"
+          }
+        ],
+        "idea_scores": [
+          3,
+          4,
+          3
+        ],
+        "idea_score": 67.0,
+        "value_scores": [
+          4,
+          5,
+          4
+        ],
+        "value_score": 86.0
+      }
+    ],
+    "summary": "11 月共归档 9 期日报、19 个规范化 GitHub 仓库，日期从 11 月 2 日至 17 日，覆盖 30 个自然日中的 30.0%。样本偏向 Agent 与开发工作流；日报覆盖不完整，分布只描述已收录样本，不代表整个 AI 项目市场。6 项经同深度官方资料核验后参与评分，另 13 项保留并说明未评分原因。",
+    "insights": [
+      "归档范围为 2026-11-02 至 2026-11-17；11 月 1 日及 11 月 18—30 日没有归档日报。本期不回填未归档日期，也不将 19 项样本解释为完整趋势。",
+      "按每个规范化仓库计一个主要用途：Agent 基础能力、Agent 协作与编排、AI 编程与工程 Skill 各 4 项（各 21.1%）；自动化测试、设计与可视化各 2 项（各 10.5%）；科研与数据分析、软件分析与研究、音视频创作各 1 项（各 5.3%）。",
+      "Agent 和编程工作流占样本多数；日报挑选项目不包含未收录或未归档项目。趋势站点的 Star 增长只用于发现候选，不纳入月报评分。",
+      "“最有想法”强调新颖性、工作流设计、可扩展性；“最有落地价值”强调问题价值、上手成本、可验证性。分数是编辑判断而非性能基准；6 项都只查官方资料，未本地实测。",
+      "19 项全部分类；6 项通过本期同深度证据复核并排名，13 项因缺少同等依赖、验证路径和限制核验暂不评分，未参评不等于低质量。",
+      "核验日期为 2026-12-01。用途、依赖和限制来自官方仓库/文档；热度依据来自日报记录的第三方快照，只反映当时统计窗口，不能证明实际用户量。"
+    ],
+    "published_at": "2026-12-01",
+    "filename": "AI项目月报-2026-11.md",
+    "text": "# 2026-11 · AI 项目月报\n\n统计月份：2026-11；发布日期：2026-12-01（北京时间）\n\n样本：9 期日报、19 个去重项目；覆盖 30.0% 的自然日。仅代表本站样本，不代表整个行业。\n\n## 月度分析\n\n11 月共归档 9 期日报、19 个规范化 GitHub 仓库，日期从 11 月 2 日至 17 日，覆盖 30 个自然日中的 30.0%。样本偏向 Agent 与开发工作流；日报覆盖不完整，分布只描述已收录样本，不代表整个 AI 项目市场。6 项经同深度官方资料核验后参与评分，另 13 项保留并说明未评分原因。\n\n- 归档范围为 2026-11-02 至 2026-11-17；11 月 1 日及 11 月 18—30 日没有归档日报。本期不回填未归档日期，也不将 19 项样本解释为完整趋势。\n- 按每个规范化仓库计一个主要用途：Agent 基础能力、Agent 协作与编排、AI 编程与工程 Skill 各 4 项（各 21.1%）；自动化测试、设计与可视化各 2 项（各 10.5%）；科研与数据分析、软件分析与研究、音视频创作各 1 项（各 5.3%）。\n- Agent 和编程工作流占样本多数；日报挑选项目不包含未收录或未归档项目。趋势站点的 Star 增长只用于发现候选，不纳入月报评分。\n- “最有想法”强调新颖性、工作流设计、可扩展性；“最有落地价值”强调问题价值、上手成本、可验证性。分数是编辑判断而非性能基准；6 项都只查官方资料，未本地实测。\n- 19 项全部分类；6 项通过本期同深度证据复核并排名，13 项因缺少同等依赖、验证路径和限制核验暂不评分，未参评不等于低质量。\n- 核验日期为 2026-12-01。用途、依赖和限制来自官方仓库/文档；热度依据来自日报记录的第三方快照，只反映当时统计窗口，不能证明实际用户量。\n\n## 项目类型分布\n\n每个项目按主要用途归入一个类型，按规范化仓库地址去重；跟踪项目也计入。\n\n| 类型 | 项目数 | 占比 |\n|---|---|---|\n| AI 编程与工程 Skill | 4 | 21.1% |\n| Agent 协作与编排 | 4 | 21.1% |\n| Agent 基础能力 | 4 | 21.1% |\n| 自动化测试 | 2 | 10.5% |\n| 设计与可视化 | 2 | 10.5% |\n| 科研与数据分析 | 1 | 5.3% |\n| 软件分析与研究 | 1 | 5.3% |\n| 音视频创作 | 1 | 5.3% |\n\n## 评选方法\n\n以下评分是依据来源的编辑判断，不是性能基准或行业排名。Star 不参与评分。最有想法：新颖性 40%、工作流设计 35%、可扩展性 25%；最有落地价值：解决实际问题 40%、上手成本 30%、可验证性 30%。每项 1—5 分，换算为 100 分；并列时按仓库名排序。同一项目可入选两榜；证据不足时少选或空榜。\n\n## 最有想法 Top 3\n\n### 1. [Agent Cockpit](https://github.com/chutingyean/Agent-Cockpit) · 95.0 分\n\nAgent 结论绑定到运行记录和代码，依赖变化时标记证据过期并支持回放；把“结论何时失效”作为核心，是清楚的研究与审计思路。\n\n建议验证：启动官方 demo，修改被引用的评分逻辑，检查结论是否失效；恢复后重放并核对证据。\n\n限制：依赖 Node.js 22.13+ 与 Git；演示还需 Python。MCP 客户端需自行配置；本次未安装运行。；证据等级：2026-12-01 官方仓库核验；本次未实测。。\n\n- [官方 README：研究白板、证据/运行/代码关联、过期提示与演示要求。](https://github.com/chutingyean/Agent-Cockpit)（核验 2026-12-01）\n### 2. [Craft Anything](https://github.com/storytold/craft-anything) · 95.0 分\n\n将软件外部观察、代理构建和多视口/自测比较合入可审阅流程，强调证据和 Clean-room 边界，超越单纯提示生成代码。\n\n建议验证：在自有或获准检查的网站上用 Clean-room 观察，让 Agent 重建首屏，再核对桌面和手机视口。\n\n限制：官方称 early alpha；Codex 适配器尚未真实安装核验，构建 Agent 仍以本机权限运行，Clean-room 不是操作系统沙箱。本次未实测。；证据等级：2026-12-01 官方仓库与集成说明核验；本次未实测。。\n\n- [官方 README：观察—构建—检查流程、支持状态和下载。](https://github.com/storytold/craft-anything)（核验 2026-12-01）\n- [官方集成说明：构建器调用和仍待真实客户端核验部分。](https://github.com/storytold/craft-anything/blob/main/docs/claude-code.md)（核验 2026-12-01）\n### 3. [dsh-superagent](https://github.com/deepseek-ai/dsh-superagent-prototype) · 88.0 分\n\n将 GitHub/飞书请求转为独立 Agent 会话和工作目录，再回原讨论交付；Observe 模式提供准入观察阶段，尝试把编码 Agent 改为主动接单成员。\n\n建议验证：只按 SETUP.md 为测试仓库和专用账号配置，保持 observe；检查准入判断、允许名单、独立 worktree，再决定是否执行低风险 Issue。\n\n限制：官方定位为参考用研究原型，不保证达到设计文章所有能力。需 DSH、Node 22.19+、pnpm、tmux、Python、gh 与模型；worker 可能读取当前系统账号可访问文件。未实测。；证据等级：2026-12-01 官方 README、SETUP 与部署说明核验；本次未实测。。\n\n- [官方仓库：原型定位与总体设计。](https://github.com/deepseek-ai/dsh-superagent-prototype)（核验 2026-12-01）\n- [SETUP：前置条件、observe 模式和试用流程。](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/SETUP.md)（核验 2026-12-01）\n- [部署与权限边界。](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/docs/006-deployment.md)（核验 2026-12-01）\n\n## 最有落地价值 Top 3\n\n### 1. [HA-MCP](https://github.com/homeassistant-ai/ha-mcp) · 94.0 分\n\n把家庭自动化的查询、搭建和故障定位接入 Home Assistant，场景明确且结果可在 HA 中检查；管理员令牌和实体写权限意味着操作风险较高。\n\n建议验证：在测试 Home Assistant 实例里先只读查询实体和自动化；再新建不会触发实体的测试自动化，核对配置与 trace。\n\n限制：官方当前文档要求 Home Assistant 2026.11.0+；服务使用管理员身份，需保管令牌。网络连接默认关闭；本次未安装或实测。；证据等级：2026-12-01 官方文档核验；本次未实测。。\n\n- [官方 README：管理能力、Marketplace 安装、版本要求与默认关闭网络访问。](https://github.com/homeassistant-ai/ha-mcp)（核验 2026-12-01）\n### 2. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · 94.0 分\n\n覆盖裁切、字幕、画幅、响度及交付检查，可在本机处理素材并核对真实输出；FFmpeg 依赖增加配置成本。\n\n建议验证：在自有视频副本上做 15 秒竖屏裁切与字幕导出，运行 doctor/check，再播放核对画幅、时长、字幕与音画同步。\n\n限制：需要 Python 3.10+、FFmpeg/ffprobe 6.1+及所需滤镜；npx 安装另需 Node 16+。本次未处理素材。；证据等级：2026-12-01 官方 README 与契约文档核验；本次未实测。。\n\n- [官方 README：工具范围、Codex/Skill/MCP 安装及依赖。](https://github.com/kajisho5/ffmpeg-skill)（核验 2026-12-01）\n- [机器可读契约：工具输入与运行模式。](https://github.com/kajisho5/ffmpeg-skill/blob/main/docs/contract.md)（核验 2026-12-01）\n### 3. [Jane Street Agent Skills](https://github.com/janestreet/agent_skills) · 86.0 分\n\n复制 SKILL.md 即可给支持 Agent Skills 的编码 Agent 使用，门槛低；教学效果仍依赖模型，缺少客观评估。\n\n建议验证：复制 socratic-tutor 到用户级 ~/.agents/skills/，新开 Codex 会话后让它教一个已熟悉主题，检查诊断、单次提问与复习。\n\n限制：公开仓库主要提供一个 Socratic Tutor Skill，不含课程或模型；本次未安装或实测。；证据等级：2026-12-01 官方仓库核验；本次未实测。。\n\n- [官方 README：Skill 清单、安装方式及使用说明。](https://github.com/janestreet/agent_skills)（核验 2026-12-01）\n\n## 全量项目与评选覆盖\n\n| 项目 | 类型 | 收录日期 | 评选状态 |\n|---|---|---|---|\n| [ECC](https://github.com/affaan-m/ECC) | AI 编程与工程 Skill | 2026-11-03 | 未参评：已保留为本月 AI 编程与工程 Skill 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：整合规划、测试、审查、记忆、Skill、规则与 hooks 的工程工具集 |\n| [Agent Cockpit](https://github.com/chutingyean/Agent-Cockpit) | 科研与数据分析 | 2026-11-06 | 参与两榜评分 |\n| [dsh-superagent](https://github.com/deepseek-ai/dsh-superagent-prototype) | Agent 协作与编排 | 2026-11-11 | 参与两榜评分 |\n| [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Agent 协作与编排 | 2026-11-05 | 未参评：已保留为本月 Agent 协作与编排 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：用游戏工作室角色、Skill、规则和 hooks 组织设计、开发、QA 与交付 |\n| [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model) | AI 编程与工程 Skill | 2026-11-05 | 未参评：已保留为本月 AI 编程与工程 Skill 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：由掌握项目上下文的 Agent 起草方案，再以全新上下文的子 Agent 审查假设、需求与实现风险 |\n| [HA-MCP](https://github.com/homeassistant-ai/ha-mcp) | Agent 基础能力 | 2026-11-17 | 参与两榜评分 |\n| [Jane Street Agent Skills](https://github.com/janestreet/agent_skills) | AI 编程与工程 Skill | 2026-11-17 | 参与两榜评分 |\n| [ThinkRail](https://github.com/JetBrains/thinkrail) | AI 编程与工程 Skill | 2026-11-02 | 未参评：已保留为本月 AI 编程与工程 Skill 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：围绕 Pi 的开发工作区，结合 Git worktree、SPEC.md、Skill、编辑与差异查看 |\n| [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 音视频创作 | 2026-11-04 | 参与两榜评分 |\n| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Agent 协作与编排 | 2026-11-09 | 未参评：已保留为本月 Agent 协作与编排 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：本地优先的聊天式多 Agent 桌面工作区；不同 Bot 可调用本机 Agent CLI、选择模型和独立工作空间，并通过权限卡确认 Shell、文件等操作 |\n| [Hallmark](https://github.com/Nutlope/hallmark) | 设计与可视化 | 2026-11-03 | 未参评：已保留为本月 设计与可视化 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：为编程助手提供页面主题、设计约束、重设计与审查流程，含静态及浏览器检查 |\n| [Auto Ontology](https://github.com/NVIDIA/auto-ontology) | Agent 基础能力 | 2026-11-04 | 未参评：已保留为本月 Agent 基础能力 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：从元数据构建语义目录，为自然语言查库及 Agent 提供指标、实体和关系上下文，含 MCP/API 接口 |\n| [SkillSpector](https://github.com/NVIDIA/skillspector) | 自动化测试 | 2026-11-10 | 未参评：已保留为本月 自动化测试 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：扫描 Agent Skills、MCP 服务与相关仓库中的提示注入、数据外传、危险代码和供应链风险；输出风险分、建议及 JSON/Markdown/SARIF 报告 |\n| [Impeccable](https://github.com/pbakaus/impeccable) | 设计与可视化 | 2026-11-02 | 未参评：已保留为本月 设计与可视化 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：用设计词汇、审查指令与规则检测帮助编程助手改进界面 |\n| [T3 Code](https://github.com/pingdotgg/t3code) | Agent 协作与编排 | 2026-11-10 | 未参评：已保留为本月 Agent 协作与编排 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：开源 Agent 控制台，管理本机 Codex、Claude Code、Cursor、OpenCode 等 Agent，可从桌面、Web 与手机接入 |\n| [gputaskman](https://github.com/shanselman/gputaskman) | Agent 基础能力 | 2026-11-11 | 未参评：已保留为本月 Agent 基础能力 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：终端 GPU 任务监视器，关联进程显存/引擎活动、运行时和本地 LLM 的模型文件与显存估算 |\n| [Craft Anything](https://github.com/storytold/craft-anything) | 软件分析与研究 | 2026-11-17 | 参与两榜评分 |\n| [agent-desktop](https://github.com/vercel-labs/agent-desktop) | 自动化测试 | 2026-11-09 | 未参评：已保留为本月 自动化测试 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：通过 macOS AX、Windows UI Automation、Linux AT-SPI 无障碍树让 Agent 读取桌面界面、按元素引用执行操作；CLI、C 库及 MCP stdio 接口 |\n| [Mika](https://github.com/wangzan101/Mika) | Agent 基础能力 | 2026-11-06 | 未参评：已保留为本月 Agent 基础能力 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：安卓 Agent，通过后台屏幕操作应用和网页，并提供电脑端 CLI/Skill/MCP 入口 |\n\n## 原始日报\n\n- [日报 2026-11-02](https://luckye1120.github.io/ai-project-daily/#date=2026-11-02)\n- [日报 2026-11-03](https://luckye1120.github.io/ai-project-daily/#date=2026-11-03)\n- [日报 2026-11-04](https://luckye1120.github.io/ai-project-daily/#date=2026-11-04)\n- [日报 2026-11-05](https://luckye1120.github.io/ai-project-daily/#date=2026-11-05)\n- [日报 2026-11-06](https://luckye1120.github.io/ai-project-daily/#date=2026-11-06)\n- [日报 2026-11-09](https://luckye1120.github.io/ai-project-daily/#date=2026-11-09)\n- [日报 2026-11-10](https://luckye1120.github.io/ai-project-daily/#date=2026-11-10)\n- [日报 2026-11-11](https://luckye1120.github.io/ai-project-daily/#date=2026-11-11)\n- [日报 2026-11-17](https://luckye1120.github.io/ai-project-daily/#date=2026-11-17)\n",
+    "html": "<h2>2026-11 · AI 项目月报</h2>\n<p>统计月份：2026-11；发布日期：2026-12-01（北京时间）</p>\n<p>样本：9 期日报、19 个去重项目；覆盖 30.0% 的自然日。仅代表本站样本，不代表整个行业。</p>\n<h3>月度分析</h3>\n<p>11 月共归档 9 期日报、19 个规范化 GitHub 仓库，日期从 11 月 2 日至 17 日，覆盖 30 个自然日中的 30.0%。样本偏向 Agent 与开发工作流；日报覆盖不完整，分布只描述已收录样本，不代表整个 AI 项目市场。6 项经同深度官方资料核验后参与评分，另 13 项保留并说明未评分原因。</p>\n<ul><li>归档范围为 2026-11-02 至 2026-11-17；11 月 1 日及 11 月 18—30 日没有归档日报。本期不回填未归档日期，也不将 19 项样本解释为完整趋势。</li><li>按每个规范化仓库计一个主要用途：Agent 基础能力、Agent 协作与编排、AI 编程与工程 Skill 各 4 项（各 21.1%）；自动化测试、设计与可视化各 2 项（各 10.5%）；科研与数据分析、软件分析与研究、音视频创作各 1 项（各 5.3%）。</li><li>Agent 和编程工作流占样本多数；日报挑选项目不包含未收录或未归档项目。趋势站点的 Star 增长只用于发现候选，不纳入月报评分。</li><li>“最有想法”强调新颖性、工作流设计、可扩展性；“最有落地价值”强调问题价值、上手成本、可验证性。分数是编辑判断而非性能基准；6 项都只查官方资料，未本地实测。</li><li>19 项全部分类；6 项通过本期同深度证据复核并排名，13 项因缺少同等依赖、验证路径和限制核验暂不评分，未参评不等于低质量。</li><li>核验日期为 2026-12-01。用途、依赖和限制来自官方仓库/文档；热度依据来自日报记录的第三方快照，只反映当时统计窗口，不能证明实际用户量。</li></ul>\n<h3>项目类型分布</h3>\n<p>每个项目按主要用途归入一个类型，按规范化仓库地址去重；跟踪项目也计入。</p>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">类型</th><th scope=\"col\">项目数</th><th scope=\"col\">占比</th></tr></thead><tbody><tr><td>AI 编程与工程 Skill</td><td>4</td><td>21.1%</td></tr><tr><td>Agent 协作与编排</td><td>4</td><td>21.1%</td></tr><tr><td>Agent 基础能力</td><td>4</td><td>21.1%</td></tr><tr><td>自动化测试</td><td>2</td><td>10.5%</td></tr><tr><td>设计与可视化</td><td>2</td><td>10.5%</td></tr><tr><td>科研与数据分析</td><td>1</td><td>5.3%</td></tr><tr><td>软件分析与研究</td><td>1</td><td>5.3%</td></tr><tr><td>音视频创作</td><td>1</td><td>5.3%</td></tr></tbody></table></div>\n<h3>评选方法</h3>\n<p>以下评分是依据来源的编辑判断，不是性能基准或行业排名。Star 不参与评分。最有想法：新颖性 40%、工作流设计 35%、可扩展性 25%；最有落地价值：解决实际问题 40%、上手成本 30%、可验证性 30%。每项 1—5 分，换算为 100 分；并列时按仓库名排序。同一项目可入选两榜；证据不足时少选或空榜。</p>\n<h3>最有想法 Top 3</h3>\n<h4>1. <a href=\"https://github.com/chutingyean/Agent-Cockpit\" target=\"_blank\" rel=\"noopener noreferrer\">Agent Cockpit ↗</a> · 95.0 分</h4>\n<p>Agent 结论绑定到运行记录和代码，依赖变化时标记证据过期并支持回放；把“结论何时失效”作为核心，是清楚的研究与审计思路。</p>\n<p>建议验证：启动官方 demo，修改被引用的评分逻辑，检查结论是否失效；恢复后重放并核对证据。</p>\n<p>限制：依赖 Node.js 22.13+ 与 Git；演示还需 Python。MCP 客户端需自行配置；本次未安装运行。；证据等级：2026-12-01 官方仓库核验；本次未实测。。</p>\n<ul><li><a href=\"https://github.com/chutingyean/Agent-Cockpit\" target=\"_blank\" rel=\"noopener noreferrer\">官方 README：研究白板、证据/运行/代码关联、过期提示与演示要求。 ↗</a>（核验 2026-12-01）</li></ul>\n<h4>2. <a href=\"https://github.com/storytold/craft-anything\" target=\"_blank\" rel=\"noopener noreferrer\">Craft Anything ↗</a> · 95.0 分</h4>\n<p>将软件外部观察、代理构建和多视口/自测比较合入可审阅流程，强调证据和 Clean-room 边界，超越单纯提示生成代码。</p>\n<p>建议验证：在自有或获准检查的网站上用 Clean-room 观察，让 Agent 重建首屏，再核对桌面和手机视口。</p>\n<p>限制：官方称 early alpha；Codex 适配器尚未真实安装核验，构建 Agent 仍以本机权限运行，Clean-room 不是操作系统沙箱。本次未实测。；证据等级：2026-12-01 官方仓库与集成说明核验；本次未实测。。</p>\n<ul><li><a href=\"https://github.com/storytold/craft-anything\" target=\"_blank\" rel=\"noopener noreferrer\">官方 README：观察—构建—检查流程、支持状态和下载。 ↗</a>（核验 2026-12-01）</li><li><a href=\"https://github.com/storytold/craft-anything/blob/main/docs/claude-code.md\" target=\"_blank\" rel=\"noopener noreferrer\">官方集成说明：构建器调用和仍待真实客户端核验部分。 ↗</a>（核验 2026-12-01）</li></ul>\n<h4>3. <a href=\"https://github.com/deepseek-ai/dsh-superagent-prototype\" target=\"_blank\" rel=\"noopener noreferrer\">dsh-superagent ↗</a> · 88.0 分</h4>\n<p>将 GitHub/飞书请求转为独立 Agent 会话和工作目录，再回原讨论交付；Observe 模式提供准入观察阶段，尝试把编码 Agent 改为主动接单成员。</p>\n<p>建议验证：只按 SETUP.md 为测试仓库和专用账号配置，保持 observe；检查准入判断、允许名单、独立 worktree，再决定是否执行低风险 Issue。</p>\n<p>限制：官方定位为参考用研究原型，不保证达到设计文章所有能力。需 DSH、Node 22.19+、pnpm、tmux、Python、gh 与模型；worker 可能读取当前系统账号可访问文件。未实测。；证据等级：2026-12-01 官方 README、SETUP 与部署说明核验；本次未实测。。</p>\n<ul><li><a href=\"https://github.com/deepseek-ai/dsh-superagent-prototype\" target=\"_blank\" rel=\"noopener noreferrer\">官方仓库：原型定位与总体设计。 ↗</a>（核验 2026-12-01）</li><li><a href=\"https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/SETUP.md\" target=\"_blank\" rel=\"noopener noreferrer\">SETUP：前置条件、observe 模式和试用流程。 ↗</a>（核验 2026-12-01）</li><li><a href=\"https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/docs/006-deployment.md\" target=\"_blank\" rel=\"noopener noreferrer\">部署与权限边界。 ↗</a>（核验 2026-12-01）</li></ul>\n<h3>最有落地价值 Top 3</h3>\n<h4>1. <a href=\"https://github.com/homeassistant-ai/ha-mcp\" target=\"_blank\" rel=\"noopener noreferrer\">HA-MCP ↗</a> · 94.0 分</h4>\n<p>把家庭自动化的查询、搭建和故障定位接入 Home Assistant，场景明确且结果可在 HA 中检查；管理员令牌和实体写权限意味着操作风险较高。</p>\n<p>建议验证：在测试 Home Assistant 实例里先只读查询实体和自动化；再新建不会触发实体的测试自动化，核对配置与 trace。</p>\n<p>限制：官方当前文档要求 Home Assistant 2026.11.0+；服务使用管理员身份，需保管令牌。网络连接默认关闭；本次未安装或实测。；证据等级：2026-12-01 官方文档核验；本次未实测。。</p>\n<ul><li><a href=\"https://github.com/homeassistant-ai/ha-mcp\" target=\"_blank\" rel=\"noopener noreferrer\">官方 README：管理能力、Marketplace 安装、版本要求与默认关闭网络访问。 ↗</a>（核验 2026-12-01）</li></ul>\n<h4>2. <a href=\"https://github.com/kajisho5/ffmpeg-skill\" target=\"_blank\" rel=\"noopener noreferrer\">ffmpeg-skill ↗</a> · 94.0 分</h4>\n<p>覆盖裁切、字幕、画幅、响度及交付检查，可在本机处理素材并核对真实输出；FFmpeg 依赖增加配置成本。</p>\n<p>建议验证：在自有视频副本上做 15 秒竖屏裁切与字幕导出，运行 doctor/check，再播放核对画幅、时长、字幕与音画同步。</p>\n<p>限制：需要 Python 3.10+、FFmpeg/ffprobe 6.1+及所需滤镜；npx 安装另需 Node 16+。本次未处理素材。；证据等级：2026-12-01 官方 README 与契约文档核验；本次未实测。。</p>\n<ul><li><a href=\"https://github.com/kajisho5/ffmpeg-skill\" target=\"_blank\" rel=\"noopener noreferrer\">官方 README：工具范围、Codex/Skill/MCP 安装及依赖。 ↗</a>（核验 2026-12-01）</li><li><a href=\"https://github.com/kajisho5/ffmpeg-skill/blob/main/docs/contract.md\" target=\"_blank\" rel=\"noopener noreferrer\">机器可读契约：工具输入与运行模式。 ↗</a>（核验 2026-12-01）</li></ul>\n<h4>3. <a href=\"https://github.com/janestreet/agent_skills\" target=\"_blank\" rel=\"noopener noreferrer\">Jane Street Agent Skills ↗</a> · 86.0 分</h4>\n<p>复制 SKILL.md 即可给支持 Agent Skills 的编码 Agent 使用，门槛低；教学效果仍依赖模型，缺少客观评估。</p>\n<p>建议验证：复制 socratic-tutor 到用户级 ~/.agents/skills/，新开 Codex 会话后让它教一个已熟悉主题，检查诊断、单次提问与复习。</p>\n<p>限制：公开仓库主要提供一个 Socratic Tutor Skill，不含课程或模型；本次未安装或实测。；证据等级：2026-12-01 官方仓库核验；本次未实测。。</p>\n<ul><li><a href=\"https://github.com/janestreet/agent_skills\" target=\"_blank\" rel=\"noopener noreferrer\">官方 README：Skill 清单、安装方式及使用说明。 ↗</a>（核验 2026-12-01）</li></ul>\n<h3>全量项目与评选覆盖</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">类型</th><th scope=\"col\">收录日期</th><th scope=\"col\">评选状态</th></tr></thead><tbody><tr><td><a href=\"https://github.com/affaan-m/ECC\" target=\"_blank\" rel=\"noopener noreferrer\">ECC ↗</a></td><td>AI 编程与工程 Skill</td><td>2026-11-03</td><td>未参评：已保留为本月 AI 编程与工程 Skill 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：整合规划、测试、审查、记忆、Skill、规则与 hooks 的工程工具集</td></tr><tr><td><a href=\"https://github.com/chutingyean/Agent-Cockpit\" target=\"_blank\" rel=\"noopener noreferrer\">Agent Cockpit ↗</a></td><td>科研与数据分析</td><td>2026-11-06</td><td>参与两榜评分</td></tr><tr><td><a href=\"https://github.com/deepseek-ai/dsh-superagent-prototype\" target=\"_blank\" rel=\"noopener noreferrer\">dsh-superagent ↗</a></td><td>Agent 协作与编排</td><td>2026-11-11</td><td>参与两榜评分</td></tr><tr><td><a href=\"https://github.com/Donchitos/Claude-Code-Game-Studios\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Code Game Studios ↗</a></td><td>Agent 协作与编排</td><td>2026-11-05</td><td>未参评：已保留为本月 Agent 协作与编排 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：用游戏工作室角色、Skill、规则和 hooks 组织设计、开发、QA 与交付</td></tr><tr><td><a href=\"https://github.com/google/elephant-goldfish-model\" target=\"_blank\" rel=\"noopener noreferrer\">Elephant Goldfish Model ↗</a></td><td>AI 编程与工程 Skill</td><td>2026-11-05</td><td>未参评：已保留为本月 AI 编程与工程 Skill 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：由掌握项目上下文的 Agent 起草方案，再以全新上下文的子 Agent 审查假设、需求与实现风险</td></tr><tr><td><a href=\"https://github.com/homeassistant-ai/ha-mcp\" target=\"_blank\" rel=\"noopener noreferrer\">HA-MCP ↗</a></td><td>Agent 基础能力</td><td>2026-11-17</td><td>参与两榜评分</td></tr><tr><td><a href=\"https://github.com/janestreet/agent_skills\" target=\"_blank\" rel=\"noopener noreferrer\">Jane Street Agent Skills ↗</a></td><td>AI 编程与工程 Skill</td><td>2026-11-17</td><td>参与两榜评分</td></tr><tr><td><a href=\"https://github.com/JetBrains/thinkrail\" target=\"_blank\" rel=\"noopener noreferrer\">ThinkRail ↗</a></td><td>AI 编程与工程 Skill</td><td>2026-11-02</td><td>未参评：已保留为本月 AI 编程与工程 Skill 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：围绕 Pi 的开发工作区，结合 Git worktree、SPEC.md、Skill、编辑与差异查看</td></tr><tr><td><a href=\"https://github.com/kajisho5/ffmpeg-skill\" target=\"_blank\" rel=\"noopener noreferrer\">ffmpeg-skill ↗</a></td><td>音视频创作</td><td>2026-11-04</td><td>参与两榜评分</td></tr><tr><td><a href=\"https://github.com/milind-soni/OpenMausBot\" target=\"_blank\" rel=\"noopener noreferrer\">OpenMausBot ↗</a></td><td>Agent 协作与编排</td><td>2026-11-09</td><td>未参评：已保留为本月 Agent 协作与编排 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：本地优先的聊天式多 Agent 桌面工作区；不同 Bot 可调用本机 Agent CLI、选择模型和独立工作空间，并通过权限卡确认 Shell、文件等操作</td></tr><tr><td><a href=\"https://github.com/Nutlope/hallmark\" target=\"_blank\" rel=\"noopener noreferrer\">Hallmark ↗</a></td><td>设计与可视化</td><td>2026-11-03</td><td>未参评：已保留为本月 设计与可视化 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：为编程助手提供页面主题、设计约束、重设计与审查流程，含静态及浏览器检查</td></tr><tr><td><a href=\"https://github.com/NVIDIA/auto-ontology\" target=\"_blank\" rel=\"noopener noreferrer\">Auto Ontology ↗</a></td><td>Agent 基础能力</td><td>2026-11-04</td><td>未参评：已保留为本月 Agent 基础能力 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：从元数据构建语义目录，为自然语言查库及 Agent 提供指标、实体和关系上下文，含 MCP/API 接口</td></tr><tr><td><a href=\"https://github.com/NVIDIA/skillspector\" target=\"_blank\" rel=\"noopener noreferrer\">SkillSpector ↗</a></td><td>自动化测试</td><td>2026-11-10</td><td>未参评：已保留为本月 自动化测试 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：扫描 Agent Skills、MCP 服务与相关仓库中的提示注入、数据外传、危险代码和供应链风险；输出风险分、建议及 JSON/Markdown/SARIF 报告</td></tr><tr><td><a href=\"https://github.com/pbakaus/impeccable\" target=\"_blank\" rel=\"noopener noreferrer\">Impeccable ↗</a></td><td>设计与可视化</td><td>2026-11-02</td><td>未参评：已保留为本月 设计与可视化 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：用设计词汇、审查指令与规则检测帮助编程助手改进界面</td></tr><tr><td><a href=\"https://github.com/pingdotgg/t3code\" target=\"_blank\" rel=\"noopener noreferrer\">T3 Code ↗</a></td><td>Agent 协作与编排</td><td>2026-11-10</td><td>未参评：已保留为本月 Agent 协作与编排 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：开源 Agent 控制台，管理本机 Codex、Claude Code、Cursor、OpenCode 等 Agent，可从桌面、Web 与手机接入</td></tr><tr><td><a href=\"https://github.com/shanselman/gputaskman\" target=\"_blank\" rel=\"noopener noreferrer\">gputaskman ↗</a></td><td>Agent 基础能力</td><td>2026-11-11</td><td>未参评：已保留为本月 Agent 基础能力 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：终端 GPU 任务监视器，关联进程显存/引擎活动、运行时和本地 LLM 的模型文件与显存估算</td></tr><tr><td><a href=\"https://github.com/storytold/craft-anything\" target=\"_blank\" rel=\"noopener noreferrer\">Craft Anything ↗</a></td><td>软件分析与研究</td><td>2026-11-17</td><td>参与两榜评分</td></tr><tr><td><a href=\"https://github.com/vercel-labs/agent-desktop\" target=\"_blank\" rel=\"noopener noreferrer\">agent-desktop ↗</a></td><td>自动化测试</td><td>2026-11-09</td><td>未参评：已保留为本月 自动化测试 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：通过 macOS AX、Windows UI Automation、Linux AT-SPI 无障碍树让 Agent 读取桌面界面、按元素引用执行操作；CLI、C 库及 MCP stdio 接口</td></tr><tr><td><a href=\"https://github.com/wangzan101/Mika\" target=\"_blank\" rel=\"noopener noreferrer\">Mika ↗</a></td><td>Agent 基础能力</td><td>2026-11-06</td><td>未参评：已保留为本月 Agent 基础能力 类样本；本次只对 6 项完成同深度用途、依赖、限制及体验路径核验，其余项目缺少同等证据，暂不评分。未参评不代表质量较低。归档描述：安卓 Agent，通过后台屏幕操作应用和网页，并提供电脑端 CLI/Skill/MCP 入口</td></tr></tbody></table></div>\n<h3>原始日报</h3>\n<ul><li><a href=\"https://luckye1120.github.io/ai-project-daily/#date=2026-11-02\" target=\"_blank\" rel=\"noopener noreferrer\">日报 2026-11-02 ↗</a></li><li><a href=\"https://luckye1120.github.io/ai-project-daily/#date=2026-11-03\" target=\"_blank\" rel=\"noopener noreferrer\">日报 2026-11-03 ↗</a></li><li><a href=\"https://luckye1120.github.io/ai-project-daily/#date=2026-11-04\" target=\"_blank\" rel=\"noopener noreferrer\">日报 2026-11-04 ↗</a></li><li><a href=\"https://luckye1120.github.io/ai-project-daily/#date=2026-11-05\" target=\"_blank\" rel=\"noopener noreferrer\">日报 2026-11-05 ↗</a></li><li><a href=\"https://luckye1120.github.io/ai-project-daily/#date=2026-11-06\" target=\"_blank\" rel=\"noopener noreferrer\">日报 2026-11-06 ↗</a></li><li><a href=\"https://luckye1120.github.io/ai-project-daily/#date=2026-11-09\" target=\"_blank\" rel=\"noopener noreferrer\">日报 2026-11-09 ↗</a></li><li><a href=\"https://luckye1120.github.io/ai-project-daily/#date=2026-11-10\" target=\"_blank\" rel=\"noopener noreferrer\">日报 2026-11-10 ↗</a></li><li><a href=\"https://luckye1120.github.io/ai-project-daily/#date=2026-11-11\" target=\"_blank\" rel=\"noopener noreferrer\">日报 2026-11-11 ↗</a></li><li><a href=\"https://luckye1120.github.io/ai-project-daily/#date=2026-11-17\" target=\"_blank\" rel=\"noopener noreferrer\">日报 2026-11-17 ↗</a></li></ul>"
   },
   {
     "month": "2026-10",

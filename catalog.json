@@ -92,5 +92,9 @@
   "openai/mcpfs": "Agent 基础能力",
   "hkuds/game-anything": "AI 编程与工程 Skill",
   "baidu/unlimited-svg": "设计与可视化",
-  "google-labs-code/stitch-skills": "设计与可视化"
+  "google-labs-code/stitch-skills": "设计与可视化",
+  "voltagent/awesome-design-md": "设计与可视化",
+  "magnitudedev/magnitude": "Agent 基础能力",
+  "vuilabsai/luna-translator": "音视频创作",
+  "google/anneal": "自动化测试"
 }
