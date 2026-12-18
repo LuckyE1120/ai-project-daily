@@ -102,5 +102,9 @@
   "lymvista/deskdive": "Agent 基础能力",
   "hejingzhouai/geminidock": "Agent 基础能力",
   "erkamyaman/sleepytoken": "Agent 协作与编排",
-  "dominikscholz/walzer": "音视频创作"
+  "dominikscholz/walzer": "音视频创作",
+  "sirillm/siri-llm": "Agent 基础能力",
+  "naklecha/caramel-2": "音视频创作",
+  "xzx34/paperdraw": "科研与数据分析",
+  "huizhi-ai/ai-iam": "Agent 基础能力"
 }
