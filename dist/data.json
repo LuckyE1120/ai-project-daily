@@ -1,5 +1,248 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "AI 项目日报 · 2026-12-21",
+    "filename": "AI项目日报-2026-12-21.md",
+    "text": "# AI 项目日报 · 2026-12-21\n\n检索日期：2026 年 12 月 21 日（北京时间）。本期覆盖 12 月 19—21 日，周末没有归档，合并记录，不补写逐日历史。  \n关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次仍未取得第三方七天趋势榜，不提供周增量或名次。  \n对照：[12 月 18 日日报](./AI项目日报-2026-12-18.md)及此前全部归档。首次收录不等于首次发布。\n\n## 今日重点\n\n新增三个项目：为 Agent 准备的 3D 建模与渲染引擎 Bob、带 MCP 接口的预训练知识库 pretrain-index，以及用 Rust 重写并提供 30 个 MCP 工具的 box-adb。已收录项目里，HyperFrames 更新到 v0.10.58，Opensky 更新到 v0.9.8，DeskDive 更新到 v0.4.1。\n\n本次检索结果中还有多个仿冒软件、刷量导航站和绕过签名安装的仓库，用途无法核实或存在风险，均未收录。本期全部为官方资料核验，没有安装软件、运行模型、连接设备或渲染画面。\n\n## 首次收录项目\n\n| 项目 | 官方资料核实的用途 | 关注度依据与口径 | 体验入口与前置条件 | 建议先验证什么 |\n|---|---|---|---|---|\n| [Bob](https://github.com/Bndrwe/bob) | 面向 Agent 的 3D 建模、布光和路径追踪引擎，单个 1.15 MB 静态二进制；Agent 写简短脚本，引擎返回水密性、孔洞、体积等检查结果，并可导出 GLB、STL 和渲染图。 | GitHub API 12-21 快照 2,411 Star，仓库创建于北京时间 12-19。当前累计值，不是周增量。 | Linux 原生运行，macOS 与 Windows 通过 Docker 或 WSL；安装脚本同时配置 MCP 服务。v1.0.1 于北京时间 12-21 07:45 发布。 | 先让 Agent 做一个简单零件，核对水密性提示和导出文件能否在 Blender 打开。 |\n| [pretrain-index](https://github.com/Sudhendra/pretrain-index) | 以 Markdown 为主的预训练技术索引和轻量图谱，收录 354 项技术、1,450 条关系和 1,104 个已核验来源，提供 REST 接口、在线文档和只读 MCP 服务。 | GitHub API 12-21 快照 925 Star，创建于北京时间 12-20。当前累计值。 | 本地需要 Node.js 22.12+；提供在线站点、远程 MCP 地址和本地 stdio 两种接入。语料标注为 CC0 1.0，仓库许可字段未被识别。 | 先用远程只读 MCP 查一个熟悉的技术，再打开它引用的来源核对结论。 |\n| [box-adb](https://github.com/bizbox-asia/box-adb) | 用 Rust 重写的 ADB 客户端和设备自动化工具，包含命令行、MCP 服务和投屏，支持结构化界面树、节点点击、文本输入、截图、文件传输和日志。 | GitHub API 12-21 快照 82 Star，创建于北京时间 12-20。当前累计值。 | 需要本机已运行的 ADB 服务，不替换守护进程。README 明确写着目前尚未开源，只建议在沙箱中试用。 | 只在测试设备上对比一次截图和界面树耗时，并确认停止和清理行为。 |\n\n关注度来源为各仓库的 GitHub API 页面，例如 [Bob](https://api.github.com/repos/Bndrwe/bob)、[pretrain-index](https://api.github.com/repos/Sudhendra/pretrain-index)。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。\n\n关注度来源为各仓库的 GitHub API 页面，例如 [Bob](https://api.github.com/repos/Bndrwe/bob)、[pretrain-index](https://api.github.com/repos/Sudhendra/pretrain-index)。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。\n\n## 体验路径与限制\n\n### Bob：先验证检查结果，再相信渲染图\n\n[README](https://github.com/Bndrwe/bob)说明核心语言很短，Agent 可以读取每个零件的检查结果并自行修正，也可通过 MCP 批量生成多个变体。README 中的速度对比是项目方基准，测试集和比较对象都有限，本期没有复现。官方发布页提供单个 Linux 二进制，macOS 与 Windows 走容器或 WSL，使用前先确认自己的环境。\n\n### pretrain-index：把来源一起读\n\n[README](https://github.com/Sudhendra/pretrain-index)强调每条经验指标都要有来源和定位，并按证据强度分成五档。它提供 13 个只读 MCP 工具和在线接口。语料由 AI 辅助整理，作者也说明可能存在错误或过时结论，引用前应打开原始论文或代码核对。远程 MCP 意味着查询内容会发送到该站点。\n\n### box-adb：先确认开源状态\n\n[README](https://github.com/bizbox-asia/box-adb)写明项目目前尚未开源，只建议在沙箱中试用。仓库元数据显示 Apache-2.0，与 README 的说明不一致，授权状态需要向作者确认。基准数据来自作者在两台设备上的自测，并注明对比不公平，因为 adb 每次命令都要付出启动开销。\n\n## 已有项目的重要更新\n\n| 项目 | 官方核实的更新 | 更新日期与证据 | 体验前提 | 建议验证 |\n|---|---|---|---|---|\n| [HyperFrames](https://github.com/heygen-com/hyperframes) | v0.10.57 修复 iOS 上暂停视频跳到结尾后黑屏；v0.10.58 支持在抠除静帧背景时单独导出背景图，并修正 VTT 字幕在空行处被合并。 | 官方正式发版，北京时间 12-20 22:10 与 12-21 05:18。 | 项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。 | 用一张静帧测试背景导出，再检查带空行的 VTT 字幕时间轴。 |\n| [Opensky](https://github.com/saadkamal/opensky) | v0.9.8 支持用语音说\"Stop\"结束会话、恢复监听和回车发送文字请求，修复超时后的迟到指令、Windows 缩放下的点击偏移和浏览器方向键漏按。 | 官方发版，北京时间 12-21 03:57。 | 0.9.8 各平台安装包；语音功能需要麦克风。 | 分别用语音和文字发起一次请求，确认停止、恢复监听和点击位置。 |\n| [DeskDive](https://github.com/lymvista/DeskDive) | v0.4.1 合并 30 项改动：二进制瘦身到约 10 至 14 MB，新增默认关闭的本地录屏、俄语界面，并改进语音、Wayland 和音频恢复。 | 官方发版，北京时间 12-20 08:50。 | v0.4.1 预编译包；从 v0.3 升级需先读官方升级说明。 | 确认录屏默认关闭且不能被模型或 MCP 触发，再测试紧急停止。 |\n\nLuna Translator 仍是 v0.3.4，Chrome DevTools MCP 仍是 v1.17.0，FreeHand 仍是 v0.1.5，12 月 18 日之后没有新的正式发版。\n\n## 归档与执行范围\n\n- 对照全部 34 期归档，本期三个项目均为首次收录；HyperFrames、Opensky、DeskDive 只补充新发版。\n- 11 月正式月报已归档，无需补生成：[11 月月报](https://luckye1120.github.io/ai-project-daily/#view=monthly&month=2026-11)。\n- 本期在本地仓库写入日报、更新用途分类并执行构建与检查，再正常推送；本聊天 `outputs/` 下的日报备份同步保存。\n\n## 来源\n\n- 新项目：[Bob](https://github.com/Bndrwe/bob)、[Bob v1.0.1](https://github.com/Bndrwe/bob/releases/tag/v1.0.1)、[pretrain-index](https://github.com/Sudhendra/pretrain-index)、[box-adb](https://github.com/bizbox-asia/box-adb)\n- 发版：[HyperFrames v0.10.58](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58)、[Opensky v0.9.8](https://github.com/saadkamal/opensky/releases/tag/v0.9.8)、[DeskDive v0.4.1](https://github.com/lymvista/DeskDive/releases/tag/v0.4.1)\n",
+    "html": "<h2>AI 项目日报 · 2026-12-21</h2>\n<p>检索日期：2026 年 12 月 21 日（北京时间）。本期覆盖 12 月 19—21 日，周末没有归档，合并记录，不补写逐日历史。 关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次仍未取得第三方七天趋势榜，不提供周增量或名次。 对照：<a href=\"#date=2026-12-18\">12 月 18 日日报</a>及此前全部归档。首次收录不等于首次发布。</p>\n<h3>今日重点</h3>\n<p>新增三个项目：为 Agent 准备的 3D 建模与渲染引擎 Bob、带 MCP 接口的预训练知识库 pretrain-index，以及用 Rust 重写并提供 30 个 MCP 工具的 box-adb。已收录项目里，HyperFrames 更新到 v0.10.58，Opensky 更新到 v0.9.8，DeskDive 更新到 v0.4.1。</p>\n<p>本次检索结果中还有多个仿冒软件、刷量导航站和绕过签名安装的仓库，用途无法核实或存在风险，均未收录。本期全部为官方资料核验，没有安装软件、运行模型、连接设备或渲染画面。</p>\n<h3>首次收录项目</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方资料核实的用途</th><th scope=\"col\">关注度依据与口径</th><th scope=\"col\">体验入口与前置条件</th><th scope=\"col\">建议先验证什么</th></tr></thead><tbody><tr><td><a href=\"https://github.com/Bndrwe/bob\" target=\"_blank\" rel=\"noopener noreferrer\">Bob ↗</a></td><td>面向 Agent 的 3D 建模、布光和路径追踪引擎，单个 1.15 MB 静态二进制；Agent 写简短脚本，引擎返回水密性、孔洞、体积等检查结果，并可导出 GLB、STL 和渲染图。</td><td>GitHub API 12-21 快照 2,411 Star，仓库创建于北京时间 12-19。当前累计值，不是周增量。</td><td>Linux 原生运行，macOS 与 Windows 通过 Docker 或 WSL；安装脚本同时配置 MCP 服务。v1.0.1 于北京时间 12-21 07:45 发布。</td><td>先让 Agent 做一个简单零件，核对水密性提示和导出文件能否在 Blender 打开。</td></tr><tr><td><a href=\"https://github.com/Sudhendra/pretrain-index\" target=\"_blank\" rel=\"noopener noreferrer\">pretrain-index ↗</a></td><td>以 Markdown 为主的预训练技术索引和轻量图谱，收录 354 项技术、1,450 条关系和 1,104 个已核验来源，提供 REST 接口、在线文档和只读 MCP 服务。</td><td>GitHub API 12-21 快照 925 Star，创建于北京时间 12-20。当前累计值。</td><td>本地需要 Node.js 22.12+；提供在线站点、远程 MCP 地址和本地 stdio 两种接入。语料标注为 CC0 1.0，仓库许可字段未被识别。</td><td>先用远程只读 MCP 查一个熟悉的技术，再打开它引用的来源核对结论。</td></tr><tr><td><a href=\"https://github.com/bizbox-asia/box-adb\" target=\"_blank\" rel=\"noopener noreferrer\">box-adb ↗</a></td><td>用 Rust 重写的 ADB 客户端和设备自动化工具，包含命令行、MCP 服务和投屏，支持结构化界面树、节点点击、文本输入、截图、文件传输和日志。</td><td>GitHub API 12-21 快照 82 Star，创建于北京时间 12-20。当前累计值。</td><td>需要本机已运行的 ADB 服务，不替换守护进程。README 明确写着目前尚未开源，只建议在沙箱中试用。</td><td>只在测试设备上对比一次截图和界面树耗时，并确认停止和清理行为。</td></tr></tbody></table></div>\n<p>关注度来源为各仓库的 GitHub API 页面，例如 <a href=\"https://api.github.com/repos/Bndrwe/bob\" target=\"_blank\" rel=\"noopener noreferrer\">Bob ↗</a>、<a href=\"https://api.github.com/repos/Sudhendra/pretrain-index\" target=\"_blank\" rel=\"noopener noreferrer\">pretrain-index ↗</a>。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。</p>\n<p>关注度来源为各仓库的 GitHub API 页面，例如 <a href=\"https://api.github.com/repos/Bndrwe/bob\" target=\"_blank\" rel=\"noopener noreferrer\">Bob ↗</a>、<a href=\"https://api.github.com/repos/Sudhendra/pretrain-index\" target=\"_blank\" rel=\"noopener noreferrer\">pretrain-index ↗</a>。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。</p>\n<h3>体验路径与限制</h3>\n<h4>Bob：先验证检查结果，再相信渲染图</h4>\n<p><a href=\"https://github.com/Bndrwe/bob\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>说明核心语言很短，Agent 可以读取每个零件的检查结果并自行修正，也可通过 MCP 批量生成多个变体。README 中的速度对比是项目方基准，测试集和比较对象都有限，本期没有复现。官方发布页提供单个 Linux 二进制，macOS 与 Windows 走容器或 WSL，使用前先确认自己的环境。</p>\n<h4>pretrain-index：把来源一起读</h4>\n<p><a href=\"https://github.com/Sudhendra/pretrain-index\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>强调每条经验指标都要有来源和定位，并按证据强度分成五档。它提供 13 个只读 MCP 工具和在线接口。语料由 AI 辅助整理，作者也说明可能存在错误或过时结论，引用前应打开原始论文或代码核对。远程 MCP 意味着查询内容会发送到该站点。</p>\n<h4>box-adb：先确认开源状态</h4>\n<p><a href=\"https://github.com/bizbox-asia/box-adb\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>写明项目目前尚未开源，只建议在沙箱中试用。仓库元数据显示 Apache-2.0，与 README 的说明不一致，授权状态需要向作者确认。基准数据来自作者在两台设备上的自测，并注明对比不公平，因为 adb 每次命令都要付出启动开销。</p>\n<h3>已有项目的重要更新</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方核实的更新</th><th scope=\"col\">更新日期与证据</th><th scope=\"col\">体验前提</th><th scope=\"col\">建议验证</th></tr></thead><tbody><tr><td><a href=\"https://github.com/heygen-com/hyperframes\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames ↗</a></td><td>v0.10.57 修复 iOS 上暂停视频跳到结尾后黑屏；v0.10.58 支持在抠除静帧背景时单独导出背景图，并修正 VTT 字幕在空行处被合并。</td><td>官方正式发版，北京时间 12-20 22:10 与 12-21 05:18。</td><td>项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。</td><td>用一张静帧测试背景导出，再检查带空行的 VTT 字幕时间轴。</td></tr><tr><td><a href=\"https://github.com/saadkamal/opensky\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky ↗</a></td><td>v0.9.8 支持用语音说&quot;Stop&quot;结束会话、恢复监听和回车发送文字请求，修复超时后的迟到指令、Windows 缩放下的点击偏移和浏览器方向键漏按。</td><td>官方发版，北京时间 12-21 03:57。</td><td>0.9.8 各平台安装包；语音功能需要麦克风。</td><td>分别用语音和文字发起一次请求，确认停止、恢复监听和点击位置。</td></tr><tr><td><a href=\"https://github.com/lymvista/DeskDive\" target=\"_blank\" rel=\"noopener noreferrer\">DeskDive ↗</a></td><td>v0.4.1 合并 30 项改动：二进制瘦身到约 10 至 14 MB，新增默认关闭的本地录屏、俄语界面，并改进语音、Wayland 和音频恢复。</td><td>官方发版，北京时间 12-20 08:50。</td><td>v0.4.1 预编译包；从 v0.3 升级需先读官方升级说明。</td><td>确认录屏默认关闭且不能被模型或 MCP 触发，再测试紧急停止。</td></tr></tbody></table></div>\n<p>Luna Translator 仍是 v0.3.4，Chrome DevTools MCP 仍是 v1.17.0，FreeHand 仍是 v0.1.5，12 月 18 日之后没有新的正式发版。</p>\n<h3>归档与执行范围</h3>\n<ul><li>对照全部 34 期归档，本期三个项目均为首次收录；HyperFrames、Opensky、DeskDive 只补充新发版。</li><li>11 月正式月报已归档，无需补生成：<a href=\"https://luckye1120.github.io/ai-project-daily/#view=monthly&amp;month=2026-11\" target=\"_blank\" rel=\"noopener noreferrer\">11 月月报 ↗</a>。</li><li>本期在本地仓库写入日报、更新用途分类并执行构建与检查，再正常推送；本聊天 <code>outputs/</code> 下的日报备份同步保存。</li></ul>\n<h3>来源</h3>\n<ul><li>新项目：<a href=\"https://github.com/Bndrwe/bob\" target=\"_blank\" rel=\"noopener noreferrer\">Bob ↗</a>、<a href=\"https://github.com/Bndrwe/bob/releases/tag/v1.0.1\" target=\"_blank\" rel=\"noopener noreferrer\">Bob v1.0.1 ↗</a>、<a href=\"https://github.com/Sudhendra/pretrain-index\" target=\"_blank\" rel=\"noopener noreferrer\">pretrain-index ↗</a>、<a href=\"https://github.com/bizbox-asia/box-adb\" target=\"_blank\" rel=\"noopener noreferrer\">box-adb ↗</a></li><li>发版：<a href=\"https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames v0.10.58 ↗</a>、<a href=\"https://github.com/saadkamal/opensky/releases/tag/v0.9.8\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky v0.9.8 ↗</a>、<a href=\"https://github.com/lymvista/DeskDive/releases/tag/v0.4.1\" target=\"_blank\" rel=\"noopener noreferrer\">DeskDive v0.4.1 ↗</a></li></ul>",
+    "projects": [
+      {
+        "name": "Bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "面向 Agent 的 3D 建模、布光和路径追踪引擎，单个 1.15 MB 静态二进制；Agent 写简短脚本，引擎返回水密性、孔洞、体积等检查结果，并可导出 GLB、STL 和渲染图。",
+        "signal": "GitHub API 12-21 快照 2,411 Star，仓库创建于北京时间 12-19。当前累计值，不是周增量。"
+      },
+      {
+        "name": "pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "以 Markdown 为主的预训练技术索引和轻量图谱，收录 354 项技术、1,450 条关系和 1,104 个已核验来源，提供 REST 接口、在线文档和只读 MCP 服务。",
+        "signal": "GitHub API 12-21 快照 925 Star，创建于北京时间 12-20。当前累计值。"
+      },
+      {
+        "name": "box-adb",
+        "url": "https://github.com/bizbox-asia/box-adb",
+        "description": "用 Rust 重写的 ADB 客户端和设备自动化工具，包含命令行、MCP 服务和投屏，支持结构化界面树、节点点击、文本输入、截图、文件传输和日志。",
+        "signal": "GitHub API 12-21 快照 82 Star，创建于北京时间 12-20。当前累计值。"
+      }
+    ],
+    "observations": [
+      {
+        "name": "Bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "面向 Agent 的 3D 建模、布光和路径追踪引擎，单个 1.15 MB 静态二进制；Agent 写简短脚本，引擎返回水密性、孔洞、体积等检查结果，并可导出 GLB、STL 和渲染图。",
+        "signal": "GitHub API 12-21 快照 2,411 Star，仓库创建于北京时间 12-19。当前累计值，不是周增量。"
+      },
+      {
+        "name": "pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "以 Markdown 为主的预训练技术索引和轻量图谱，收录 354 项技术、1,450 条关系和 1,104 个已核验来源，提供 REST 接口、在线文档和只读 MCP 服务。",
+        "signal": "GitHub API 12-21 快照 925 Star，创建于北京时间 12-20。当前累计值。"
+      },
+      {
+        "name": "box-adb",
+        "url": "https://github.com/bizbox-asia/box-adb",
+        "description": "用 Rust 重写的 ADB 客户端和设备自动化工具，包含命令行、MCP 服务和投屏，支持结构化界面树、节点点击、文本输入、截图、文件传输和日志。",
+        "signal": "GitHub API 12-21 快照 82 Star，创建于北京时间 12-20。当前累计值。"
+      },
+      {
+        "name": "HyperFrames",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "v0.10.57 修复 iOS 上暂停视频跳到结尾后黑屏；v0.10.58 支持在抠除静帧背景时单独导出背景图，并修正 VTT 字幕在空行处被合并。",
+        "signal": "官方正式发版，北京时间 12-20 22:10 与 12-21 05:18。"
+      },
+      {
+        "name": "Opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "v0.9.8 支持用语音说\"Stop\"结束会话、恢复监听和回车发送文字请求，修复超时后的迟到指令、Windows 缩放下的点击偏移和浏览器方向键漏按。",
+        "signal": "官方发版，北京时间 12-21 03:57。"
+      },
+      {
+        "name": "DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "v0.4.1 合并 30 项改动：二进制瘦身到约 10 至 14 MB，新增默认关闭的本地录屏、俄语界面，并改进语音、Wayland 和音频恢复。",
+        "signal": "官方发版，北京时间 12-20 08:50。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "AI 项目日报 · 2026-12-18",
+    "filename": "AI项目日报-2026-12-18.md",
+    "text": "# AI 项目日报 · 2026-12-18\n\n检索日期：2026 年 12 月 18 日（北京时间）。本期收录 12 月 16—17 日新建的项目，并补充 12 月 17 日之后的官方发版。  \n关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次仍未取得第三方七天趋势榜，不提供周增量或名次。  \n对照：[12 月 17 日日报](./AI项目日报-2026-12-17.md)及此前全部归档。首次收录不等于首次发布。\n\n## 今日重点\n\n新增四个项目：把 Siri 的通用问答和画图换成自己模型的 Siri 大模型、可在 Mac 上离线运行的语音合成模型 Caramel-2、为论文画图表的 Agent 工具 PaperDraw，以及面向人和 Agent 的身份与 MCP 网关治理平台 AI-IAM。\n\n昨天收录的三个桌面 Agent 都在 12 月 17 日发布了新版本，Chrome DevTools MCP 也更新到 v1.17.0。本期全部为官方资料核验，没有安装软件、授予系统权限、运行模型或渲染视频。\n\n## 首次收录项目\n\n| 项目 | 官方资料核实的用途 | 关注度依据与口径 | 体验入口与前置条件 | 建议先验证什么 |\n|---|---|---|---|---|\n| [Siri 大模型](https://github.com/SirilLM/siri-llm) | 通过 Surge、Loon、Quantumult X、Stash、Shadowrocket 拦截千问的请求，把 Siri 的通用问答、写作工具和视觉智能改发给自己配置的大模型，并支持联网搜索和改图。 | GitHub API 12-18 快照 1,607 Star，仓库创建于北京时间 12-16。当前累计值，不是周增量。 | 需要上述任一工具开启 MITM 并信任证书；macOS 上证书要信任到系统级。密钥和模型在设置面板或模块参数里填写。 | 先确认能接受对系统流量做中间人解密，再用非敏感账号测试一次问答。 |\n| [Caramel-2](https://github.com/naklecha/caramel-2) | 1.1B 参数的文本转语音模型，提供男女两种英文声音和六种语气，可写出停顿、迟疑和笑声，并支持流式输出与本地网页试听。 | GitHub API 12-18 快照 685 Star，创建于北京时间 12-16。当前累计值。 | 面向 Apple Silicon 的 Mac，约需 4 GB 磁盘和 2.4 GB 权重；需要 uv 与 ffmpeg。官方只测过 Mac。 | 先合成一句带停顿的短句，核对读音、停顿长度和音量，再做多句。 |\n| [PaperDraw](https://github.com/xzx34/PaperDraw) | 面向论文图表的 Agent 工具：多个模型独立绘制同一张图，人工挑选后再修改、核对并装回 LaTeX 源文件，覆盖首图、实验图表和附录。 | GitHub API 12-18 快照 641 Star，创建于北京时间 12-16。当前累计值。 | macOS、Linux 或 WSL；Python 3.10+、Chrome 或 Chromium、tectonic 或 latexmk。内置 Claude Code 和 Codex 接口。 | 用一篇接近完成的论文草稿只画首图，比较四张初稿后再决定是否继续。 |\n| [AI-IAM](https://github.com/huizhi-ai/AI-IAM) | 自托管的多租户身份与权限平台：区分人和 Agent 的令牌受众，签发单一用途密钥，并提供可审计的 MCP 网关，按权限过滤工具列表并记录每次调用。 | GitHub API 12-18 快照 451 Star，创建于北京时间 12-16。当前累计值。 | 需要 Docker、Java 17+、Node.js 20+；本地可用 make 启动核心、管理台和示例 MCP 网关。 | 先跑自带的端到端示例，确认门户令牌在 AI 与 MCP 网关被拒绝、密钥按范围生效。 |\n\n关注度来源为各仓库的 GitHub API 页面，例如 [Siri 大模型](https://api.github.com/repos/SirilLM/siri-llm)、[PaperDraw](https://api.github.com/repos/xzx34/PaperDraw)。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。\n\n## 体验路径与限制\n\n### Siri 大模型：先确认能接受流量解密\n\n[使用说明](https://github.com/SirilLM/siri-llm/blob/main/docs/USAGE.md)写明它拦截千问的对话、账号信息和图片请求，在手机本地改发给你配置的模型，对话内容不再发给千问。前提是对系统流量做中间人解密并信任证书，macOS 上还要把证书信任到系统级。密钥由你自己提供，项目声明仅供学习交流。README 标注部分工具组合没有真机验证，设置面板的新界面也还没在真机上看过。\n\n### Caramel-2：先确认硬件和语言\n\n[README](https://github.com/naklecha/caramel-2)说明模型在 Apple Silicon 的 Mac 上离线运行，目前只有英文声音；官方明确没有在 Mac 以外的硬件上测试过，其他环境需要自行移植并核对读音。停顿标签只是提示，实际长度会变化。模型可免费使用，包括商用。\n\n### PaperDraw：先算清模型消耗\n\n[README](https://github.com/xzx34/PaperDraw)要求 Agent 能读取论文和数据，首次调用前会列出使用的模型服务并征求同意。示例的四张首版共消耗约 20 万输出 token 和 870 万输入 token，官方建议使用两个模型家族增加差异。审美判断保留给人，工具不替代作者选择。\n\n### AI-IAM：先跑本地示例再谈生产\n\n[README](https://github.com/huizhi-ai/AI-IAM)给出 make 启动核心、管理台和示例 MCP 网关的步骤，以及一条命令验证跨受众令牌拒绝、密钥范围和 MCP 工具调用的端到端示例。生产模式要求 RS256 密钥、内部 API 密钥和非通配 CORS，缺一项就拒绝启动。钉钉等组织同步为可选项。\n\n## 已有项目的重要更新\n\n| 项目 | 官方核实的更新 | 更新日期与证据 | 体验前提 | 建议验证 |\n|---|---|---|---|---|\n| [Freefall](https://github.com/walidboulanouar/freefall) | v0.3.0 汇总约 200 项改动：实时语音换用更快的默认模型并支持全双工，按键说话始终有反馈，Windows 安装器明显改进。 | 官方发版，北京时间 12-17 14:43。 | macOS 14+ Apple Silicon；安装包仍未做 Apple 签名。 | 用同一句语音对比新旧版本的首字延迟，并核对停止是否及时。 |\n| [Opensky](https://github.com/saadkamal/opensky) | v0.9.1 允许工作中继续用鼠标、减少打断，并从该版本起每天自动检查更新、退出时安装。 | 官方发版，北京时间 12-18 01:46。 | macOS、Windows、Linux 安装包，Mac 与 Windows 已签名。 | 先在设置里确认自动更新开关，再跑一次带等待的任务，确认鼠标操作不被打断。 |\n| [DeskDive](https://github.com/lymvista/DeskDive) | v0.3.0 改进指针移动和 HUD 动画，修复 X11 抓屏闪烁，支持 macOS 14+ 多显示器抓取，并把 Linux 构建基线固定到 Ubuntu 24.04。 | 官方发版，北京时间 12-17 15:42。 | v0.3.0 预编译包；Linux 需要较新的 glibc。 | 在多显示器环境确认坐标与抓屏一致，再测试一次停止和确认门。 |\n| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | v1.17.0 新增自定义性能轨道分析工具、浏览器窗口录制，并把中止信号传给页面工具；移除 take_snapshot 的 selector 参数，发布许可改为 BSD-3-Clause。 | 官方发版，北京时间 12-17 23:50。 | 受支持的 Node LTS、当前 Chrome 或 Chrome for Testing。 | 升级后重跑现有快照脚本，确认去掉 selector 后行为不变，并核对许可变化。 |\n\nHyperFrames 仍是 v0.10.46，Luna Translator 仍是 v0.3.4，FreeHand 仍是 v0.1.5，Anneal 仍是 alpha.19 预发布，昨天之后没有新的正式发版。\n\n## 归档与执行范围\n\n- 对照全部 33 期归档，本期四个项目均为首次收录；Freefall、Opensky、DeskDive 与 Chrome DevTools MCP 只补充新发版。\n- 11 月正式月报已归档，无需补生成：[11 月月报](https://luckye1120.github.io/ai-project-daily/#view=monthly&month=2026-11)。\n- 本地目录当前只读，无法写入本地备份或执行本地构建；原文通过已授权的 GitHub 接口提交，由仓库既有的 Actions 完成网站构建、检查与部署。\n\n## 来源\n\n- 新项目：[Siri 大模型](https://github.com/SirilLM/siri-llm)、[使用说明](https://github.com/SirilLM/siri-llm/blob/main/docs/USAGE.md)、[Caramel-2](https://github.com/naklecha/caramel-2)、[PaperDraw](https://github.com/xzx34/PaperDraw)、[AI-IAM](https://github.com/huizhi-ai/AI-IAM)\n- 发版：[Freefall v0.3.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0)、[Opensky v0.9.1](https://github.com/saadkamal/opensky/releases/tag/v0.9.1)、[DeskDive v0.3.0](https://github.com/lymvista/DeskDive/releases/tag/v0.3.0)、[Chrome DevTools MCP v1.17.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0)\n",
+    "html": "<h2>AI 项目日报 · 2026-12-18</h2>\n<p>检索日期：2026 年 12 月 18 日（北京时间）。本期收录 12 月 16—17 日新建的项目，并补充 12 月 17 日之后的官方发版。 关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次仍未取得第三方七天趋势榜，不提供周增量或名次。 对照：<a href=\"#date=2026-12-17\">12 月 17 日日报</a>及此前全部归档。首次收录不等于首次发布。</p>\n<h3>今日重点</h3>\n<p>新增四个项目：把 Siri 的通用问答和画图换成自己模型的 Siri 大模型、可在 Mac 上离线运行的语音合成模型 Caramel-2、为论文画图表的 Agent 工具 PaperDraw，以及面向人和 Agent 的身份与 MCP 网关治理平台 AI-IAM。</p>\n<p>昨天收录的三个桌面 Agent 都在 12 月 17 日发布了新版本，Chrome DevTools MCP 也更新到 v1.17.0。本期全部为官方资料核验，没有安装软件、授予系统权限、运行模型或渲染视频。</p>\n<h3>首次收录项目</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方资料核实的用途</th><th scope=\"col\">关注度依据与口径</th><th scope=\"col\">体验入口与前置条件</th><th scope=\"col\">建议先验证什么</th></tr></thead><tbody><tr><td><a href=\"https://github.com/SirilLM/siri-llm\" target=\"_blank\" rel=\"noopener noreferrer\">Siri 大模型 ↗</a></td><td>通过 Surge、Loon、Quantumult X、Stash、Shadowrocket 拦截千问的请求，把 Siri 的通用问答、写作工具和视觉智能改发给自己配置的大模型，并支持联网搜索和改图。</td><td>GitHub API 12-18 快照 1,607 Star，仓库创建于北京时间 12-16。当前累计值，不是周增量。</td><td>需要上述任一工具开启 MITM 并信任证书；macOS 上证书要信任到系统级。密钥和模型在设置面板或模块参数里填写。</td><td>先确认能接受对系统流量做中间人解密，再用非敏感账号测试一次问答。</td></tr><tr><td><a href=\"https://github.com/naklecha/caramel-2\" target=\"_blank\" rel=\"noopener noreferrer\">Caramel-2 ↗</a></td><td>1.1B 参数的文本转语音模型，提供男女两种英文声音和六种语气，可写出停顿、迟疑和笑声，并支持流式输出与本地网页试听。</td><td>GitHub API 12-18 快照 685 Star，创建于北京时间 12-16。当前累计值。</td><td>面向 Apple Silicon 的 Mac，约需 4 GB 磁盘和 2.4 GB 权重；需要 uv 与 ffmpeg。官方只测过 Mac。</td><td>先合成一句带停顿的短句，核对读音、停顿长度和音量，再做多句。</td></tr><tr><td><a href=\"https://github.com/xzx34/PaperDraw\" target=\"_blank\" rel=\"noopener noreferrer\">PaperDraw ↗</a></td><td>面向论文图表的 Agent 工具：多个模型独立绘制同一张图，人工挑选后再修改、核对并装回 LaTeX 源文件，覆盖首图、实验图表和附录。</td><td>GitHub API 12-18 快照 641 Star，创建于北京时间 12-16。当前累计值。</td><td>macOS、Linux 或 WSL；Python 3.10+、Chrome 或 Chromium、tectonic 或 latexmk。内置 Claude Code 和 Codex 接口。</td><td>用一篇接近完成的论文草稿只画首图，比较四张初稿后再决定是否继续。</td></tr><tr><td><a href=\"https://github.com/huizhi-ai/AI-IAM\" target=\"_blank\" rel=\"noopener noreferrer\">AI-IAM ↗</a></td><td>自托管的多租户身份与权限平台：区分人和 Agent 的令牌受众，签发单一用途密钥，并提供可审计的 MCP 网关，按权限过滤工具列表并记录每次调用。</td><td>GitHub API 12-18 快照 451 Star，创建于北京时间 12-16。当前累计值。</td><td>需要 Docker、Java 17+、Node.js 20+；本地可用 make 启动核心、管理台和示例 MCP 网关。</td><td>先跑自带的端到端示例，确认门户令牌在 AI 与 MCP 网关被拒绝、密钥按范围生效。</td></tr></tbody></table></div>\n<p>关注度来源为各仓库的 GitHub API 页面，例如 <a href=\"https://api.github.com/repos/SirilLM/siri-llm\" target=\"_blank\" rel=\"noopener noreferrer\">Siri 大模型 ↗</a>、<a href=\"https://api.github.com/repos/xzx34/PaperDraw\" target=\"_blank\" rel=\"noopener noreferrer\">PaperDraw ↗</a>。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。</p>\n<h3>体验路径与限制</h3>\n<h4>Siri 大模型：先确认能接受流量解密</h4>\n<p><a href=\"https://github.com/SirilLM/siri-llm/blob/main/docs/USAGE.md\" target=\"_blank\" rel=\"noopener noreferrer\">使用说明 ↗</a>写明它拦截千问的对话、账号信息和图片请求，在手机本地改发给你配置的模型，对话内容不再发给千问。前提是对系统流量做中间人解密并信任证书，macOS 上还要把证书信任到系统级。密钥由你自己提供，项目声明仅供学习交流。README 标注部分工具组合没有真机验证，设置面板的新界面也还没在真机上看过。</p>\n<h4>Caramel-2：先确认硬件和语言</h4>\n<p><a href=\"https://github.com/naklecha/caramel-2\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>说明模型在 Apple Silicon 的 Mac 上离线运行，目前只有英文声音；官方明确没有在 Mac 以外的硬件上测试过，其他环境需要自行移植并核对读音。停顿标签只是提示，实际长度会变化。模型可免费使用，包括商用。</p>\n<h4>PaperDraw：先算清模型消耗</h4>\n<p><a href=\"https://github.com/xzx34/PaperDraw\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>要求 Agent 能读取论文和数据，首次调用前会列出使用的模型服务并征求同意。示例的四张首版共消耗约 20 万输出 token 和 870 万输入 token，官方建议使用两个模型家族增加差异。审美判断保留给人，工具不替代作者选择。</p>\n<h4>AI-IAM：先跑本地示例再谈生产</h4>\n<p><a href=\"https://github.com/huizhi-ai/AI-IAM\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>给出 make 启动核心、管理台和示例 MCP 网关的步骤，以及一条命令验证跨受众令牌拒绝、密钥范围和 MCP 工具调用的端到端示例。生产模式要求 RS256 密钥、内部 API 密钥和非通配 CORS，缺一项就拒绝启动。钉钉等组织同步为可选项。</p>\n<h3>已有项目的重要更新</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方核实的更新</th><th scope=\"col\">更新日期与证据</th><th scope=\"col\">体验前提</th><th scope=\"col\">建议验证</th></tr></thead><tbody><tr><td><a href=\"https://github.com/walidboulanouar/freefall\" target=\"_blank\" rel=\"noopener noreferrer\">Freefall ↗</a></td><td>v0.3.0 汇总约 200 项改动：实时语音换用更快的默认模型并支持全双工，按键说话始终有反馈，Windows 安装器明显改进。</td><td>官方发版，北京时间 12-17 14:43。</td><td>macOS 14+ Apple Silicon；安装包仍未做 Apple 签名。</td><td>用同一句语音对比新旧版本的首字延迟，并核对停止是否及时。</td></tr><tr><td><a href=\"https://github.com/saadkamal/opensky\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky ↗</a></td><td>v0.9.1 允许工作中继续用鼠标、减少打断，并从该版本起每天自动检查更新、退出时安装。</td><td>官方发版，北京时间 12-18 01:46。</td><td>macOS、Windows、Linux 安装包，Mac 与 Windows 已签名。</td><td>先在设置里确认自动更新开关，再跑一次带等待的任务，确认鼠标操作不被打断。</td></tr><tr><td><a href=\"https://github.com/lymvista/DeskDive\" target=\"_blank\" rel=\"noopener noreferrer\">DeskDive ↗</a></td><td>v0.3.0 改进指针移动和 HUD 动画，修复 X11 抓屏闪烁，支持 macOS 14+ 多显示器抓取，并把 Linux 构建基线固定到 Ubuntu 24.04。</td><td>官方发版，北京时间 12-17 15:42。</td><td>v0.3.0 预编译包；Linux 需要较新的 glibc。</td><td>在多显示器环境确认坐标与抓屏一致，再测试一次停止和确认门。</td></tr><tr><td><a href=\"https://github.com/ChromeDevTools/chrome-devtools-mcp\" target=\"_blank\" rel=\"noopener noreferrer\">Chrome DevTools MCP ↗</a></td><td>v1.17.0 新增自定义性能轨道分析工具、浏览器窗口录制，并把中止信号传给页面工具；移除 take_snapshot 的 selector 参数，发布许可改为 BSD-3-Clause。</td><td>官方发版，北京时间 12-17 23:50。</td><td>受支持的 Node LTS、当前 Chrome 或 Chrome for Testing。</td><td>升级后重跑现有快照脚本，确认去掉 selector 后行为不变，并核对许可变化。</td></tr></tbody></table></div>\n<p>HyperFrames 仍是 v0.10.46，Luna Translator 仍是 v0.3.4，FreeHand 仍是 v0.1.5，Anneal 仍是 alpha.19 预发布，昨天之后没有新的正式发版。</p>\n<h3>归档与执行范围</h3>\n<ul><li>对照全部 33 期归档，本期四个项目均为首次收录；Freefall、Opensky、DeskDive 与 Chrome DevTools MCP 只补充新发版。</li><li>11 月正式月报已归档，无需补生成：<a href=\"https://luckye1120.github.io/ai-project-daily/#view=monthly&amp;month=2026-11\" target=\"_blank\" rel=\"noopener noreferrer\">11 月月报 ↗</a>。</li><li>本地目录当前只读，无法写入本地备份或执行本地构建；原文通过已授权的 GitHub 接口提交，由仓库既有的 Actions 完成网站构建、检查与部署。</li></ul>\n<h3>来源</h3>\n<ul><li>新项目：<a href=\"https://github.com/SirilLM/siri-llm\" target=\"_blank\" rel=\"noopener noreferrer\">Siri 大模型 ↗</a>、<a href=\"https://github.com/SirilLM/siri-llm/blob/main/docs/USAGE.md\" target=\"_blank\" rel=\"noopener noreferrer\">使用说明 ↗</a>、<a href=\"https://github.com/naklecha/caramel-2\" target=\"_blank\" rel=\"noopener noreferrer\">Caramel-2 ↗</a>、<a href=\"https://github.com/xzx34/PaperDraw\" target=\"_blank\" rel=\"noopener noreferrer\">PaperDraw ↗</a>、<a href=\"https://github.com/huizhi-ai/AI-IAM\" target=\"_blank\" rel=\"noopener noreferrer\">AI-IAM ↗</a></li><li>发版：<a href=\"https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0\" target=\"_blank\" rel=\"noopener noreferrer\">Freefall v0.3.0 ↗</a>、<a href=\"https://github.com/saadkamal/opensky/releases/tag/v0.9.1\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky v0.9.1 ↗</a>、<a href=\"https://github.com/lymvista/DeskDive/releases/tag/v0.3.0\" target=\"_blank\" rel=\"noopener noreferrer\">DeskDive v0.3.0 ↗</a>、<a href=\"https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0\" target=\"_blank\" rel=\"noopener noreferrer\">Chrome DevTools MCP v1.17.0 ↗</a></li></ul>",
+    "projects": [
+      {
+        "name": "Siri 大模型",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "description": "通过 Surge、Loon、Quantumult X、Stash、Shadowrocket 拦截千问的请求，把 Siri 的通用问答、写作工具和视觉智能改发给自己配置的大模型，并支持联网搜索和改图。",
+        "signal": "GitHub API 12-18 快照 1,607 Star，仓库创建于北京时间 12-16。当前累计值，不是周增量。"
+      },
+      {
+        "name": "Caramel-2",
+        "url": "https://github.com/naklecha/caramel-2",
+        "description": "1.1B 参数的文本转语音模型，提供男女两种英文声音和六种语气，可写出停顿、迟疑和笑声，并支持流式输出与本地网页试听。",
+        "signal": "GitHub API 12-18 快照 685 Star，创建于北京时间 12-16。当前累计值。"
+      },
+      {
+        "name": "PaperDraw",
+        "url": "https://github.com/xzx34/PaperDraw",
+        "description": "面向论文图表的 Agent 工具：多个模型独立绘制同一张图，人工挑选后再修改、核对并装回 LaTeX 源文件，覆盖首图、实验图表和附录。",
+        "signal": "GitHub API 12-18 快照 641 Star，创建于北京时间 12-16。当前累计值。"
+      },
+      {
+        "name": "AI-IAM",
+        "url": "https://github.com/huizhi-ai/AI-IAM",
+        "description": "自托管的多租户身份与权限平台：区分人和 Agent 的令牌受众，签发单一用途密钥，并提供可审计的 MCP 网关，按权限过滤工具列表并记录每次调用。",
+        "signal": "GitHub API 12-18 快照 451 Star，创建于北京时间 12-16。当前累计值。"
+      }
+    ],
+    "observations": [
+      {
+        "name": "Siri 大模型",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "description": "通过 Surge、Loon、Quantumult X、Stash、Shadowrocket 拦截千问的请求，把 Siri 的通用问答、写作工具和视觉智能改发给自己配置的大模型，并支持联网搜索和改图。",
+        "signal": "GitHub API 12-18 快照 1,607 Star，仓库创建于北京时间 12-16。当前累计值，不是周增量。"
+      },
+      {
+        "name": "Caramel-2",
+        "url": "https://github.com/naklecha/caramel-2",
+        "description": "1.1B 参数的文本转语音模型，提供男女两种英文声音和六种语气，可写出停顿、迟疑和笑声，并支持流式输出与本地网页试听。",
+        "signal": "GitHub API 12-18 快照 685 Star，创建于北京时间 12-16。当前累计值。"
+      },
+      {
+        "name": "PaperDraw",
+        "url": "https://github.com/xzx34/PaperDraw",
+        "description": "面向论文图表的 Agent 工具：多个模型独立绘制同一张图，人工挑选后再修改、核对并装回 LaTeX 源文件，覆盖首图、实验图表和附录。",
+        "signal": "GitHub API 12-18 快照 641 Star，创建于北京时间 12-16。当前累计值。"
+      },
+      {
+        "name": "AI-IAM",
+        "url": "https://github.com/huizhi-ai/AI-IAM",
+        "description": "自托管的多租户身份与权限平台：区分人和 Agent 的令牌受众，签发单一用途密钥，并提供可审计的 MCP 网关，按权限过滤工具列表并记录每次调用。",
+        "signal": "GitHub API 12-18 快照 451 Star，创建于北京时间 12-16。当前累计值。"
+      },
+      {
+        "name": "Freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "v0.3.0 汇总约 200 项改动：实时语音换用更快的默认模型并支持全双工，按键说话始终有反馈，Windows 安装器明显改进。",
+        "signal": "官方发版，北京时间 12-17 14:43。"
+      },
+      {
+        "name": "Opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "v0.9.1 允许工作中继续用鼠标、减少打断，并从该版本起每天自动检查更新、退出时安装。",
+        "signal": "官方发版，北京时间 12-18 01:46。"
+      },
+      {
+        "name": "DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "v0.3.0 改进指针移动和 HUD 动画，修复 X11 抓屏闪烁，支持 macOS 14+ 多显示器抓取，并把 Linux 构建基线固定到 Ubuntu 24.04。",
+        "signal": "官方发版，北京时间 12-17 15:42。"
+      },
+      {
+        "name": "Chrome DevTools MCP",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "description": "v1.17.0 新增自定义性能轨道分析工具、浏览器窗口录制，并把中止信号传给页面工具；移除 take_snapshot 的 selector 参数，发布许可改为 BSD-3-Clause。",
+        "signal": "官方发版，北京时间 12-17 23:50。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "AI 项目日报 · 2026-12-17",
+    "filename": "AI项目日报-2026-12-17.md",
+    "text": "# AI 项目日报 · 2026-12-17\n\n检索日期：2026 年 12 月 17 日（北京时间）。本期覆盖 12 月 12—17 日，其中 12、13 日没有归档，本期合并记录，不补写逐日历史。  \n关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次未取得第三方七天趋势榜，因此不提供周增量或名次。  \n对照：[12 月 11 日日报](./AI项目日报-2026-12-11.md)及此前全部归档。首次收录不等于首次发布。\n\n## 今日重点\n\n这几天最集中的是\"用语音和屏幕操作电脑\"的开源 Agent：Freefall、Opensky、DeskDive 都在 12 月 14—15 日创建，并自称是 OpenAI Skydive 的开源替代。GeminiDock 把本机 Gemini.app 变成后台 MCP 子代理。sleepytoken 已发布 v1.1.0，Walzer 仍没有正式 Release。已收录项目里，HyperFrames 更新到 v0.10.46，Luna Translator 更新到 v0.3.4。\n\n本期全部为官方资料核验，没有安装软件、授予系统权限、运行 Agent、播放音频或渲染视频。\n\n## 首次收录项目\n\n| 项目 | 官方资料核实的用途 | 关注度依据与口径 | 体验入口与前置条件 | 建议先验证什么 |\n|---|---|---|---|---|\n| [Freefall](https://github.com/walidboulanouar/freefall) | macOS 语音加屏幕操作 Agent：把屏幕画面和语音交给规划模型，逐行执行点击、输入、滚动等命令，带安全闸门和 dry run 模式，可接任意模型或已登录的 Codex。 | GitHub API 12-17 快照 18,998 Star，仓库创建于北京时间 12-15。当前累计值，不是周增量。 | macOS 14+ 且仅支持 Apple Silicon；Windows、Linux 为预览。安装包未做 Apple 签名，需手动放行。需屏幕录制、辅助功能、输入监控权限。 | 先用 onboarding 的 dry run 或 Demo 模式，确认它只显示计划而不点击。 |\n| [Opensky](https://github.com/saadkamal/opensky) | 跨平台桌面 Agent：用语音或文字打开应用、指向按钮、点击、滚动和输入，可接 ChatGPT、Gemini Live，或用 Ollama 与 Whisper 离线运行。 | GitHub API 12-17 快照 3,047 Star，创建于北京时间 12-15。当前累计值。 | 提供 0.8.0 签名安装包，覆盖 macOS、Windows、Linux；需辅助功能与屏幕录制权限，语音另需麦克风。 | 不登录账号，先试内置的 label 和 open downloads 命令，再决定是否接模型。 |\n| [DeskDive](https://github.com/lymvista/DeskDive) | Rust 编写的桌面控制工具，编译为单个 16.3 MB 二进制，支持本地点击、停止和破坏性操作确认，并提供 stdio MCP 服务给 Claude Code、Codex 等调用。 | GitHub API 12-17 快照 1,233 Star，创建于北京时间 12-15。当前累计值。 | v0.2.0 提供 Linux、macOS、Windows 预编译包，源码需 Rust 1.89+；主要在 Linux X11 上测试。 | 先跑 doctor，确认抓屏与确认门生效，再让 Agent 发起一次可撤销的点击。 |\n| [GeminiDock](https://github.com/hejingzhouai/geminidock) | 把 macOS 本机已登录的 Gemini.app 任务模式封装成后台 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 调用，并回收结果文件。 | GitHub API 12-17 快照 849 Star，创建于北京时间 12-12。当前累计值。 | 仅支持 Apple Silicon 与 macOS 15+，需已登录并开通任务模式的 Gemini.app；Python 3.9+，本机编译 Swift 助手。 | 用一个只读调研任务验证后台投递、结果回收和追问，再考虑并发。 |\n| [sleepytoken](https://github.com/erkamyaman/sleepytoken) | 本机后台编排 CLI：从笔记、Agent 会话和待办提取想法，整理规格后调用已有编码 Agent，带限额接力、本地 Git 检查点和完成报告。 | GitHub API 12-17 快照 2,041 Star，创建于北京时间 12-08。当前累计值。 | v1.1.0 提供各平台二进制与校验文件；需已有、已登录的 Agent CLI。 | 只接测试笔记目录，先看 status、ideas 和 run --dry-run。 |\n| [Walzer](https://github.com/DominikScholz/walzer) | 音乐编程工具：JavaScript 歌曲编译为 JSON 乐谱，由 Rust/WASM 引擎播放，含浏览器编辑器、命令行 WAV 渲染和强度分层。 | GitHub API 12-17 快照 812 Star，创建于北京时间 12-08。当前累计值。 | 仓库尚无正式 Release；源码需 Node.js 22.12+，改引擎或用原生路线另需 Rust。 | 用内置音色写四至八小节循环，检查节奏和循环接缝，再导出 WAV。 |\n\n关注度来源为各仓库的 GitHub API 页面，例如 [Freefall](https://api.github.com/repos/walidboulanouar/freefall)、[Opensky](https://api.github.com/repos/saadkamal/opensky)。仓库创建时间只说明仓库何时建立，不证明技术首次出现；Star 是累计快照，不等于使用量或质量。\n\n## 体验路径与限制\n\n### 三个桌面 Agent：先看计划，再给系统权限\n\n三者都需要屏幕录制和辅助功能类权限，模型也可能误读指令、点错窗口或被页面内容诱导。[Freefall README](https://github.com/walidboulanouar/freefall)提供 dry run、默认后台模式和连按两次 Esc 停止，并说明本地 Whisper 只接受本机回环地址；[Opensky 安全说明](https://github.com/saadkamal/opensky/blob/main/SECURITY.md)逐项列出每种连接会外发什么，并提醒 Gemini Live 在静音时仍共享麦克风和主屏幕；[DeskDive README](https://github.com/lymvista/DeskDive)说明破坏性点击需要本地确认，MCP 调用不能绕过。\n\n初次体验建议用测试数据、关闭隐私窗口、逐步确认。Freefall 的 Windows 与 Linux 版本仍是预览，DeskDive 主要在 Linux X11 验证，Opensky 的各平台安装包已签名。README 里的延迟和体积数字是项目方陈述，本期没有实测。\n\n### GeminiDock：依赖本机 Gemini 客户端\n\n[README](https://github.com/hejingzhouai/geminidock)说明它通过 macOS 辅助功能 API 驱动已登录的 Gemini.app，不抓包、不反代、不提取凭据，并会在修改宿主配置前自动备份。可选的 Colab GPU 扩展需要另行授权。平台限制很硬，Intel Mac 与 Windows 不在支持范围内。\n\n### sleepytoken v1.1.0：版本口径已对齐\n\n[v1.1.0](https://github.com/erkamyaman/sleepytoken/releases/tag/v1.1.0)于北京时间 12 月 14 日 17:00 发布，修复了自定义 Agent 路径、笔记文件名大小写、限额等待解析、配置校验，以及把没有依据的回答标注为猜测等。它仍然调用已安装的 Agent，不提供模型；不同 CLI 的权限模式并不统一，先短时运行并检查报告。\n\n### Walzer：仍按源码版本使用\n\n[package.json](https://github.com/DominikScholz/walzer/blob/main/package.json)为 0.2.0，但[Changelog](https://github.com/DominikScholz/walzer/blob/main/CHANGELOG.md)仍有未发布变更，包括乐谱字段改名和缺采样时改为报错。语言处于早期阶段，应固定源码版本并按对应文档编写；交付时优先用许可明确的内置音色。\n\n## 已有项目的重要更新\n\n| 项目 | 官方核实的更新 | 更新日期与证据 | 体验前提 | 建议验证 |\n|---|---|---|---|---|\n| [HyperFrames](https://github.com/heygen-com/hyperframes) | v0.10.43 增加中韩文字体映射并缩短长视频检查；v0.10.44 支持按需安装社区 Skill；v0.10.45 增加时间轴导入格式；v0.10.46 修复隐藏页面占用解码器并限制并发探测。 | 官方正式发版，北京时间 12-14 至 12-15，共四个版本。 | 项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。 | 用同一个 10 秒项目检查字体、播放跳转与多次渲染后的内存变化。 |\n| [Luna Translator](https://github.com/VUILabsAI/Luna-Translator) | v0.3.4 修复上游断连和失败时的结束状态、字幕双轨时间轴、OBS 叠加去重，并加入长语音分段上限。 | 官方正式发版，北京时间 12-16 13:53。 | 已有社区部署并固定 0.3.4 镜像；真实翻译需模型服务。 | 在模拟会话导出双语字幕，再用自有短音频核对末句与后台暂停。 |\n\nFreeHand 仍是 v0.1.5，Chrome DevTools MCP 仍是 v1.16.0，没有新的正式发版。Anneal 在 12 月 17 日发布了 alpha.19 预发布版本，仍属实验阶段。\n\n## 归档与执行范围\n\n- 对照全部 32 期归档，本期六个项目均为首次收录；HyperFrames 与 Luna 只补充新发版。\n- 11 月正式月报已归档，无需补生成：[11 月月报](https://luckye1120.github.io/ai-project-daily/#view=monthly&month=2026-11)。\n- 本地目录当前只读，无法写入本地备份或执行本地构建；原文通过已授权的 GitHub 接口提交，由仓库既有的 Actions 完成网站构建、检查与部署。\n\n## 来源\n\n- 桌面 Agent：[Freefall](https://github.com/walidboulanouar/freefall)、[Opensky](https://github.com/saadkamal/opensky)、[Opensky 安全说明](https://github.com/saadkamal/opensky/blob/main/SECURITY.md)、[DeskDive](https://github.com/lymvista/DeskDive)\n- 其他新项目：[GeminiDock](https://github.com/hejingzhouai/geminidock)、[sleepytoken v1.1.0](https://github.com/erkamyaman/sleepytoken/releases/tag/v1.1.0)、[Walzer](https://github.com/DominikScholz/walzer)\n- 已有项目：[HyperFrames v0.10.46](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46)、[Luna v0.3.4](https://github.com/VUILabsAI/Luna-Translator/releases/tag/v0.3.4)、[Anneal alpha.19](https://github.com/google/anneal/releases/tag/anneal-v0.2.0-alpha.19)\n",
+    "html": "<h2>AI 项目日报 · 2026-12-17</h2>\n<p>检索日期：2026 年 12 月 17 日（北京时间）。本期覆盖 12 月 12—17 日，其中 12、13 日没有归档，本期合并记录，不补写逐日历史。 关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次未取得第三方七天趋势榜，因此不提供周增量或名次。 对照：<a href=\"#date=2026-12-11\">12 月 11 日日报</a>及此前全部归档。首次收录不等于首次发布。</p>\n<h3>今日重点</h3>\n<p>这几天最集中的是&quot;用语音和屏幕操作电脑&quot;的开源 Agent：Freefall、Opensky、DeskDive 都在 12 月 14—15 日创建，并自称是 OpenAI Skydive 的开源替代。GeminiDock 把本机 Gemini.app 变成后台 MCP 子代理。sleepytoken 已发布 v1.1.0，Walzer 仍没有正式 Release。已收录项目里，HyperFrames 更新到 v0.10.46，Luna Translator 更新到 v0.3.4。</p>\n<p>本期全部为官方资料核验，没有安装软件、授予系统权限、运行 Agent、播放音频或渲染视频。</p>\n<h3>首次收录项目</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方资料核实的用途</th><th scope=\"col\">关注度依据与口径</th><th scope=\"col\">体验入口与前置条件</th><th scope=\"col\">建议先验证什么</th></tr></thead><tbody><tr><td><a href=\"https://github.com/walidboulanouar/freefall\" target=\"_blank\" rel=\"noopener noreferrer\">Freefall ↗</a></td><td>macOS 语音加屏幕操作 Agent：把屏幕画面和语音交给规划模型，逐行执行点击、输入、滚动等命令，带安全闸门和 dry run 模式，可接任意模型或已登录的 Codex。</td><td>GitHub API 12-17 快照 18,998 Star，仓库创建于北京时间 12-15。当前累计值，不是周增量。</td><td>macOS 14+ 且仅支持 Apple Silicon；Windows、Linux 为预览。安装包未做 Apple 签名，需手动放行。需屏幕录制、辅助功能、输入监控权限。</td><td>先用 onboarding 的 dry run 或 Demo 模式，确认它只显示计划而不点击。</td></tr><tr><td><a href=\"https://github.com/saadkamal/opensky\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky ↗</a></td><td>跨平台桌面 Agent：用语音或文字打开应用、指向按钮、点击、滚动和输入，可接 ChatGPT、Gemini Live，或用 Ollama 与 Whisper 离线运行。</td><td>GitHub API 12-17 快照 3,047 Star，创建于北京时间 12-15。当前累计值。</td><td>提供 0.8.0 签名安装包，覆盖 macOS、Windows、Linux；需辅助功能与屏幕录制权限，语音另需麦克风。</td><td>不登录账号，先试内置的 label 和 open downloads 命令，再决定是否接模型。</td></tr><tr><td><a href=\"https://github.com/lymvista/DeskDive\" target=\"_blank\" rel=\"noopener noreferrer\">DeskDive ↗</a></td><td>Rust 编写的桌面控制工具，编译为单个 16.3 MB 二进制，支持本地点击、停止和破坏性操作确认，并提供 stdio MCP 服务给 Claude Code、Codex 等调用。</td><td>GitHub API 12-17 快照 1,233 Star，创建于北京时间 12-15。当前累计值。</td><td>v0.2.0 提供 Linux、macOS、Windows 预编译包，源码需 Rust 1.89+；主要在 Linux X11 上测试。</td><td>先跑 doctor，确认抓屏与确认门生效，再让 Agent 发起一次可撤销的点击。</td></tr><tr><td><a href=\"https://github.com/hejingzhouai/geminidock\" target=\"_blank\" rel=\"noopener noreferrer\">GeminiDock ↗</a></td><td>把 macOS 本机已登录的 Gemini.app 任务模式封装成后台 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 调用，并回收结果文件。</td><td>GitHub API 12-17 快照 849 Star，创建于北京时间 12-12。当前累计值。</td><td>仅支持 Apple Silicon 与 macOS 15+，需已登录并开通任务模式的 Gemini.app；Python 3.9+，本机编译 Swift 助手。</td><td>用一个只读调研任务验证后台投递、结果回收和追问，再考虑并发。</td></tr><tr><td><a href=\"https://github.com/erkamyaman/sleepytoken\" target=\"_blank\" rel=\"noopener noreferrer\">sleepytoken ↗</a></td><td>本机后台编排 CLI：从笔记、Agent 会话和待办提取想法，整理规格后调用已有编码 Agent，带限额接力、本地 Git 检查点和完成报告。</td><td>GitHub API 12-17 快照 2,041 Star，创建于北京时间 12-08。当前累计值。</td><td>v1.1.0 提供各平台二进制与校验文件；需已有、已登录的 Agent CLI。</td><td>只接测试笔记目录，先看 status、ideas 和 run --dry-run。</td></tr><tr><td><a href=\"https://github.com/DominikScholz/walzer\" target=\"_blank\" rel=\"noopener noreferrer\">Walzer ↗</a></td><td>音乐编程工具：JavaScript 歌曲编译为 JSON 乐谱，由 Rust/WASM 引擎播放，含浏览器编辑器、命令行 WAV 渲染和强度分层。</td><td>GitHub API 12-17 快照 812 Star，创建于北京时间 12-08。当前累计值。</td><td>仓库尚无正式 Release；源码需 Node.js 22.12+，改引擎或用原生路线另需 Rust。</td><td>用内置音色写四至八小节循环，检查节奏和循环接缝，再导出 WAV。</td></tr></tbody></table></div>\n<p>关注度来源为各仓库的 GitHub API 页面，例如 <a href=\"https://api.github.com/repos/walidboulanouar/freefall\" target=\"_blank\" rel=\"noopener noreferrer\">Freefall ↗</a>、<a href=\"https://api.github.com/repos/saadkamal/opensky\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky ↗</a>。仓库创建时间只说明仓库何时建立，不证明技术首次出现；Star 是累计快照，不等于使用量或质量。</p>\n<h3>体验路径与限制</h3>\n<h4>三个桌面 Agent：先看计划，再给系统权限</h4>\n<p>三者都需要屏幕录制和辅助功能类权限，模型也可能误读指令、点错窗口或被页面内容诱导。<a href=\"https://github.com/walidboulanouar/freefall\" target=\"_blank\" rel=\"noopener noreferrer\">Freefall README ↗</a>提供 dry run、默认后台模式和连按两次 Esc 停止，并说明本地 Whisper 只接受本机回环地址；<a href=\"https://github.com/saadkamal/opensky/blob/main/SECURITY.md\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky 安全说明 ↗</a>逐项列出每种连接会外发什么，并提醒 Gemini Live 在静音时仍共享麦克风和主屏幕；<a href=\"https://github.com/lymvista/DeskDive\" target=\"_blank\" rel=\"noopener noreferrer\">DeskDive README ↗</a>说明破坏性点击需要本地确认，MCP 调用不能绕过。</p>\n<p>初次体验建议用测试数据、关闭隐私窗口、逐步确认。Freefall 的 Windows 与 Linux 版本仍是预览，DeskDive 主要在 Linux X11 验证，Opensky 的各平台安装包已签名。README 里的延迟和体积数字是项目方陈述，本期没有实测。</p>\n<h4>GeminiDock：依赖本机 Gemini 客户端</h4>\n<p><a href=\"https://github.com/hejingzhouai/geminidock\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>说明它通过 macOS 辅助功能 API 驱动已登录的 Gemini.app，不抓包、不反代、不提取凭据，并会在修改宿主配置前自动备份。可选的 Colab GPU 扩展需要另行授权。平台限制很硬，Intel Mac 与 Windows 不在支持范围内。</p>\n<h4>sleepytoken v1.1.0：版本口径已对齐</h4>\n<p><a href=\"https://github.com/erkamyaman/sleepytoken/releases/tag/v1.1.0\" target=\"_blank\" rel=\"noopener noreferrer\">v1.1.0 ↗</a>于北京时间 12 月 14 日 17:00 发布，修复了自定义 Agent 路径、笔记文件名大小写、限额等待解析、配置校验，以及把没有依据的回答标注为猜测等。它仍然调用已安装的 Agent，不提供模型；不同 CLI 的权限模式并不统一，先短时运行并检查报告。</p>\n<h4>Walzer：仍按源码版本使用</h4>\n<p><a href=\"https://github.com/DominikScholz/walzer/blob/main/package.json\" target=\"_blank\" rel=\"noopener noreferrer\">package.json ↗</a>为 0.2.0，但<a href=\"https://github.com/DominikScholz/walzer/blob/main/CHANGELOG.md\" target=\"_blank\" rel=\"noopener noreferrer\">Changelog ↗</a>仍有未发布变更，包括乐谱字段改名和缺采样时改为报错。语言处于早期阶段，应固定源码版本并按对应文档编写；交付时优先用许可明确的内置音色。</p>\n<h3>已有项目的重要更新</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方核实的更新</th><th scope=\"col\">更新日期与证据</th><th scope=\"col\">体验前提</th><th scope=\"col\">建议验证</th></tr></thead><tbody><tr><td><a href=\"https://github.com/heygen-com/hyperframes\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames ↗</a></td><td>v0.10.43 增加中韩文字体映射并缩短长视频检查；v0.10.44 支持按需安装社区 Skill；v0.10.45 增加时间轴导入格式；v0.10.46 修复隐藏页面占用解码器并限制并发探测。</td><td>官方正式发版，北京时间 12-14 至 12-15，共四个版本。</td><td>项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。</td><td>用同一个 10 秒项目检查字体、播放跳转与多次渲染后的内存变化。</td></tr><tr><td><a href=\"https://github.com/VUILabsAI/Luna-Translator\" target=\"_blank\" rel=\"noopener noreferrer\">Luna Translator ↗</a></td><td>v0.3.4 修复上游断连和失败时的结束状态、字幕双轨时间轴、OBS 叠加去重，并加入长语音分段上限。</td><td>官方正式发版，北京时间 12-16 13:53。</td><td>已有社区部署并固定 0.3.4 镜像；真实翻译需模型服务。</td><td>在模拟会话导出双语字幕，再用自有短音频核对末句与后台暂停。</td></tr></tbody></table></div>\n<p>FreeHand 仍是 v0.1.5，Chrome DevTools MCP 仍是 v1.16.0，没有新的正式发版。Anneal 在 12 月 17 日发布了 alpha.19 预发布版本，仍属实验阶段。</p>\n<h3>归档与执行范围</h3>\n<ul><li>对照全部 32 期归档，本期六个项目均为首次收录；HyperFrames 与 Luna 只补充新发版。</li><li>11 月正式月报已归档，无需补生成：<a href=\"https://luckye1120.github.io/ai-project-daily/#view=monthly&amp;month=2026-11\" target=\"_blank\" rel=\"noopener noreferrer\">11 月月报 ↗</a>。</li><li>本地目录当前只读，无法写入本地备份或执行本地构建；原文通过已授权的 GitHub 接口提交，由仓库既有的 Actions 完成网站构建、检查与部署。</li></ul>\n<h3>来源</h3>\n<ul><li>桌面 Agent：<a href=\"https://github.com/walidboulanouar/freefall\" target=\"_blank\" rel=\"noopener noreferrer\">Freefall ↗</a>、<a href=\"https://github.com/saadkamal/opensky\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky ↗</a>、<a href=\"https://github.com/saadkamal/opensky/blob/main/SECURITY.md\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky 安全说明 ↗</a>、<a href=\"https://github.com/lymvista/DeskDive\" target=\"_blank\" rel=\"noopener noreferrer\">DeskDive ↗</a></li><li>其他新项目：<a href=\"https://github.com/hejingzhouai/geminidock\" target=\"_blank\" rel=\"noopener noreferrer\">GeminiDock ↗</a>、<a href=\"https://github.com/erkamyaman/sleepytoken/releases/tag/v1.1.0\" target=\"_blank\" rel=\"noopener noreferrer\">sleepytoken v1.1.0 ↗</a>、<a href=\"https://github.com/DominikScholz/walzer\" target=\"_blank\" rel=\"noopener noreferrer\">Walzer ↗</a></li><li>已有项目：<a href=\"https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames v0.10.46 ↗</a>、<a href=\"https://github.com/VUILabsAI/Luna-Translator/releases/tag/v0.3.4\" target=\"_blank\" rel=\"noopener noreferrer\">Luna v0.3.4 ↗</a>、<a href=\"https://github.com/google/anneal/releases/tag/anneal-v0.2.0-alpha.19\" target=\"_blank\" rel=\"noopener noreferrer\">Anneal alpha.19 ↗</a></li></ul>",
+    "projects": [
+      {
+        "name": "Freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "macOS 语音加屏幕操作 Agent：把屏幕画面和语音交给规划模型，逐行执行点击、输入、滚动等命令，带安全闸门和 dry run 模式，可接任意模型或已登录的 Codex。",
+        "signal": "GitHub API 12-17 快照 18,998 Star，仓库创建于北京时间 12-15。当前累计值，不是周增量。"
+      },
+      {
+        "name": "Opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "跨平台桌面 Agent：用语音或文字打开应用、指向按钮、点击、滚动和输入，可接 ChatGPT、Gemini Live，或用 Ollama 与 Whisper 离线运行。",
+        "signal": "GitHub API 12-17 快照 3,047 Star，创建于北京时间 12-15。当前累计值。"
+      },
+      {
+        "name": "DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "Rust 编写的桌面控制工具，编译为单个 16.3 MB 二进制，支持本地点击、停止和破坏性操作确认，并提供 stdio MCP 服务给 Claude Code、Codex 等调用。",
+        "signal": "GitHub API 12-17 快照 1,233 Star，创建于北京时间 12-15。当前累计值。"
+      },
+      {
+        "name": "GeminiDock",
+        "url": "https://github.com/hejingzhouai/geminidock",
+        "description": "把 macOS 本机已登录的 Gemini.app 任务模式封装成后台 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 调用，并回收结果文件。",
+        "signal": "GitHub API 12-17 快照 849 Star，创建于北京时间 12-12。当前累计值。"
+      },
+      {
+        "name": "sleepytoken",
+        "url": "https://github.com/erkamyaman/sleepytoken",
+        "description": "本机后台编排 CLI：从笔记、Agent 会话和待办提取想法，整理规格后调用已有编码 Agent，带限额接力、本地 Git 检查点和完成报告。",
+        "signal": "GitHub API 12-17 快照 2,041 Star，创建于北京时间 12-08。当前累计值。"
+      },
+      {
+        "name": "Walzer",
+        "url": "https://github.com/DominikScholz/walzer",
+        "description": "音乐编程工具：JavaScript 歌曲编译为 JSON 乐谱，由 Rust/WASM 引擎播放，含浏览器编辑器、命令行 WAV 渲染和强度分层。",
+        "signal": "GitHub API 12-17 快照 812 Star，创建于北京时间 12-08。当前累计值。"
+      }
+    ],
+    "observations": [
+      {
+        "name": "Freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "macOS 语音加屏幕操作 Agent：把屏幕画面和语音交给规划模型，逐行执行点击、输入、滚动等命令，带安全闸门和 dry run 模式，可接任意模型或已登录的 Codex。",
+        "signal": "GitHub API 12-17 快照 18,998 Star，仓库创建于北京时间 12-15。当前累计值，不是周增量。"
+      },
+      {
+        "name": "Opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "跨平台桌面 Agent：用语音或文字打开应用、指向按钮、点击、滚动和输入，可接 ChatGPT、Gemini Live，或用 Ollama 与 Whisper 离线运行。",
+        "signal": "GitHub API 12-17 快照 3,047 Star，创建于北京时间 12-15。当前累计值。"
+      },
+      {
+        "name": "DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "Rust 编写的桌面控制工具，编译为单个 16.3 MB 二进制，支持本地点击、停止和破坏性操作确认，并提供 stdio MCP 服务给 Claude Code、Codex 等调用。",
+        "signal": "GitHub API 12-17 快照 1,233 Star，创建于北京时间 12-15。当前累计值。"
+      },
+      {
+        "name": "GeminiDock",
+        "url": "https://github.com/hejingzhouai/geminidock",
+        "description": "把 macOS 本机已登录的 Gemini.app 任务模式封装成后台 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 调用，并回收结果文件。",
+        "signal": "GitHub API 12-17 快照 849 Star，创建于北京时间 12-12。当前累计值。"
+      },
+      {
+        "name": "sleepytoken",
+        "url": "https://github.com/erkamyaman/sleepytoken",
+        "description": "本机后台编排 CLI：从笔记、Agent 会话和待办提取想法，整理规格后调用已有编码 Agent，带限额接力、本地 Git 检查点和完成报告。",
+        "signal": "GitHub API 12-17 快照 2,041 Star，创建于北京时间 12-08。当前累计值。"
+      },
+      {
+        "name": "Walzer",
+        "url": "https://github.com/DominikScholz/walzer",
+        "description": "音乐编程工具：JavaScript 歌曲编译为 JSON 乐谱，由 Rust/WASM 引擎播放，含浏览器编辑器、命令行 WAV 渲染和强度分层。",
+        "signal": "GitHub API 12-17 快照 812 Star，创建于北京时间 12-08。当前累计值。"
+      },
+      {
+        "name": "HyperFrames",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "v0.10.43 增加中韩文字体映射并缩短长视频检查；v0.10.44 支持按需安装社区 Skill；v0.10.45 增加时间轴导入格式；v0.10.46 修复隐藏页面占用解码器并限制并发探测。",
+        "signal": "官方正式发版，北京时间 12-14 至 12-15，共四个版本。"
+      },
+      {
+        "name": "Luna Translator",
+        "url": "https://github.com/VUILabsAI/Luna-Translator",
+        "description": "v0.3.4 修复上游断连和失败时的结束状态、字幕双轨时间轴、OBS 叠加去重，并加入长语音分段上限。",
+        "signal": "官方正式发版，北京时间 12-16 13:53。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "AI 项目日报 · 2026-12-11",
     "filename": "AI项目日报-2026-12-11.md",

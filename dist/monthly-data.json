@@ -3,12 +3,12 @@
     "month": "2026-12",
     "status": "preview",
     "title": "2026-12 · 月度采样预览",
-    "report_count": 8,
-    "project_count": 31,
+    "report_count": 11,
+    "project_count": 44,
     "calendar_days": 31,
-    "coverage": 25.8,
+    "coverage": 35.5,
     "start": "2026-12-01",
-    "end": "2026-12-11",
+    "end": "2026-12-21",
     "report_dates": [
       "2026-12-01",
       "2026-12-02",
@@ -17,9 +17,12 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21"
     ],
-    "source_fingerprint": "06c21e932b4b8e759a1c2a41af3f7d999a36e55093ee57fc9dba9f31aee850fd",
+    "source_fingerprint": "7ce98f3b4087999f7c17b88fbe731ffc998fcd8b3881455450dcc2e083c18157",
     "projects": [
       {
         "name": "Open Code Review",
@@ -44,6 +47,28 @@
         ]
       },
       {
+        "name": "box-adb",
+        "url": "https://github.com/bizbox-asia/box-adb",
+        "description": "用 Rust 重写的 ADB 客户端和设备自动化工具，包含命令行、MCP 服务和投屏，支持结构化界面树、节点点击、文本输入、截图、文件传输和日志。",
+        "signal": "GitHub API 12-21 快照 82 Star，创建于北京时间 12-20。当前累计值。",
+        "key": "bizbox-asia/box-adb",
+        "category": "自动化测试",
+        "dates": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "name": "Bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "面向 Agent 的 3D 建模、布光和路径追踪引擎，单个 1.15 MB 静态二进制；Agent 写简短脚本，引擎返回水密性、孔洞、体积等检查结果，并可导出 GLB、STL 和渲染图。",
+        "signal": "GitHub API 12-21 快照 2,411 Star，仓库创建于北京时间 12-19。当前累计值，不是周增量。",
+        "key": "bndrwe/bob",
+        "category": "设计与可视化",
+        "dates": [
+          "2026-12-21"
+        ]
+      },
+      {
         "name": "DSH Go",
         "url": "https://github.com/ccch1mneyyy/dsh-Go",
         "description": "社区开发的 DeepSeek Harness 手机客户端：在 App 内安装 Linux、Node.js 和 DSH 引擎，也可经 SSH 连接电脑或服务器上的 DSH；支持聊天、工具审批和可选手机操控。",
@@ -62,7 +87,19 @@
         "key": "chromedevtools/chrome-devtools-mcp",
         "category": "自动化测试",
         "dates": [
-          "2026-12-10"
+          "2026-12-10",
+          "2026-12-18"
+        ]
+      },
+      {
+        "name": "Walzer",
+        "url": "https://github.com/DominikScholz/walzer",
+        "description": "音乐编程工具：JavaScript 歌曲编译为 JSON 乐谱，由 Rust/WASM 引擎播放，含浏览器编辑器、命令行 WAV 渲染和强度分层。",
+        "signal": "GitHub API 12-17 快照 812 Star，创建于北京时间 12-08。当前累计值。",
+        "key": "dominikscholz/walzer",
+        "category": "音视频创作",
+        "dates": [
+          "2026-12-17"
         ]
       },
       {
@@ -74,6 +111,17 @@
         "category": "AI 编程与工程 Skill",
         "dates": [
           "2026-12-08"
+        ]
+      },
+      {
+        "name": "sleepytoken",
+        "url": "https://github.com/erkamyaman/sleepytoken",
+        "description": "本机后台编排 CLI：从笔记、Agent 会话和待办提取想法，整理规格后调用已有编码 Agent，带限额接力、本地 Git 检查点和完成报告。",
+        "signal": "GitHub API 12-17 快照 2,041 Star，创建于北京时间 12-08。当前累计值。",
+        "key": "erkamyaman/sleepytoken",
+        "category": "Agent 协作与编排",
+        "dates": [
+          "2026-12-17"
         ]
       },
       {
@@ -132,6 +180,17 @@
         ]
       },
       {
+        "name": "GeminiDock",
+        "url": "https://github.com/hejingzhouai/geminidock",
+        "description": "把 macOS 本机已登录的 Gemini.app 任务模式封装成后台 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 调用，并回收结果文件。",
+        "signal": "GitHub API 12-17 快照 849 Star，创建于北京时间 12-12。当前累计值。",
+        "key": "hejingzhouai/geminidock",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-17"
+        ]
+      },
+      {
         "name": "HyperFrames",
         "url": "https://github.com/heygen-com/hyperframes",
         "description": "用 HTML/CSS 和时间轴生成确定性视频，可渲染 MP4、WebM、MOV、GIF、HLS 等",
@@ -142,7 +201,9 @@
           "2026-12-01",
           "2026-12-08",
           "2026-12-09",
-          "2026-12-11"
+          "2026-12-11",
+          "2026-12-17",
+          "2026-12-21"
         ]
       },
       {
@@ -168,6 +229,17 @@
         ]
       },
       {
+        "name": "AI-IAM",
+        "url": "https://github.com/huizhi-ai/AI-IAM",
+        "description": "自托管的多租户身份与权限平台：区分人和 Agent 的令牌受众，签发单一用途密钥，并提供可审计的 MCP 网关，按权限过滤工具列表并记录每次调用。",
+        "signal": "GitHub API 12-18 快照 451 Star，创建于北京时间 12-16。当前累计值。",
+        "key": "huizhi-ai/ai-iam",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-18"
+        ]
+      },
+      {
         "name": "Lemo-Opuscar",
         "url": "https://github.com/lemomo-ai/lemo-opuscar",
         "description": "99 种代码影片风格与示范项目，结合 Canvas/WebGL/Three.js、逐帧浏览器渲染及 FFmpeg 输出视频，附配乐、语音与字幕工具。主要为 Claude 设计；其他 Agent 可读取 Skill，效果需要自行验证。",
@@ -176,6 +248,19 @@
         "category": "音视频创作",
         "dates": [
           "2026-12-04"
+        ]
+      },
+      {
+        "name": "DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "Rust 编写的桌面控制工具，编译为单个 16.3 MB 二进制，支持本地点击、停止和破坏性操作确认，并提供 stdio MCP 服务给 Claude Code、Codex 等调用。",
+        "signal": "GitHub API 12-17 快照 1,233 Star，创建于北京时间 12-15。当前累计值。",
+        "key": "lymvista/deskdive",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-21"
         ]
       },
       {
@@ -235,6 +320,17 @@
         ]
       },
       {
+        "name": "Caramel-2",
+        "url": "https://github.com/naklecha/caramel-2",
+        "description": "1.1B 参数的文本转语音模型，提供男女两种英文声音和六种语气，可写出停顿、迟疑和笑声，并支持流式输出与本地网页试听。",
+        "signal": "GitHub API 12-18 快照 685 Star，创建于北京时间 12-16。当前累计值。",
+        "key": "naklecha/caramel-2",
+        "category": "音视频创作",
+        "dates": [
+          "2026-12-18"
+        ]
+      },
+      {
         "name": "OpenMotion",
         "url": "https://github.com/nexu-io/openmotion",
         "description": "支持 Codex 的 Agent 视频工作台：用 HTML 重建参考视频的镜头、时间轴与转场，在 Studio 编辑并导出 MP4；可从模板开始，也可导入 HyperFrames 项目副本。",
@@ -268,6 +364,30 @@
         ]
       },
       {
+        "name": "Opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "跨平台桌面 Agent：用语音或文字打开应用、指向按钮、点击、滚动和输入，可接 ChatGPT、Gemini Live，或用 Ollama 与 Whisper 离线运行。",
+        "signal": "GitHub API 12-17 快照 3,047 Star，创建于北京时间 12-15。当前累计值。",
+        "key": "saadkamal/opensky",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-21"
+        ]
+      },
+      {
+        "name": "Siri 大模型",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "description": "通过 Surge、Loon、Quantumult X、Stash、Shadowrocket 拦截千问的请求，把 Siri 的通用问答、写作工具和视觉智能改发给自己配置的大模型，并支持联网搜索和改图。",
+        "signal": "GitHub API 12-18 快照 1,607 Star，仓库创建于北京时间 12-16。当前累计值，不是周增量。",
+        "key": "sirillm/siri-llm",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-18"
+        ]
+      },
+      {
         "name": "Orca",
         "url": "https://github.com/stablyai/orca",
         "description": "开源工作台，编排多个本地或远程编码 Agent；支持 Git worktree、桌面/手机和 Slack、Linear、GitHub 任务入口",
@@ -276,6 +396,17 @@
         "category": "Agent 协作与编排",
         "dates": [
           "2026-12-01"
+        ]
+      },
+      {
+        "name": "pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "以 Markdown 为主的预训练技术索引和轻量图谱，收录 354 项技术、1,450 条关系和 1,104 个已核验来源，提供 REST 接口、在线文档和只读 MCP 服务。",
+        "signal": "GitHub API 12-21 快照 925 Star，创建于北京时间 12-20。当前累计值。",
+        "key": "sudhendra/pretrain-index",
+        "category": "科研与数据分析",
+        "dates": [
+          "2026-12-21"
         ]
       },
       {
@@ -330,7 +461,20 @@
         "key": "vuilabsai/luna-translator",
         "category": "音视频创作",
         "dates": [
-          "2026-12-11"
+          "2026-12-11",
+          "2026-12-17"
+        ]
+      },
+      {
+        "name": "Freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "macOS 语音加屏幕操作 Agent：把屏幕画面和语音交给规划模型，逐行执行点击、输入、滚动等命令，带安全闸门和 dry run 模式，可接任意模型或已登录的 Codex。",
+        "signal": "GitHub API 12-17 快照 18,998 Star，仓库创建于北京时间 12-15。当前累计值，不是周增量。",
+        "key": "walidboulanouar/freefall",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-17",
+          "2026-12-18"
         ]
       },
       {
@@ -342,6 +486,17 @@
         "category": "设计与可视化",
         "dates": [
           "2026-12-08"
+        ]
+      },
+      {
+        "name": "PaperDraw",
+        "url": "https://github.com/xzx34/PaperDraw",
+        "description": "面向论文图表的 Agent 工具：多个模型独立绘制同一张图，人工挑选后再修改、核对并装回 LaTeX 源文件，覆盖首图、实验图表和附录。",
+        "signal": "GitHub API 12-18 快照 641 Star，创建于北京时间 12-16。当前累计值。",
+        "key": "xzx34/paperdraw",
+        "category": "科研与数据分析",
+        "dates": [
+          "2026-12-18"
         ]
       },
       {
@@ -370,33 +525,38 @@
     "categories": [
       {
         "name": "Agent 基础能力",
-        "count": 10,
-        "percent": 32.3
-      },
-      {
-        "name": "设计与可视化",
-        "count": 6,
-        "percent": 19.4
+        "count": 16,
+        "percent": 36.4
       },
       {
         "name": "音视频创作",
-        "count": 6,
-        "percent": 19.4
+        "count": 8,
+        "percent": 18.2
+      },
+      {
+        "name": "设计与可视化",
+        "count": 7,
+        "percent": 15.9
+      },
+      {
+        "name": "自动化测试",
+        "count": 5,
+        "percent": 11.4
       },
       {
         "name": "AI 编程与工程 Skill",
         "count": 4,
-        "percent": 12.9
-      },
-      {
-        "name": "自动化测试",
-        "count": 4,
-        "percent": 12.9
+        "percent": 9.1
       },
       {
         "name": "Agent 协作与编排",
-        "count": 1,
-        "percent": 3.2
+        "count": 2,
+        "percent": 4.5
+      },
+      {
+        "name": "科研与数据分析",
+        "count": 2,
+        "percent": 4.5
       }
     ],
     "idea_top": [],
