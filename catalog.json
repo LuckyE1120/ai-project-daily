@@ -109,5 +109,8 @@
   "huizhi-ai/ai-iam": "Agent 基础能力",
   "bndrwe/bob": "设计与可视化",
   "sudhendra/pretrain-index": "科研与数据分析",
-  "bizbox-asia/box-adb": "自动化测试"
+  "bizbox-asia/box-adb": "自动化测试",
+  "yaojingang/aichat": "Agent 基础能力",
+  "daniel-ve/cadenca": "Agent 协作与编排",
+  "genesysbrainlld/brain_core": "Agent 基础能力"
 }
