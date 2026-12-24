@@ -3,12 +3,12 @@
     "month": "2026-12",
     "status": "preview",
     "title": "2026-12 · 月度采样预览",
-    "report_count": 11,
-    "project_count": 44,
+    "report_count": 14,
+    "project_count": 48,
     "calendar_days": 31,
-    "coverage": 35.5,
+    "coverage": 45.2,
     "start": "2026-12-01",
-    "end": "2026-12-21",
+    "end": "2026-12-24",
     "report_dates": [
       "2026-12-01",
       "2026-12-02",
@@ -20,9 +20,12 @@
       "2026-12-11",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
     ],
-    "source_fingerprint": "7ce98f3b4087999f7c17b88fbe731ffc998fcd8b3881455450dcc2e083c18157",
+    "source_fingerprint": "1394f915529948a29602a085847b0ed02cdad97322485fde987f965791d66d0c",
     "projects": [
       {
         "name": "Open Code Review",
@@ -65,7 +68,10 @@
         "key": "bndrwe/bob",
         "category": "设计与可视化",
         "dates": [
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ]
       },
       {
@@ -80,6 +86,17 @@
         ]
       },
       {
+        "name": "Grove",
+        "url": "https://github.com/charles-grove/grove",
+        "description": "日常 AI 工具工作区：查诈骗消息、解释信件、写回复、问自己的文档；答错时纠正一次，它会改写工具说明并在新版本通过考试后才上线，回答可附来源段落，并提供 MCP 接入。",
+        "signal": "GitHub API 12-24 快照 111 Star，仓库创建于北京时间 12-23。当前累计值，不是周增量。",
+        "key": "charles-grove/grove",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-24"
+        ]
+      },
+      {
         "name": "Chrome DevTools MCP",
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
         "description": "v1.16.0 加入元素范围无障碍快照、默认启用 DevTools comments 工具、CLI --rpc-timeout；另修复导航/取消调用和超时报告。",
@@ -89,6 +106,17 @@
         "dates": [
           "2026-12-10",
           "2026-12-18"
+        ]
+      },
+      {
+        "name": "Cadenca",
+        "url": "https://github.com/Daniel-Ve/cadenca",
+        "description": "人和 Agent 共用的项目工作区：任务、看板、冲刺、会议和报告，通过 MCP 暴露 53 个工具，可在浏览器控制台里批准、暂停和撤销 Agent 的操作。",
+        "signal": "GitHub API 12-22 快照 52 Star，创建于北京时间 12-21。当前累计值。",
+        "key": "daniel-ve/cadenca",
+        "category": "Agent 协作与编排",
+        "dates": [
+          "2026-12-22"
         ]
       },
       {
@@ -133,6 +161,18 @@
         "category": "Agent 基础能力",
         "dates": [
           "2026-12-08"
+        ]
+      },
+      {
+        "name": "GenesysBrain",
+        "url": "https://github.com/GenesysBrainLLD/brain_core",
+        "description": "为 Agent 和人提供记忆服务：写入前先脱敏姓名与个人信息，再生成可检索片段、模型答案和结构化记录，通过命令行、SDK 和两个 MCP 服务访问。",
+        "signal": "GitHub API 12-22 快照 50 Star，创建于北京时间 12-22。当前累计值。",
+        "key": "genesysbrainlld/brain_core",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-22",
+          "2026-12-23"
         ]
       },
       {
@@ -203,7 +243,10 @@
           "2026-12-09",
           "2026-12-11",
           "2026-12-17",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ]
       },
       {
@@ -260,7 +303,8 @@
         "dates": [
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ]
       },
       {
@@ -373,7 +417,10 @@
         "dates": [
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
         ]
       },
       {
@@ -500,6 +547,17 @@
         ]
       },
       {
+        "name": "AIChat",
+        "url": "https://github.com/yaojingang/AIChat",
+        "description": "自托管的多站点 AI 客服与营销获客系统，提供网页浮窗、独立对话页和 FAQ 帮助中心三种触点，底层用 PostgreSQL 与 pgvector 做混合检索，支持人工接管和命令行热更新。",
+        "signal": "GitHub API 12-22 快照 213 Star，仓库创建于北京时间 12-21。当前累计值，不是周增量。",
+        "key": "yaojingang/aichat",
+        "category": "Agent 基础能力",
+        "dates": [
+          "2026-12-22"
+        ]
+      },
+      {
         "name": "Magpie",
         "url": "https://github.com/yetone/magpie",
         "description": "开源本地多模型网关与 Agent 配置工具（Go / MIT）。在 `127.0.0.1:3425` 统一汇聚 Claude、ChatGPT、Copilot、GLM、Kimi 等订阅计划、API Key 与本地模型，自动写入 Codex、Claude Code 等近百个 Agent 配置，支持额度耗尽故障转移、插件中间件、内置搜索/生图 MCP 工具，以及默认关闭的本机隐私脱敏（发出前替换为占位符、返回时还原）。",
@@ -525,38 +583,38 @@
     "categories": [
       {
         "name": "Agent 基础能力",
-        "count": 16,
-        "percent": 36.4
+        "count": 19,
+        "percent": 39.6
       },
       {
         "name": "音视频创作",
         "count": 8,
-        "percent": 18.2
+        "percent": 16.7
       },
       {
         "name": "设计与可视化",
         "count": 7,
-        "percent": 15.9
+        "percent": 14.6
       },
       {
         "name": "自动化测试",
         "count": 5,
-        "percent": 11.4
+        "percent": 10.4
       },
       {
         "name": "AI 编程与工程 Skill",
         "count": 4,
-        "percent": 9.1
+        "percent": 8.3
       },
       {
         "name": "Agent 协作与编排",
-        "count": 2,
-        "percent": 4.5
+        "count": 3,
+        "percent": 6.2
       },
       {
         "name": "科研与数据分析",
         "count": 2,
-        "percent": 4.5
+        "percent": 4.2
       }
     ],
     "idea_top": [],

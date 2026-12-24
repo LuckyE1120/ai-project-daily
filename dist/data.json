@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "AI 项目日报 · 2026-12-24",
+    "filename": "AI项目日报-2026-12-24.md",
+    "text": "# AI 项目日报 · 2026-12-24\n\n检索日期：2026 年 12 月 24 日（北京时间）。本期收录 12 月 23 日新建的一个项目，并补充 12 月 23 日之后的官方发版。  \n关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次仍未取得第三方七天趋势榜，不提供周增量或名次。  \n对照：[12 月 23 日日报](./AI项目日报-2026-12-23.md)及此前全部归档。首次收录不等于首次发布。\n\n## 今日重点\n\n新增一个项目 Grove：面向日常事务的 AI 工具工作区，会把用户的纠正变成课程，并在新版本上线前用没见过的题目考试。它带有链上凭证和代币成分，试用前要先看清这部分。\n\n已收录项目有三个发布新版本：HyperFrames v0.10.66 和 v0.10.67，Opensky v0.9.12，以及 Bob v1.2.1。Bob 这次开始提供 Windows 和 macOS 的原生程序，不再必须依赖 WSL 或 Docker。本期全部为官方资料核验，没有安装软件、运行模型或渲染画面。\n\n## 首次收录项目\n\n| 项目 | 官方资料核实的用途 | 关注度依据与口径 | 体验入口与前置条件 | 建议先验证什么 |\n|---|---|---|---|---|\n| [Grove](https://github.com/charles-grove/grove) | 日常 AI 工具工作区：查诈骗消息、解释信件、写回复、问自己的文档；答错时纠正一次，它会改写工具说明并在新版本通过考试后才上线，回答可附来源段落，并提供 MCP 接入。 | GitHub API 12-24 快照 111 Star，仓库创建于北京时间 12-23。当前累计值，不是周增量。 | 需要 Node.js 22+，Windows 可双击启动脚本；使用自己的 Claude API 密钥，密钥留在浏览器。另有在线站点，凭证可选择封存到 Robinhood Chain。 | 先不接链上功能，用本地文档问一个问题并故意纠正一次，确认它会改写说明且旧版本可以撤销。 |\n\n关注度来源为 [Grove 仓库 API](https://api.github.com/repos/charles-grove/grove)。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。\n\n## 体验路径与限制\n\n### Grove：先分清工具本身和链上部分\n\n[README](https://github.com/charles-grove/grove)说明它由网页与界面、Node.js 与 SQLite 引擎、Solidity 凭证合约和 Rust 校验程序组成，一个进程即可运行。工具和助手部分可以本地使用，链上封存是可选功能。\n\n项目有自己的代币，README 直接给出合约地址。凭证合约声明无所有者、无资金，但代币本身的价格和风险与工具功能无关，试用工具不需要购买代币。在线站点由项目方运营，使用前应确认数据会发到哪里。\n\n### 昨天未收录的仓库\n\n12 月 23 日新建的高 Star 仓库里，除 Grove 外主要是仿冒软件、针对单个漏洞的加固工具包和论文代码，与本期主题关联较弱或用途难以核实，未收录。\n\n## 已有项目的重要更新\n\n| 项目 | 官方核实的更新 | 更新日期与证据 | 体验前提 | 建议验证 |\n|---|---|---|---|---|\n| [HyperFrames](https://github.com/heygen-com/hyperframes) | v0.10.66 修复以视频结尾的场景残留黑帧，并恢复长片在慢页面下的导出；v0.10.67 修复在画面文字中输入时破坏周围设计的问题，修正重复标题在多进程渲染下的位置，发布时不再写入照片和视频的位置信息。 | 官方正式发版，北京时间 12-24 02:26 与 07:56。 | 项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。 | 升级后重跑以视频结尾的场景和多进程渲染，检查标题位置与导出文件里的位置信息。 |\n| [Opensky](https://github.com/saadkamal/opensky) | v0.9.12 修复 Apple Silicon Mac 上滚动失效的问题，减少不必要的确认提问，并让下载在慢速或断开的网络下可以续传。 | 官方发版，北京时间 12-23 23:19。 | 0.9.12 各平台安装包；使用 Mac 的用户应尽快更新。 | 在 Apple Silicon Mac 上滚动一次确认恢复，再用慢速网络测试下载中断后的续传。 |\n| [Bob](https://github.com/Bndrwe/bob) | v1.2.1 新增实验性的 Windows 和 macOS 原生程序，不再必须依赖 WSL 或 Docker；Windows 上提供约 8 MB 的显卡加速程序，并修复带重音字母、文件头字节序标记和未知命令报错。 | 官方发版，北京时间 12-24 05:48。 | Linux 版仍是验证最充分的程序；原生版本与显卡加速都标为实验性。 | 在 macOS 或 Windows 上试原生程序，确认能构建和导出；显卡加速先跑自检。 |\n\nDeskDive 仍是 v0.4.2，Luna Translator 仍是 v0.3.4，Chrome DevTools MCP 仍是 v1.17.0，FreeHand 仍是 v0.1.5，GenesysBrain 仍是 v1.0.0，昨天之后没有新的正式发版。\n\n## 归档与执行范围\n\n- 对照全部 37 期归档，本期 Grove 为首次收录；HyperFrames、Opensky、Bob 只补充新发版。\n- 11 月正式月报已归档，无需补生成：[11 月月报](https://luckye1120.github.io/ai-project-daily/#view=monthly&month=2026-11)。\n- 本期在本地仓库写入日报、更新用途分类并执行构建与检查，再正常推送；本聊天 `outputs/` 下的日报备份同步保存。\n\n## 来源\n\n- 新项目：[Grove](https://github.com/charles-grove/grove)、[仓库 API](https://api.github.com/repos/charles-grove/grove)\n- 发版：[HyperFrames v0.10.67](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.67)、[HyperFrames v0.10.66](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.66)、[Opensky v0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12)、[Bob v1.2.1](https://github.com/Bndrwe/bob/releases/tag/v1.2.1)\n",
+    "html": "<h2>AI 项目日报 · 2026-12-24</h2>\n<p>检索日期：2026 年 12 月 24 日（北京时间）。本期收录 12 月 23 日新建的一个项目，并补充 12 月 23 日之后的官方发版。 关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次仍未取得第三方七天趋势榜，不提供周增量或名次。 对照：<a href=\"#date=2026-12-23\">12 月 23 日日报</a>及此前全部归档。首次收录不等于首次发布。</p>\n<h3>今日重点</h3>\n<p>新增一个项目 Grove：面向日常事务的 AI 工具工作区，会把用户的纠正变成课程，并在新版本上线前用没见过的题目考试。它带有链上凭证和代币成分，试用前要先看清这部分。</p>\n<p>已收录项目有三个发布新版本：HyperFrames v0.10.66 和 v0.10.67，Opensky v0.9.12，以及 Bob v1.2.1。Bob 这次开始提供 Windows 和 macOS 的原生程序，不再必须依赖 WSL 或 Docker。本期全部为官方资料核验，没有安装软件、运行模型或渲染画面。</p>\n<h3>首次收录项目</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方资料核实的用途</th><th scope=\"col\">关注度依据与口径</th><th scope=\"col\">体验入口与前置条件</th><th scope=\"col\">建议先验证什么</th></tr></thead><tbody><tr><td><a href=\"https://github.com/charles-grove/grove\" target=\"_blank\" rel=\"noopener noreferrer\">Grove ↗</a></td><td>日常 AI 工具工作区：查诈骗消息、解释信件、写回复、问自己的文档；答错时纠正一次，它会改写工具说明并在新版本通过考试后才上线，回答可附来源段落，并提供 MCP 接入。</td><td>GitHub API 12-24 快照 111 Star，仓库创建于北京时间 12-23。当前累计值，不是周增量。</td><td>需要 Node.js 22+，Windows 可双击启动脚本；使用自己的 Claude API 密钥，密钥留在浏览器。另有在线站点，凭证可选择封存到 Robinhood Chain。</td><td>先不接链上功能，用本地文档问一个问题并故意纠正一次，确认它会改写说明且旧版本可以撤销。</td></tr></tbody></table></div>\n<p>关注度来源为 <a href=\"https://api.github.com/repos/charles-grove/grove\" target=\"_blank\" rel=\"noopener noreferrer\">Grove 仓库 API ↗</a>。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。</p>\n<h3>体验路径与限制</h3>\n<h4>Grove：先分清工具本身和链上部分</h4>\n<p><a href=\"https://github.com/charles-grove/grove\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>说明它由网页与界面、Node.js 与 SQLite 引擎、Solidity 凭证合约和 Rust 校验程序组成，一个进程即可运行。工具和助手部分可以本地使用，链上封存是可选功能。</p>\n<p>项目有自己的代币，README 直接给出合约地址。凭证合约声明无所有者、无资金，但代币本身的价格和风险与工具功能无关，试用工具不需要购买代币。在线站点由项目方运营，使用前应确认数据会发到哪里。</p>\n<h4>昨天未收录的仓库</h4>\n<p>12 月 23 日新建的高 Star 仓库里，除 Grove 外主要是仿冒软件、针对单个漏洞的加固工具包和论文代码，与本期主题关联较弱或用途难以核实，未收录。</p>\n<h3>已有项目的重要更新</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方核实的更新</th><th scope=\"col\">更新日期与证据</th><th scope=\"col\">体验前提</th><th scope=\"col\">建议验证</th></tr></thead><tbody><tr><td><a href=\"https://github.com/heygen-com/hyperframes\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames ↗</a></td><td>v0.10.66 修复以视频结尾的场景残留黑帧，并恢复长片在慢页面下的导出；v0.10.67 修复在画面文字中输入时破坏周围设计的问题，修正重复标题在多进程渲染下的位置，发布时不再写入照片和视频的位置信息。</td><td>官方正式发版，北京时间 12-24 02:26 与 07:56。</td><td>项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。</td><td>升级后重跑以视频结尾的场景和多进程渲染，检查标题位置与导出文件里的位置信息。</td></tr><tr><td><a href=\"https://github.com/saadkamal/opensky\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky ↗</a></td><td>v0.9.12 修复 Apple Silicon Mac 上滚动失效的问题，减少不必要的确认提问，并让下载在慢速或断开的网络下可以续传。</td><td>官方发版，北京时间 12-23 23:19。</td><td>0.9.12 各平台安装包；使用 Mac 的用户应尽快更新。</td><td>在 Apple Silicon Mac 上滚动一次确认恢复，再用慢速网络测试下载中断后的续传。</td></tr><tr><td><a href=\"https://github.com/Bndrwe/bob\" target=\"_blank\" rel=\"noopener noreferrer\">Bob ↗</a></td><td>v1.2.1 新增实验性的 Windows 和 macOS 原生程序，不再必须依赖 WSL 或 Docker；Windows 上提供约 8 MB 的显卡加速程序，并修复带重音字母、文件头字节序标记和未知命令报错。</td><td>官方发版，北京时间 12-24 05:48。</td><td>Linux 版仍是验证最充分的程序；原生版本与显卡加速都标为实验性。</td><td>在 macOS 或 Windows 上试原生程序，确认能构建和导出；显卡加速先跑自检。</td></tr></tbody></table></div>\n<p>DeskDive 仍是 v0.4.2，Luna Translator 仍是 v0.3.4，Chrome DevTools MCP 仍是 v1.17.0，FreeHand 仍是 v0.1.5，GenesysBrain 仍是 v1.0.0，昨天之后没有新的正式发版。</p>\n<h3>归档与执行范围</h3>\n<ul><li>对照全部 37 期归档，本期 Grove 为首次收录；HyperFrames、Opensky、Bob 只补充新发版。</li><li>11 月正式月报已归档，无需补生成：<a href=\"https://luckye1120.github.io/ai-project-daily/#view=monthly&amp;month=2026-11\" target=\"_blank\" rel=\"noopener noreferrer\">11 月月报 ↗</a>。</li><li>本期在本地仓库写入日报、更新用途分类并执行构建与检查，再正常推送；本聊天 <code>outputs/</code> 下的日报备份同步保存。</li></ul>\n<h3>来源</h3>\n<ul><li>新项目：<a href=\"https://github.com/charles-grove/grove\" target=\"_blank\" rel=\"noopener noreferrer\">Grove ↗</a>、<a href=\"https://api.github.com/repos/charles-grove/grove\" target=\"_blank\" rel=\"noopener noreferrer\">仓库 API ↗</a></li><li>发版：<a href=\"https://github.com/heygen-com/hyperframes/releases/tag/v0.10.67\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames v0.10.67 ↗</a>、<a href=\"https://github.com/heygen-com/hyperframes/releases/tag/v0.10.66\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames v0.10.66 ↗</a>、<a href=\"https://github.com/saadkamal/opensky/releases/tag/v0.9.12\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky v0.9.12 ↗</a>、<a href=\"https://github.com/Bndrwe/bob/releases/tag/v1.2.1\" target=\"_blank\" rel=\"noopener noreferrer\">Bob v1.2.1 ↗</a></li></ul>",
+    "projects": [
+      {
+        "name": "Grove",
+        "url": "https://github.com/charles-grove/grove",
+        "description": "日常 AI 工具工作区：查诈骗消息、解释信件、写回复、问自己的文档；答错时纠正一次，它会改写工具说明并在新版本通过考试后才上线，回答可附来源段落，并提供 MCP 接入。",
+        "signal": "GitHub API 12-24 快照 111 Star，仓库创建于北京时间 12-23。当前累计值，不是周增量。"
+      }
+    ],
+    "observations": [
+      {
+        "name": "Grove",
+        "url": "https://github.com/charles-grove/grove",
+        "description": "日常 AI 工具工作区：查诈骗消息、解释信件、写回复、问自己的文档；答错时纠正一次，它会改写工具说明并在新版本通过考试后才上线，回答可附来源段落，并提供 MCP 接入。",
+        "signal": "GitHub API 12-24 快照 111 Star，仓库创建于北京时间 12-23。当前累计值，不是周增量。"
+      },
+      {
+        "name": "HyperFrames",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "v0.10.66 修复以视频结尾的场景残留黑帧，并恢复长片在慢页面下的导出；v0.10.67 修复在画面文字中输入时破坏周围设计的问题，修正重复标题在多进程渲染下的位置，发布时不再写入照片和视频的位置信息。",
+        "signal": "官方正式发版，北京时间 12-24 02:26 与 07:56。"
+      },
+      {
+        "name": "Opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "v0.9.12 修复 Apple Silicon Mac 上滚动失效的问题，减少不必要的确认提问，并让下载在慢速或断开的网络下可以续传。",
+        "signal": "官方发版，北京时间 12-23 23:19。"
+      },
+      {
+        "name": "Bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "v1.2.1 新增实验性的 Windows 和 macOS 原生程序，不再必须依赖 WSL 或 Docker；Windows 上提供约 8 MB 的显卡加速程序，并修复带重音字母、文件头字节序标记和未知命令报错。",
+        "signal": "官方发版，北京时间 12-24 05:48。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "AI 项目日报 · 2026-12-23",
+    "filename": "AI项目日报-2026-12-23.md",
+    "text": "# AI 项目日报 · 2026-12-23\n\n检索日期：2026 年 12 月 23 日（北京时间）。本期记录 12 月 22 日之后的官方发版，并说明新增项目核查结果。  \n关注度口径：本次没有收录新项目，不涉及热度排名；此前各期使用的 GitHub 累计 Star 与仓库创建时间口径不变。  \n对照：[12 月 22 日日报](./AI项目日报-2026-12-22.md)及此前全部归档。\n\n## 今日重点\n\n今天没有收录新项目。12 月 22 日之后新建的仓库里，数量最多的是成批的\"非官方 Windows 分支\"和仿冒软件，另有少数与越狱、渗透测试相关的仓库，用途难以核实或不适合作为工具推荐，均未收录。\n\n已收录项目有四个发布新版本：HyperFrames v0.10.62 和 v0.10.63，Opensky v0.9.10，Bob v1.1.1，以及昨天刚收录的 GenesysBrain 首个公开版本 v1.0.0。本期全部为官方资料核验，没有安装软件、运行模型或渲染画面。\n\n## 本期关注：已收录项目的新版本\n\n| 项目 | 官方核实的更新 | 更新日期与证据 | 体验前提 | 建议验证 |\n|---|---|---|---|---|\n| [HyperFrames](https://github.com/heygen-com/hyperframes) | v0.10.62 在项目 index.html 为空时给出明确提示，快照不再在视频无法绘制时报告成功；v0.10.63 让检查命令跳过无法核实的静止片段，播放最多等待 20 秒，并修正带引号或特殊字符的目录名。 | 官方正式发版，北京时间 12-22 22:35 与 12-23 01:27。 | 项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。 | 用一个空 index.html 和一个带引号的目录名各跑一次，确认提示和命令都正常。 |\n| [Opensky](https://github.com/saadkamal/opensky) | v0.9.10 减少误暂停，多屏环境下按当前窗口所在屏幕工作，嘈杂环境里只有说话才会打断任务，并修复点击输入栏后文字发不到原应用的问题。 | 官方发版，北京时间 12-23 01:41。 | 0.9.10 各平台安装包；多屏与 X11 环境需分别验证。 | 在多屏环境发一次请求，确认作用在当前屏幕；再在有风扇噪声的环境测试语音结束。 |\n| [Bob](https://github.com/Bndrwe/bob) | v1.1.1 是 v1.1 的补丁版本，二进制约 1.16 MB。 | 官方发版，北京时间 12-22 22:38。 | Linux 原生运行，macOS 与 Windows 通过 Docker 或 WSL。 | 升级后重跑一次水密性检查和导出，确认结果与上一版一致。 |\n| [GenesysBrain](https://github.com/GenesysBrainLLD/brain_core) | v1.0.0 是首个公开版本，包含核心与脱敏服务、命令行、TypeScript 与 Python SDK 和两个 MCP 服务，提供 Mac 本地安装和 Linux 加 NVIDIA GPU 两种部署方式。 | 官方发版，北京时间 12-23 00:15。 | 需要 PostgreSQL 与 pgvector、OpenID Connect 和自己的模型服务密钥；使用自定义许可。 | 按 Mac 安装说明走一遍写入和检索，核对脱敏结果，再决定是否接真实模型。 |\n\nDeskDive 仍是 v0.4.2，Luna Translator 仍是 v0.3.4，Chrome DevTools MCP 仍是 v1.17.0，FreeHand 仍是 v0.1.5，sleepytoken 仍是 v1.1.0，昨天之后没有新的正式发版。\n\n## 新增项目核查\n\n- 12 月 22 日之后新建且 Star 较高的仓库，主要是同一批\"非官方 Windows 分支\"和仿冒软件，描述与原项目高度重合，无法确认真实用途，未收录。\n- 一个面向授权资产的 Web 安全评估工具包和一个讲解越狱与提示注入的资料仓库，主题偏攻击与绕过，本期不作为工具推荐收录。\n- 按 AI 话题和 MCP 关键词检索，昨天之后没有出现同时满足用途可核实、许可清晰且与本期主题相关的新仓库。\n\n## 归档与执行范围\n\n- 对照全部 36 期归档，本期没有首次收录项目，四张卡片均为已收录项目的版本更新。\n- 11 月正式月报已归档，无需补生成：[11 月月报](https://luckye1120.github.io/ai-project-daily/#view=monthly&month=2026-11)。\n- 本地目录当前只读，无法写入本地备份或执行本地构建；原文通过已授权的 GitHub 接口提交，由仓库既有的 Actions 完成网站构建、检查与部署。\n\n## 来源\n\n- [HyperFrames v0.10.63](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.63)、[HyperFrames v0.10.62](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.62)、[Opensky v0.9.10](https://github.com/saadkamal/opensky/releases/tag/v0.9.10)、[Bob v1.1.1](https://github.com/Bndrwe/bob/releases/tag/v1.1.1)、[GenesysBrain v1.0.0](https://github.com/GenesysBrainLLD/brain_core/releases/tag/v1.0.0)\n",
+    "html": "<h2>AI 项目日报 · 2026-12-23</h2>\n<p>检索日期：2026 年 12 月 23 日（北京时间）。本期记录 12 月 22 日之后的官方发版，并说明新增项目核查结果。 关注度口径：本次没有收录新项目，不涉及热度排名；此前各期使用的 GitHub 累计 Star 与仓库创建时间口径不变。 对照：<a href=\"#date=2026-12-22\">12 月 22 日日报</a>及此前全部归档。</p>\n<h3>今日重点</h3>\n<p>今天没有收录新项目。12 月 22 日之后新建的仓库里，数量最多的是成批的&quot;非官方 Windows 分支&quot;和仿冒软件，另有少数与越狱、渗透测试相关的仓库，用途难以核实或不适合作为工具推荐，均未收录。</p>\n<p>已收录项目有四个发布新版本：HyperFrames v0.10.62 和 v0.10.63，Opensky v0.9.10，Bob v1.1.1，以及昨天刚收录的 GenesysBrain 首个公开版本 v1.0.0。本期全部为官方资料核验，没有安装软件、运行模型或渲染画面。</p>\n<h3>本期关注：已收录项目的新版本</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方核实的更新</th><th scope=\"col\">更新日期与证据</th><th scope=\"col\">体验前提</th><th scope=\"col\">建议验证</th></tr></thead><tbody><tr><td><a href=\"https://github.com/heygen-com/hyperframes\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames ↗</a></td><td>v0.10.62 在项目 index.html 为空时给出明确提示，快照不再在视频无法绘制时报告成功；v0.10.63 让检查命令跳过无法核实的静止片段，播放最多等待 20 秒，并修正带引号或特殊字符的目录名。</td><td>官方正式发版，北京时间 12-22 22:35 与 12-23 01:27。</td><td>项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。</td><td>用一个空 index.html 和一个带引号的目录名各跑一次，确认提示和命令都正常。</td></tr><tr><td><a href=\"https://github.com/saadkamal/opensky\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky ↗</a></td><td>v0.9.10 减少误暂停，多屏环境下按当前窗口所在屏幕工作，嘈杂环境里只有说话才会打断任务，并修复点击输入栏后文字发不到原应用的问题。</td><td>官方发版，北京时间 12-23 01:41。</td><td>0.9.10 各平台安装包；多屏与 X11 环境需分别验证。</td><td>在多屏环境发一次请求，确认作用在当前屏幕；再在有风扇噪声的环境测试语音结束。</td></tr><tr><td><a href=\"https://github.com/Bndrwe/bob\" target=\"_blank\" rel=\"noopener noreferrer\">Bob ↗</a></td><td>v1.1.1 是 v1.1 的补丁版本，二进制约 1.16 MB。</td><td>官方发版，北京时间 12-22 22:38。</td><td>Linux 原生运行，macOS 与 Windows 通过 Docker 或 WSL。</td><td>升级后重跑一次水密性检查和导出，确认结果与上一版一致。</td></tr><tr><td><a href=\"https://github.com/GenesysBrainLLD/brain_core\" target=\"_blank\" rel=\"noopener noreferrer\">GenesysBrain ↗</a></td><td>v1.0.0 是首个公开版本，包含核心与脱敏服务、命令行、TypeScript 与 Python SDK 和两个 MCP 服务，提供 Mac 本地安装和 Linux 加 NVIDIA GPU 两种部署方式。</td><td>官方发版，北京时间 12-23 00:15。</td><td>需要 PostgreSQL 与 pgvector、OpenID Connect 和自己的模型服务密钥；使用自定义许可。</td><td>按 Mac 安装说明走一遍写入和检索，核对脱敏结果，再决定是否接真实模型。</td></tr></tbody></table></div>\n<p>DeskDive 仍是 v0.4.2，Luna Translator 仍是 v0.3.4，Chrome DevTools MCP 仍是 v1.17.0，FreeHand 仍是 v0.1.5，sleepytoken 仍是 v1.1.0，昨天之后没有新的正式发版。</p>\n<h3>新增项目核查</h3>\n<ul><li>12 月 22 日之后新建且 Star 较高的仓库，主要是同一批&quot;非官方 Windows 分支&quot;和仿冒软件，描述与原项目高度重合，无法确认真实用途，未收录。</li><li>一个面向授权资产的 Web 安全评估工具包和一个讲解越狱与提示注入的资料仓库，主题偏攻击与绕过，本期不作为工具推荐收录。</li><li>按 AI 话题和 MCP 关键词检索，昨天之后没有出现同时满足用途可核实、许可清晰且与本期主题相关的新仓库。</li></ul>\n<h3>归档与执行范围</h3>\n<ul><li>对照全部 36 期归档，本期没有首次收录项目，四张卡片均为已收录项目的版本更新。</li><li>11 月正式月报已归档，无需补生成：<a href=\"https://luckye1120.github.io/ai-project-daily/#view=monthly&amp;month=2026-11\" target=\"_blank\" rel=\"noopener noreferrer\">11 月月报 ↗</a>。</li><li>本地目录当前只读，无法写入本地备份或执行本地构建；原文通过已授权的 GitHub 接口提交，由仓库既有的 Actions 完成网站构建、检查与部署。</li></ul>\n<h3>来源</h3>\n<ul><li><a href=\"https://github.com/heygen-com/hyperframes/releases/tag/v0.10.63\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames v0.10.63 ↗</a>、<a href=\"https://github.com/heygen-com/hyperframes/releases/tag/v0.10.62\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames v0.10.62 ↗</a>、<a href=\"https://github.com/saadkamal/opensky/releases/tag/v0.9.10\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky v0.9.10 ↗</a>、<a href=\"https://github.com/Bndrwe/bob/releases/tag/v1.1.1\" target=\"_blank\" rel=\"noopener noreferrer\">Bob v1.1.1 ↗</a>、<a href=\"https://github.com/GenesysBrainLLD/brain_core/releases/tag/v1.0.0\" target=\"_blank\" rel=\"noopener noreferrer\">GenesysBrain v1.0.0 ↗</a></li></ul>",
+    "projects": [
+      {
+        "name": "HyperFrames",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "v0.10.62 在项目 index.html 为空时给出明确提示，快照不再在视频无法绘制时报告成功；v0.10.63 让检查命令跳过无法核实的静止片段，播放最多等待 20 秒，并修正带引号或特殊字符的目录名。",
+        "signal": "官方正式发版，北京时间 12-22 22:35 与 12-23 01:27。"
+      },
+      {
+        "name": "Opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "v0.9.10 减少误暂停，多屏环境下按当前窗口所在屏幕工作，嘈杂环境里只有说话才会打断任务，并修复点击输入栏后文字发不到原应用的问题。",
+        "signal": "官方发版，北京时间 12-23 01:41。"
+      },
+      {
+        "name": "Bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "v1.1.1 是 v1.1 的补丁版本，二进制约 1.16 MB。",
+        "signal": "官方发版，北京时间 12-22 22:38。"
+      },
+      {
+        "name": "GenesysBrain",
+        "url": "https://github.com/GenesysBrainLLD/brain_core",
+        "description": "v1.0.0 是首个公开版本，包含核心与脱敏服务、命令行、TypeScript 与 Python SDK 和两个 MCP 服务，提供 Mac 本地安装和 Linux 加 NVIDIA GPU 两种部署方式。",
+        "signal": "官方发版，北京时间 12-23 00:15。"
+      }
+    ],
+    "observations": [
+      {
+        "name": "HyperFrames",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "v0.10.62 在项目 index.html 为空时给出明确提示，快照不再在视频无法绘制时报告成功；v0.10.63 让检查命令跳过无法核实的静止片段，播放最多等待 20 秒，并修正带引号或特殊字符的目录名。",
+        "signal": "官方正式发版，北京时间 12-22 22:35 与 12-23 01:27。"
+      },
+      {
+        "name": "Opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "v0.9.10 减少误暂停，多屏环境下按当前窗口所在屏幕工作，嘈杂环境里只有说话才会打断任务，并修复点击输入栏后文字发不到原应用的问题。",
+        "signal": "官方发版，北京时间 12-23 01:41。"
+      },
+      {
+        "name": "Bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "v1.1.1 是 v1.1 的补丁版本，二进制约 1.16 MB。",
+        "signal": "官方发版，北京时间 12-22 22:38。"
+      },
+      {
+        "name": "GenesysBrain",
+        "url": "https://github.com/GenesysBrainLLD/brain_core",
+        "description": "v1.0.0 是首个公开版本，包含核心与脱敏服务、命令行、TypeScript 与 Python SDK 和两个 MCP 服务，提供 Mac 本地安装和 Linux 加 NVIDIA GPU 两种部署方式。",
+        "signal": "官方发版，北京时间 12-23 00:15。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "AI 项目日报 · 2026-12-22",
+    "filename": "AI项目日报-2026-12-22.md",
+    "text": "# AI 项目日报 · 2026-12-22\n\n检索日期：2026 年 12 月 22 日（北京时间）。本期收录 12 月 21 日新建的项目，并补充 12 月 21 日之后的官方发版。  \n关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次仍未取得第三方七天趋势榜，不提供周增量或名次。  \n对照：[12 月 21 日日报](./AI项目日报-2026-12-21.md)及此前全部归档。首次收录不等于首次发布。\n\n## 今日重点\n\n新增三个项目：自托管的企业客服与营销 Agent 平台 AIChat、让人和 Agent 共用项目工作区的 MCP 引擎 Cadenca，以及为 Agent 提供带脱敏和权限的记忆基础设施 GenesysBrain。已收录项目里，HyperFrames 更新到 v0.10.59，Opensky 更新到 v0.9.9，DeskDive 更新到 v0.4.2，Bob 更新到 v1.0.3。\n\n今天新建的仓库里仍混有多个仿冒软件和刷量仓库，均未收录。本期全部为官方资料核验，没有安装软件、运行模型、连接数据库或渲染画面。\n\n## 首次收录项目\n\n| 项目 | 官方资料核实的用途 | 关注度依据与口径 | 体验入口与前置条件 | 建议先验证什么 |\n|---|---|---|---|---|\n| [AIChat](https://github.com/yaojingang/AIChat) | 自托管的多站点 AI 客服与营销获客系统，提供网页浮窗、独立对话页和 FAQ 帮助中心三种触点，底层用 PostgreSQL 与 pgvector 做混合检索，支持人工接管和命令行热更新。 | GitHub API 12-22 快照 213 Star，仓库创建于北京时间 12-21。当前累计值，不是周增量。 | 需要 Node.js 22+、Python 3.10+、PostgreSQL 16 与 pgvector、Nginx；另有在线体验站点。 | 先用在线站点看一次问答和留资流程，再在测试环境接自己的知识库。 |\n| [Cadenca](https://github.com/Daniel-Ve/cadenca) | 人和 Agent 共用的项目工作区：任务、看板、冲刺、会议和报告，通过 MCP 暴露 53 个工具，可在浏览器控制台里批准、暂停和撤销 Agent 的操作。 | GitHub API 12-22 快照 52 Star，创建于北京时间 12-21。当前累计值。 | 本机运行只需一个 SQLite 文件，用 npx cadenca-mcp 启动；另有托管版本。首次启动会生成演示数据，可用 --empty 从空白开始。 | 先在本机跑演示数据，让 Agent 建一个任务，确认批准和撤销都生效。 |\n| [GenesysBrain](https://github.com/GenesysBrainLLD/brain_core) | 为 Agent 和人提供记忆服务：写入前先脱敏姓名与个人信息，再生成可检索片段、模型答案和结构化记录，通过命令行、SDK 和两个 MCP 服务访问。 | GitHub API 12-22 快照 50 Star，创建于北京时间 12-22。当前累计值。 | 需要 PostgreSQL 与 pgvector、OpenID Connect，以及自己的模型服务密钥；Mac 上可本地安装评估。使用自定义的 brain_core 许可。 | 先用无模型的演示模式走一遍写入和检索，再接真实模型并核对脱敏结果。 |\n\n关注度来源为各仓库的 GitHub API 页面，例如 [AIChat](https://api.github.com/repos/yaojingang/AIChat)、[Cadenca](https://api.github.com/repos/Daniel-Ve/cadenca)。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。\n\n## 体验路径与限制\n\n### AIChat：先看在线体验，再评估部署成本\n\n[README](https://github.com/yaojingang/AIChat)说明它把客服解答和营销留资放在同一套引擎里，转人工时保留上下文，并提供命令行和配套 Skill 做零停机更新。整套依赖较多，包含数据库、向量扩展和网关组件，部署前应先确认运维能力。在线体验站点由项目方运营，试用时不要提交真实个人信息。\n\n### Cadenca：先用本机演示数据\n\n[README](https://github.com/Daniel-Ve/cadenca)写明本机模式只用一个 SQLite 文件，数据不离开机器；托管版本则在对方服务器上运行，选择前要分清两者。首次启动会自动创建演示团队和历史数据，用于评估时不必导入真实项目。\n\n### GenesysBrain：先读许可和脱敏说明\n\n[README](https://github.com/GenesysBrainLLD/brain_core)说明写入内容会先经过脱敏服务，再由核心生成检索片段和答案，并需要自己的模型服务密钥。没有模型配置时只能用内置演示回答，不能代表真实效果。仓库使用自定义许可，商用前应阅读许可全文。\n\n## 已有项目的重要更新\n\n| 项目 | 官方核实的更新 | 更新日期与证据 | 体验前提 | 建议验证 |\n|---|---|---|---|---|\n| [HyperFrames](https://github.com/heygen-com/hyperframes) | v0.10.59 要求本地预览先取得 Studio 链接才能开始会话，未认证请求返回 401，链接一小时后失效；长时序的检查更快，HDR 渲染占用更少内存。 | 官方正式发版，北京时间 12-22 01:48。 | 项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。 | 升级后重跑本地预览，确认能拿到新链接，并检查旧链接是否按预期失效。 |\n| [Opensky](https://github.com/saadkamal/opensky) | v0.9.9 会在滚动和输入后检查页面是否真的变化，新增只操作当前窗口、可学习的流程草稿和本机环境自检。 | 官方发版，北京时间 12-21 12:25。 | 0.9.9 各平台安装包；单窗口模式限 100% 缩放下的文字请求。 | 让 Agent 滚动一次，确认它会核对方向；再试一次流程草稿并检查占位符。 |\n| [DeskDive](https://github.com/lymvista/DeskDive) | v0.4.2 合并跨平台修复和安全加固，新增德语界面，并改进 macOS 输入法组合与文本输入焦点判断。 | 官方发版，北京时间 12-21 23:52。 | v0.4.2 预编译包，下载后先核对校验文件。 | 在中文输入法下测试一次输入，确认不会误判焦点，再核对紧急停止。 |\n| [Bob](https://github.com/Bndrwe/bob) | v1.0.3 更新 macOS 版本的构建补丁，二进制约 1.1 MB。 | 官方发版，北京时间 12-22 04:21。 | Linux 原生运行，macOS 与 Windows 通过 Docker 或 WSL。 | 在 macOS 环境确认能正常构建和导出，再跑一次水密性检查。 |\n\nLuna Translator 仍是 v0.3.4，Chrome DevTools MCP 仍是 v1.17.0，FreeHand 仍是 v0.1.5，sleepytoken 仍是 v1.1.0，昨天之后没有新的正式发版。\n\n## 归档与执行范围\n\n- 对照全部 35 期归档，本期三个项目均为首次收录；HyperFrames、Opensky、DeskDive、Bob 只补充新发版。\n- 11 月正式月报已归档，无需补生成：[11 月月报](https://luckye1120.github.io/ai-project-daily/#view=monthly&month=2026-11)。\n- 本地目录当前只读，无法写入本地备份或执行本地构建；原文通过已授权的 GitHub 接口提交，由仓库既有的 Actions 完成网站构建、检查与部署。\n\n## 来源\n\n- 新项目：[AIChat](https://github.com/yaojingang/AIChat)、[Cadenca](https://github.com/Daniel-Ve/cadenca)、[GenesysBrain](https://github.com/GenesysBrainLLD/brain_core)\n- 发版：[HyperFrames v0.10.59](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.59)、[Opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)、[DeskDive v0.4.2](https://github.com/lymvista/DeskDive/releases/tag/v0.4.2)、[Bob v1.0.3](https://github.com/Bndrwe/bob/releases/tag/v1.0.3)\n",
+    "html": "<h2>AI 项目日报 · 2026-12-22</h2>\n<p>检索日期：2026 年 12 月 22 日（北京时间）。本期收录 12 月 21 日新建的项目，并补充 12 月 21 日之后的官方发版。 关注度口径：GitHub API 当前累计 Star 快照与仓库创建时间。本次仍未取得第三方七天趋势榜，不提供周增量或名次。 对照：<a href=\"#date=2026-12-21\">12 月 21 日日报</a>及此前全部归档。首次收录不等于首次发布。</p>\n<h3>今日重点</h3>\n<p>新增三个项目：自托管的企业客服与营销 Agent 平台 AIChat、让人和 Agent 共用项目工作区的 MCP 引擎 Cadenca，以及为 Agent 提供带脱敏和权限的记忆基础设施 GenesysBrain。已收录项目里，HyperFrames 更新到 v0.10.59，Opensky 更新到 v0.9.9，DeskDive 更新到 v0.4.2，Bob 更新到 v1.0.3。</p>\n<p>今天新建的仓库里仍混有多个仿冒软件和刷量仓库，均未收录。本期全部为官方资料核验，没有安装软件、运行模型、连接数据库或渲染画面。</p>\n<h3>首次收录项目</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方资料核实的用途</th><th scope=\"col\">关注度依据与口径</th><th scope=\"col\">体验入口与前置条件</th><th scope=\"col\">建议先验证什么</th></tr></thead><tbody><tr><td><a href=\"https://github.com/yaojingang/AIChat\" target=\"_blank\" rel=\"noopener noreferrer\">AIChat ↗</a></td><td>自托管的多站点 AI 客服与营销获客系统，提供网页浮窗、独立对话页和 FAQ 帮助中心三种触点，底层用 PostgreSQL 与 pgvector 做混合检索，支持人工接管和命令行热更新。</td><td>GitHub API 12-22 快照 213 Star，仓库创建于北京时间 12-21。当前累计值，不是周增量。</td><td>需要 Node.js 22+、Python 3.10+、PostgreSQL 16 与 pgvector、Nginx；另有在线体验站点。</td><td>先用在线站点看一次问答和留资流程，再在测试环境接自己的知识库。</td></tr><tr><td><a href=\"https://github.com/Daniel-Ve/cadenca\" target=\"_blank\" rel=\"noopener noreferrer\">Cadenca ↗</a></td><td>人和 Agent 共用的项目工作区：任务、看板、冲刺、会议和报告，通过 MCP 暴露 53 个工具，可在浏览器控制台里批准、暂停和撤销 Agent 的操作。</td><td>GitHub API 12-22 快照 52 Star，创建于北京时间 12-21。当前累计值。</td><td>本机运行只需一个 SQLite 文件，用 npx cadenca-mcp 启动；另有托管版本。首次启动会生成演示数据，可用 --empty 从空白开始。</td><td>先在本机跑演示数据，让 Agent 建一个任务，确认批准和撤销都生效。</td></tr><tr><td><a href=\"https://github.com/GenesysBrainLLD/brain_core\" target=\"_blank\" rel=\"noopener noreferrer\">GenesysBrain ↗</a></td><td>为 Agent 和人提供记忆服务：写入前先脱敏姓名与个人信息，再生成可检索片段、模型答案和结构化记录，通过命令行、SDK 和两个 MCP 服务访问。</td><td>GitHub API 12-22 快照 50 Star，创建于北京时间 12-22。当前累计值。</td><td>需要 PostgreSQL 与 pgvector、OpenID Connect，以及自己的模型服务密钥；Mac 上可本地安装评估。使用自定义的 brain_core 许可。</td><td>先用无模型的演示模式走一遍写入和检索，再接真实模型并核对脱敏结果。</td></tr></tbody></table></div>\n<p>关注度来源为各仓库的 GitHub API 页面，例如 <a href=\"https://api.github.com/repos/yaojingang/AIChat\" target=\"_blank\" rel=\"noopener noreferrer\">AIChat ↗</a>、<a href=\"https://api.github.com/repos/Daniel-Ve/cadenca\" target=\"_blank\" rel=\"noopener noreferrer\">Cadenca ↗</a>。仓库创建时间只说明仓库何时建立，Star 是累计快照，不等于使用量或质量。</p>\n<h3>体验路径与限制</h3>\n<h4>AIChat：先看在线体验，再评估部署成本</h4>\n<p><a href=\"https://github.com/yaojingang/AIChat\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>说明它把客服解答和营销留资放在同一套引擎里，转人工时保留上下文，并提供命令行和配套 Skill 做零停机更新。整套依赖较多，包含数据库、向量扩展和网关组件，部署前应先确认运维能力。在线体验站点由项目方运营，试用时不要提交真实个人信息。</p>\n<h4>Cadenca：先用本机演示数据</h4>\n<p><a href=\"https://github.com/Daniel-Ve/cadenca\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>写明本机模式只用一个 SQLite 文件，数据不离开机器；托管版本则在对方服务器上运行，选择前要分清两者。首次启动会自动创建演示团队和历史数据，用于评估时不必导入真实项目。</p>\n<h4>GenesysBrain：先读许可和脱敏说明</h4>\n<p><a href=\"https://github.com/GenesysBrainLLD/brain_core\" target=\"_blank\" rel=\"noopener noreferrer\">README ↗</a>说明写入内容会先经过脱敏服务，再由核心生成检索片段和答案，并需要自己的模型服务密钥。没有模型配置时只能用内置演示回答，不能代表真实效果。仓库使用自定义许可，商用前应阅读许可全文。</p>\n<h3>已有项目的重要更新</h3>\n<div class=\"table-scroll\" tabindex=\"0\" aria-label=\"可横向滚动的项目表格\"><table><thead><tr><th scope=\"col\">项目</th><th scope=\"col\">官方核实的更新</th><th scope=\"col\">更新日期与证据</th><th scope=\"col\">体验前提</th><th scope=\"col\">建议验证</th></tr></thead><tbody><tr><td><a href=\"https://github.com/heygen-com/hyperframes\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames ↗</a></td><td>v0.10.59 要求本地预览先取得 Studio 链接才能开始会话，未认证请求返回 401，链接一小时后失效；长时序的检查更快，HDR 渲染占用更少内存。</td><td>官方正式发版，北京时间 12-22 01:48。</td><td>项目副本、对应 CLI、Node.js 22.19+、浏览器与 FFmpeg。</td><td>升级后重跑本地预览，确认能拿到新链接，并检查旧链接是否按预期失效。</td></tr><tr><td><a href=\"https://github.com/saadkamal/opensky\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky ↗</a></td><td>v0.9.9 会在滚动和输入后检查页面是否真的变化，新增只操作当前窗口、可学习的流程草稿和本机环境自检。</td><td>官方发版，北京时间 12-21 12:25。</td><td>0.9.9 各平台安装包；单窗口模式限 100% 缩放下的文字请求。</td><td>让 Agent 滚动一次，确认它会核对方向；再试一次流程草稿并检查占位符。</td></tr><tr><td><a href=\"https://github.com/lymvista/DeskDive\" target=\"_blank\" rel=\"noopener noreferrer\">DeskDive ↗</a></td><td>v0.4.2 合并跨平台修复和安全加固，新增德语界面，并改进 macOS 输入法组合与文本输入焦点判断。</td><td>官方发版，北京时间 12-21 23:52。</td><td>v0.4.2 预编译包，下载后先核对校验文件。</td><td>在中文输入法下测试一次输入，确认不会误判焦点，再核对紧急停止。</td></tr><tr><td><a href=\"https://github.com/Bndrwe/bob\" target=\"_blank\" rel=\"noopener noreferrer\">Bob ↗</a></td><td>v1.0.3 更新 macOS 版本的构建补丁，二进制约 1.1 MB。</td><td>官方发版，北京时间 12-22 04:21。</td><td>Linux 原生运行，macOS 与 Windows 通过 Docker 或 WSL。</td><td>在 macOS 环境确认能正常构建和导出，再跑一次水密性检查。</td></tr></tbody></table></div>\n<p>Luna Translator 仍是 v0.3.4，Chrome DevTools MCP 仍是 v1.17.0，FreeHand 仍是 v0.1.5，sleepytoken 仍是 v1.1.0，昨天之后没有新的正式发版。</p>\n<h3>归档与执行范围</h3>\n<ul><li>对照全部 35 期归档，本期三个项目均为首次收录；HyperFrames、Opensky、DeskDive、Bob 只补充新发版。</li><li>11 月正式月报已归档，无需补生成：<a href=\"https://luckye1120.github.io/ai-project-daily/#view=monthly&amp;month=2026-11\" target=\"_blank\" rel=\"noopener noreferrer\">11 月月报 ↗</a>。</li><li>本地目录当前只读，无法写入本地备份或执行本地构建；原文通过已授权的 GitHub 接口提交，由仓库既有的 Actions 完成网站构建、检查与部署。</li></ul>\n<h3>来源</h3>\n<ul><li>新项目：<a href=\"https://github.com/yaojingang/AIChat\" target=\"_blank\" rel=\"noopener noreferrer\">AIChat ↗</a>、<a href=\"https://github.com/Daniel-Ve/cadenca\" target=\"_blank\" rel=\"noopener noreferrer\">Cadenca ↗</a>、<a href=\"https://github.com/GenesysBrainLLD/brain_core\" target=\"_blank\" rel=\"noopener noreferrer\">GenesysBrain ↗</a></li><li>发版：<a href=\"https://github.com/heygen-com/hyperframes/releases/tag/v0.10.59\" target=\"_blank\" rel=\"noopener noreferrer\">HyperFrames v0.10.59 ↗</a>、<a href=\"https://github.com/saadkamal/opensky/releases/tag/v0.9.9\" target=\"_blank\" rel=\"noopener noreferrer\">Opensky v0.9.9 ↗</a>、<a href=\"https://github.com/lymvista/DeskDive/releases/tag/v0.4.2\" target=\"_blank\" rel=\"noopener noreferrer\">DeskDive v0.4.2 ↗</a>、<a href=\"https://github.com/Bndrwe/bob/releases/tag/v1.0.3\" target=\"_blank\" rel=\"noopener noreferrer\">Bob v1.0.3 ↗</a></li></ul>",
+    "projects": [
+      {
+        "name": "AIChat",
+        "url": "https://github.com/yaojingang/AIChat",
+        "description": "自托管的多站点 AI 客服与营销获客系统，提供网页浮窗、独立对话页和 FAQ 帮助中心三种触点，底层用 PostgreSQL 与 pgvector 做混合检索，支持人工接管和命令行热更新。",
+        "signal": "GitHub API 12-22 快照 213 Star，仓库创建于北京时间 12-21。当前累计值，不是周增量。"
+      },
+      {
+        "name": "Cadenca",
+        "url": "https://github.com/Daniel-Ve/cadenca",
+        "description": "人和 Agent 共用的项目工作区：任务、看板、冲刺、会议和报告，通过 MCP 暴露 53 个工具，可在浏览器控制台里批准、暂停和撤销 Agent 的操作。",
+        "signal": "GitHub API 12-22 快照 52 Star，创建于北京时间 12-21。当前累计值。"
+      },
+      {
+        "name": "GenesysBrain",
+        "url": "https://github.com/GenesysBrainLLD/brain_core",
+        "description": "为 Agent 和人提供记忆服务：写入前先脱敏姓名与个人信息，再生成可检索片段、模型答案和结构化记录，通过命令行、SDK 和两个 MCP 服务访问。",
+        "signal": "GitHub API 12-22 快照 50 Star，创建于北京时间 12-22。当前累计值。"
+      }
+    ],
+    "observations": [
+      {
+        "name": "AIChat",
+        "url": "https://github.com/yaojingang/AIChat",
+        "description": "自托管的多站点 AI 客服与营销获客系统，提供网页浮窗、独立对话页和 FAQ 帮助中心三种触点，底层用 PostgreSQL 与 pgvector 做混合检索，支持人工接管和命令行热更新。",
+        "signal": "GitHub API 12-22 快照 213 Star，仓库创建于北京时间 12-21。当前累计值，不是周增量。"
+      },
+      {
+        "name": "Cadenca",
+        "url": "https://github.com/Daniel-Ve/cadenca",
+        "description": "人和 Agent 共用的项目工作区：任务、看板、冲刺、会议和报告，通过 MCP 暴露 53 个工具，可在浏览器控制台里批准、暂停和撤销 Agent 的操作。",
+        "signal": "GitHub API 12-22 快照 52 Star，创建于北京时间 12-21。当前累计值。"
+      },
+      {
+        "name": "GenesysBrain",
+        "url": "https://github.com/GenesysBrainLLD/brain_core",
+        "description": "为 Agent 和人提供记忆服务：写入前先脱敏姓名与个人信息，再生成可检索片段、模型答案和结构化记录，通过命令行、SDK 和两个 MCP 服务访问。",
+        "signal": "GitHub API 12-22 快照 50 Star，创建于北京时间 12-22。当前累计值。"
+      },
+      {
+        "name": "HyperFrames",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "v0.10.59 要求本地预览先取得 Studio 链接才能开始会话，未认证请求返回 401，链接一小时后失效；长时序的检查更快，HDR 渲染占用更少内存。",
+        "signal": "官方正式发版，北京时间 12-22 01:48。"
+      },
+      {
+        "name": "Opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "v0.9.9 会在滚动和输入后检查页面是否真的变化，新增只操作当前窗口、可学习的流程草稿和本机环境自检。",
+        "signal": "官方发版，北京时间 12-21 12:25。"
+      },
+      {
+        "name": "DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "v0.4.2 合并跨平台修复和安全加固，新增德语界面，并改进 macOS 输入法组合与文本输入焦点判断。",
+        "signal": "官方发版，北京时间 12-21 23:52。"
+      },
+      {
+        "name": "Bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "v1.0.3 更新 macOS 版本的构建补丁，二进制约 1.1 MB。",
+        "signal": "官方发版，北京时间 12-22 04:21。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "AI 项目日报 · 2026-12-21",
     "filename": "AI项目日报-2026-12-21.md",
