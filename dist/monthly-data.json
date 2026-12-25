@@ -3,12 +3,12 @@
     "month": "2026-12",
     "status": "preview",
     "title": "2026-12 · 月度采样预览",
-    "report_count": 14,
-    "project_count": 48,
+    "report_count": 15,
+    "project_count": 51,
     "calendar_days": 31,
-    "coverage": 45.2,
+    "coverage": 48.4,
     "start": "2026-12-01",
-    "end": "2026-12-24",
+    "end": "2026-12-25",
     "report_dates": [
       "2026-12-01",
       "2026-12-02",
@@ -23,10 +23,22 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
-    "source_fingerprint": "1394f915529948a29602a085847b0ed02cdad97322485fde987f965791d66d0c",
+    "source_fingerprint": "c63a1cbeb09c67387d27c5a98b6ae53945c983f17a55f2a7844815c33831e94f",
     "projects": [
+      {
+        "name": "Paywall Expert",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "description": "Claude Code 技能：给出付费墙和订阅定价的结论（上线、暂缓或回滚），用内置计算器扣除商店分成后比较转化率和人均净收入，并提示样本量是否足够。",
+        "signal": "GitHub API 12-25 快照 1,095 Star，创建于北京时间 12-24。当前累计值。",
+        "key": "adaptyteam/paywall-expert",
+        "category": "AI 编程与工程 Skill",
+        "dates": [
+          "2026-12-25"
+        ]
+      },
       {
         "name": "Open Code Review",
         "url": "https://github.com/alibaba/open-code-review",
@@ -71,7 +83,8 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-25"
         ]
       },
       {
@@ -172,7 +185,8 @@
         "category": "Agent 基础能力",
         "dates": [
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-25"
         ]
       },
       {
@@ -246,7 +260,8 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-25"
         ]
       },
       {
@@ -420,7 +435,8 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-25"
         ]
       },
       {
@@ -454,6 +470,17 @@
         "category": "科研与数据分析",
         "dates": [
           "2026-12-21"
+        ]
+      },
+      {
+        "name": "Vestigon",
+        "url": "https://github.com/sunhalthq/vestigonhq",
+        "description": "在本机查找 MCP 配置、日志和对话记录里遗留的钱包密钥，可原地遮蔽并加密备份，固定 MCP 服务器版本并在更新时逐包核对。",
+        "signal": "GitHub API 12-25 快照 151 Star，创建于北京时间 12-24。当前累计值。",
+        "key": "sunhalthq/vestigonhq",
+        "category": "软件分析与研究",
+        "dates": [
+          "2026-12-25"
         ]
       },
       {
@@ -558,6 +585,17 @@
         ]
       },
       {
+        "name": "Alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI Agent 运行框架和 herdr 的图形客户端：把本机的 Claude Code、Codex、pi 会话显示成对话，标出哪个需要人工回复，可在桌面或手机上回答；自带 Agent、主流模型、Skill、MCP、浏览器和本地记忆。",
+        "signal": "GitHub API 12-25 快照 1,594 Star，仓库创建于北京时间 12-24。当前累计值，不是周增量。",
+        "key": "yetone/alma",
+        "category": "Agent 协作与编排",
+        "dates": [
+          "2026-12-25"
+        ]
+      },
+      {
         "name": "Magpie",
         "url": "https://github.com/yetone/magpie",
         "description": "开源本地多模型网关与 Agent 配置工具（Go / MIT）。在 `127.0.0.1:3425` 统一汇聚 Claude、ChatGPT、Copilot、GLM、Kimi 等订阅计划、API Key 与本地模型，自动写入 Codex、Claude Code 等近百个 Agent 配置，支持额度耗尽故障转移、插件中间件、内置搜索/生图 MCP 工具，以及默认关闭的本机隐私脱敏（发出前替换为占位符、返回时还原）。",
@@ -584,37 +622,42 @@
       {
         "name": "Agent 基础能力",
         "count": 19,
-        "percent": 39.6
+        "percent": 37.3
       },
       {
         "name": "音视频创作",
         "count": 8,
-        "percent": 16.7
+        "percent": 15.7
       },
       {
         "name": "设计与可视化",
         "count": 7,
-        "percent": 14.6
+        "percent": 13.7
+      },
+      {
+        "name": "AI 编程与工程 Skill",
+        "count": 5,
+        "percent": 9.8
       },
       {
         "name": "自动化测试",
         "count": 5,
-        "percent": 10.4
-      },
-      {
-        "name": "AI 编程与工程 Skill",
-        "count": 4,
-        "percent": 8.3
+        "percent": 9.8
       },
       {
         "name": "Agent 协作与编排",
-        "count": 3,
-        "percent": 6.2
+        "count": 4,
+        "percent": 7.8
       },
       {
         "name": "科研与数据分析",
         "count": 2,
-        "percent": 4.2
+        "percent": 3.9
+      },
+      {
+        "name": "软件分析与研究",
+        "count": 1,
+        "percent": 2.0
       }
     ],
     "idea_top": [],

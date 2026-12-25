@@ -113,5 +113,8 @@
   "yaojingang/aichat": "Agent 基础能力",
   "daniel-ve/cadenca": "Agent 协作与编排",
   "genesysbrainlld/brain_core": "Agent 基础能力",
-  "charles-grove/grove": "Agent 基础能力"
+  "charles-grove/grove": "Agent 基础能力",
+  "yetone/alma": "Agent 协作与编排",
+  "adaptyteam/paywall-expert": "AI 编程与工程 Skill",
+  "sunhalthq/vestigonhq": "软件分析与研究"
 }
